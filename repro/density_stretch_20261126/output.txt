@@ -1,0 +1,82 @@
+[env] blender 4.5.9 LTS  zip texel-0.2.7-SHIPPED-2026-11-05.zip  from C:\Users\opule\AppData\Local\Temp\texel_dens_jciv1zm0\texel\__init__.py
+[before] Stall face 0: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+[before] Stall face 1: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+[before] Stall face 2: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+[before] Stall face 3: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+[before] Stall face 4: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+[before] Stall face 5: 16.000 x 16.000 texels, U 4.000 px/unit, V 4.000 px/unit, ratio 1.0000, on-grid True
+Info: 4.0 px/unit average  range 4.0 - 4.0  1.0x spread
+Info: 6 faces set to 16.0 px/unit
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+[ops] Stall: detect {'FINISHED'} '4.0 px/unit average | range 4.0 - 4.0 | 1.0x spread' -> apply {'FINISHED'} '6 faces set to 16.0 px/unit' -> detect '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread'
+[after] Stall face 0: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Stall face 1: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Stall face 2: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Stall face 3: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Stall face 4: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Stall face 5: 64.000 x 64.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[check] Stall: every face 64 x 64 texels at 16/16 px/unit, all on-grid True -> PASS
+[before] Crate face 0: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[before] Crate face 1: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[before] Crate face 2: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[before] Crate face 3: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[before] Crate face 4: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[before] Crate face 5: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+Info: 6 faces set to 16.0 px/unit
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+[ops] Crate: detect {'FINISHED'} '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread' -> apply {'FINISHED'} '6 faces set to 16.0 px/unit' -> detect '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread'
+[after] Crate face 0: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Crate face 1: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Crate face 2: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Crate face 3: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Crate face 4: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Crate face 5: 16.000 x 16.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[check] Crate: every face 16 x 16 texels at 16/16 px/unit, all on-grid True -> PASS
+[before] Box face 0: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[before] Box face 1: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[before] Box face 2: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[before] Box face 3: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[before] Box face 4: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[before] Box face 5: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+Info: 32.0 px/unit average  range 32.0 - 32.0  1.0x spread
+Info: 6 faces set to 16.0 px/unit
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+[ops] Box: detect {'FINISHED'} '32.0 px/unit average | range 32.0 - 32.0 | 1.0x spread' -> apply {'FINISHED'} '6 faces set to 16.0 px/unit' -> detect '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread'
+[after] Box face 0: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Box face 1: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Box face 2: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Box face 3: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Box face 4: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[after] Box face 5: 8.000 x 8.000 texels, U 16.000 px/unit, V 16.000 px/unit, ratio 1.0000, on-grid True
+[check] Box: every face 8 x 8 texels at 16/16 px/unit, all on-grid True -> PASS
+[ctl-before] Plank face 0: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[ctl-before] Plank face 1: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[ctl-before] Plank face 2: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[ctl-before] Plank face 3: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[ctl-before] Plank face 4: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+[ctl-before] Plank face 5: 16.000 x 16.000 texels, U 32.000 px/unit, V 32.000 px/unit, ratio 1.0000, on-grid True
+Info: 24.0 px/unit average  range 24.0 - 24.0  1.0x spread
+Info: 6 faces set to 16.0 px/unit
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+[ops] Plank: detect {'FINISHED'} '24.0 px/unit average | range 24.0 - 24.0 | 1.0x spread' -> apply {'FINISHED'} '6 faces set to 16.0 px/unit' -> detect '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread'
+[ctl-after] Plank face 0: 10.667 x 10.667 texels, U 21.333 px/unit, V 21.333 px/unit, ratio 1.0000, on-grid False
+[ctl-after] Plank face 1: 10.667 x 10.667 texels, U 21.333 px/unit, V 10.667 px/unit, ratio 2.0000, on-grid False
+[ctl-after] Plank face 2: 10.667 x 10.667 texels, U 21.333 px/unit, V 21.333 px/unit, ratio 1.0000, on-grid False
+[ctl-after] Plank face 3: 10.667 x 10.667 texels, U 21.333 px/unit, V 10.667 px/unit, ratio 2.0000, on-grid False
+[ctl-after] Plank face 4: 10.667 x 10.667 texels, U 10.667 px/unit, V 21.333 px/unit, ratio 0.5000, on-grid False
+[ctl-after] Plank face 5: 10.667 x 10.667 texels, U 10.667 px/unit, V 21.333 px/unit, ratio 0.5000, on-grid False
+[control] Plank 1.0 x 0.5 x 0.5 m: 4 of 6 faces still have U != V px/unit after Apply
+[scale] Plank, scale (2,1,1) NOT applied: readout '16.0 px/unit average
+range 16.0 - 16.0
+1.0x spread'.replace; true px/unit per face [21.33, 15.08, 21.33, 15.08, 15.08, 15.08] -> spread 1.41x
+Info: 25.8 px/unit average  range 22.6 - 32.0  1.4x spread
+Info: 6 faces set to 16.0 px/unit
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+[ops] PlankApplied: detect {'FINISHED'} '25.8 px/unit average | range 22.6 - 32.0 | 1.4x spread' -> apply {'FINISHED'} '6 faces set to 16.0 px/unit' -> detect '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread'
+[scale] PlankApplied, scale applied first: true px/unit per face [16.0, 16.0, 16.0, 16.0, 16.0, 16.0] -> spread 1.00x
+[scale] PlankApplied: 4 of 6 faces still U != V (stretch stays; Apply scales evenly)
+RESULT: THREE CUBES SQUARE: PASS
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:33:45)
+
+Blender quit

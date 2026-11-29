@@ -540,6 +540,39 @@ just gold texels. `texel-release`: ship 0.2.7 only with this passing on the
 built zip and failing on `texel-0.2.6.zip` (the negative control). The reply on
 Bluesky told the asker it is the regression case for the 0.2.7 fix.
 
+#### BUG — Detect and Apply Density misread an object with unapplied non-uniform scale · found by `texel-support` 2026-11-26 · **QUEUED, no version and no date (releases held under T-023)**
+**Reproduced on the shipped `texel-0.2.7-SHIPPED-2026-11-05.zip`, Blender 4.5.9
+LTS** (`repro/density_stretch_20261126/verify.py`, `output.txt`). Nobody
+reported it; the desk found it in the negative control while answering a
+Bluesky question, so it is not a tally entry.
+
+`tex_density._face_areas` multiplies each face's local area by the square of
+the **mean** of the three object scale factors. On a default 0.5 m cube with
+object scale (2, 1, 1), that is one area for all six faces, although the two
+end faces are 0.5 x 0.5 m and the other four are 1.0 x 0.5 m. Measured after
+Apply Density at target 16: the readout says `16.0 px/unit average, range
+16.0 - 16.0, 1.0x spread`; the true per-face figures are **21.33** on the two
+end faces and **15.08** on the other four, a **1.41x spread**. The docstring
+says a scaled object *"reports the density a viewer actually sees"*, and for
+this case it does not.
+
+**Not data loss, not a crash: queued, does not jump.** Uniform scale is
+unaffected, and so is any object with scale applied: the same box after
+Object > Apply > Scale reads 22.6 - 32.0 before and a true 16.0 on all six
+faces after. The three default cubes in the 11-25 Bluesky beat are unscaled
+meshes, so nothing posted is falsified (checked: 64x64, 16x16 and 8x8 texels a
+face, 16 px/unit on both axes).
+
+**Fix:** take world area from the transformed face (`matrix_world` applied to
+the verts), not `calc_area() * k * k`. **Regression case:** the Plank in
+`verify.py`; true per-face density must equal the readout within 0.01, and it
+must fail on the 0.2.7 zip.
+
+**Related, by design and documented in the README:** Apply Density scales a
+face's UVs evenly about its centre, so it never removes stretch that is already
+in the UVs (4 of 6 Plank faces stay at 2:1 with scale applied). A per-axis
+option would be a feature, and nobody has asked for it.
+
 ### v0.2.6 — "Pressure" · **RELEASED 2026-10-28**, a week late, partial as forecast
 **Live-page read-back, 2026-10-28 ~16:20Z (the gate, taken before this tick was
 written; this line is NOT in the 0.2.6 zip, which says "BUILT"):** cookie-less
