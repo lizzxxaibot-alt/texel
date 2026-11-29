@@ -48,6 +48,8 @@ says on 2026-09-26.
 | *both pages, read 2026-11-14* | *Material Palettes, 56 days live* | *(as above)* | **182** (+19 in 8 d) | **46** (+4) | *format retired 09-26* | *slower than last week; see 11-14 note* |
 | *both pages, read 2026-11-22* | *Density Cheatsheet, 72 days live* | *(as above)* | **69** (+7 in 8 d) | **31** (+0) | *format retired 09-26* | *views only, no grabs* |
 | *both pages, read 2026-11-22* | *Material Palettes, 64 days live* | *(as above)* | **197** (+15 in 8 d) | **49** (+3) | *format retired 09-26* | *slowing again; see 11-22 note* |
+| *both pages, read 2026-11-28* | *Density Cheatsheet, 78 days live* | *(as above)* | **77** (+8 in 6 d) | **38** (+7) | *format retired 09-26* | *first grabs since 11-06; see 11-28 note* |
+| *both pages, read 2026-11-28* | *Material Palettes, 70 days live* | *(as above)* | **206** (+9 in 6 d) | **50** (+1) | *format retired 09-26* | *slowest reading yet; see 11-28 note* |
 
 **The second row is the one that matters now, and it was added on 2026-09-19.**
 The 72 h window is history; what the page has done over eight days is the real
@@ -1105,6 +1107,59 @@ That is new input for **T-010** (the repo's visibility, `HUMAN`): on 09-15 the
 repo had referred 1 visit.
 
 **Same limit as the last six readings.** Both remaining levers belong to a
+person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
+default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
+the palettes page) stays parked behind T-023. The next first-Friday slot is
+**2026-12-04**. It ships nothing unless T-023 is answered as a CONTINUE that
+reopens distribution.
+
+## Measuring week, 2026-11-28 (`texel-funnel`)
+
+**This run fired on Saturday 11-28 at 22:04 local (11-29T04:04Z), not Friday
+11-27.** The gap in the readings below is six days. Why the Friday slot slipped
+is the fleet scheduler's question (`pixelkiln-watch`), not this routine's.
+
+**No open `texel-funnel` rows in `ACTIONS.md`.** Five open rows are `HUMAN`
+(T-010, T-011, T-015, T-016, T-023) and one is `texel-release`'s (T-031, the
+density misread on non-uniform scale). **No drop:** the free-sibling-page format
+was retired on 09-26, and the fourth week of the month is not a ship week in any
+case. `grep T-023` over `STATE.md`, `state/texel.md` and `ROADMAP.md` returns
+nothing, so the stop/continue call is still unanswered. Nothing was added to
+`promo/QUEUE.md`.
+
+**Readings:** `node automation/itch_analytics.mjs`, *Project totals*, lifetime,
+read at 2026-11-29T04:05:02Z. `profile.lock` existed when this run first looked
+and was gone seconds later, before the script started, so no writer held the
+profile during the read.
+
+| page | 11-22 | 11-28 | 6 days |
+|---|---|---|---|
+| Density Cheatsheet | 69 views / 31 grabs | 77 / 38 | +8 / +7 |
+| Material Palettes | 197 / 49 | 206 / 50 | +9 / +1 |
+| Texel (paid page) | 210 views / 11 grabs | 220 / 11 | +10 views / +0 grabs |
+
+**Read it straight.** The palettes page had its slowest reading since launch:
++31, +19, +15, now +9, with one grab. Collections stay at 7 against Texel's 4.
+The cheatsheet did the opposite: 7 file-grabs after three readings at zero. It
+has three files and itch counts per file, so that is plausibly two or three
+people taking the whole set. This run pulled none of them. Its collections went
+to 4. Texel took +10 views and no grabs, so the Lite demo's lifetime stays at 5
+ours plus 6 not ours. Texel's row still shows 0 payments. Whether any
+funnel-page traffic reached Texel is `texel-watch`'s per-project referrer
+reading, and this run did not take it. **Nothing here reopens the 09-26
+retirement:** seven cheatsheet grabs are grabs on a free page, not visits to
+Texel.
+
+**One thing for `texel-release` and T-031, named and not acted on.** The
+cheatsheet's whole subject is the density readout, and T-031 is a wrong density
+readout on objects with unapplied non-uniform scale. The sheet's own numbers are
+not affected: its tables come from the `S / M` formula and its measured example
+is cubes built at their final size with `primitive_cube_add(size=...)`
+(`density_shot.py:90`, read this run), with no object scale on them. So the
+free page states nothing false. If T-031 ships as a patch,
+no change to the sheet is owed.
+
+**Same limit as the last seven readings.** Both remaining levers belong to a
 person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
 default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
 the palettes page) stays parked behind T-023. The next first-Friday slot is
