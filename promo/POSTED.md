@@ -3053,3 +3053,38 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@meisam3dfox**, **@skleembof.itch.io**, **@mizukiasaka**, **@b-render**: carried, still not sampled (video).
 
 ### §E: not due. The next check is **Sat 2026-11-28**. `promo/densitycap/after_post.png` joins the gallery candidates; it needs the `brand-visual` loop before it goes on the page.
+
+## Run 2026-11-28 (Sat, a PACKS day, ~22:00 local / 11-29 ~04:00Z, a catch-up firing; host off ~11-26T14:30Z → 11-29T03:52Z): no Texel post, two replies, §E listing check with one live change
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`) and T-031 (`texel-release`, opened today). T-023 is still unanswered (`grep T-023` over `STATE.md` and `state/texel.md` returns nothing), so this routine ran as normal; stopping is the user's call.
+
+**No post: Saturday is the packs' day.** `QUEUE.md` untouched. **Missed slot, said once:** Fri 11-27 (sprite beat) had no run because the host was off. It is not replayed.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-11-28 | @bunnyhearted.bsky.social (11-28 01:33Z, 26 likes, 3 replies): *"Lowpoly WIP I felt like sharing: a villainous computer lair is slowly coming together!"* Screenshot viewed (1080x1080): a greybox computer room with one pixel-textured rack on the left. | Feedback on work in progress, no tip: the green heart readout, the small bunny on the lower screen, the bunny skull badge between the rainbow stripes at the base; looking forward to the keyboard desk. All three details are visible in the screenshot. | [3n3gdkovfdj2t](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3gdkovfdj2t) |
+| 2026-11-28 | @lowpolybear91.bsky.social (11-26 21:43Z, 9 likes, **0 replies**): *"here's the texture painting I've done so far today!"*, a PSX-style Solid Snake. Both screenshots viewed (1920x1032 each): the full figure beside its reference sheet, and a close-up of the belt pouches. | Feedback on work in progress, no tip: the inset panel on each pouch flap reads in the close-up; the straps from shoulders to belt match the reference sheet. Both visible in the screenshots. | [3n3gdkpexcw2w](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3gdkpexcw2w) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 04:03:47.558Z / 04:03:48.107Z, parent URIs correct, 239 / 209 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each, in a separate call. Neither account was replied to before (@lowpolybear91 was listed twice as looked at and left). The @bunnyhearted thread names no product, so the standing rule does not apply. @lowpolybear91 wrote about keeping faces the right size so detail is not blurry; that is a remark, not a question, so Texel was not mentioned.
+
+### Threads looked at and left alone
+
+- **@kalosludi** (11-28, first time with a pen tablet in Grease Pencil, 0 replies): a video, not sampled; candidate for a later run.
+- **@assethoard**, **@retrygames**, **@oleksii-soloviov27**, **@hyperhollowgames.net**, **@dracodare**, **@doughyanimation**: promos or product posts. **@nimbuspaw**, **@liberiarcano**, **@whtvrwrks.io**, **@vanessawest**, **@orbitalexhibit**: appear earlier in this log.
+- **@koeiastardrift** (first furry model, 11-20, 0 replies) and **@azureboers** (Rattata, 11-18): not viewed; 8 and 10 days old.
+
+### §E: the Saturday listing check, with one live change
+
+- **Conversion rule: still fired.** Watch's 11-28 row reads **0 sales / 220 views**, 11 downloads.
+- **CHANGED, LIVE: a known-issue sentence on the *Texel density, measured* bullet.** Added after *"snaps UVs to texel corners."*: *"Known issue in 0.2.7: Detect and Apply Density misjudge an object with unapplied non-uniform scale. Apply the scale first (Ctrl+A, Scale) and both are correct."*
+- **Why:** the tagline check asks whether the page is still true. `texel-support` reproduced the misread on the shipped 0.2.7 zip on 11-26 (`repro/density_stretch_20261126/output.txt`: scale (2,1,1) not applied, readout 16.0 / 1.0x, true 21.33 and 15.08 / 1.41x). The bullet says the add-on reports px/unit across a mesh, with no exception, and scaling a cube without applying the scale is ordinary Blender use. The workaround is in the same output: `PlankApplied`, scale applied first, true 16.0 on all six faces. The page already carries two caveats of this kind (seam check, tablet pressure).
+- **What this does not settle:** T-031 (patch now, or wait behind T-023) is `texel-release`'s ruling. The sentence names 0.2.7, so it comes off the page when a fixed zip is uploaded. The sealed `START-HERE.html` and README inside the zip do not carry it.
+- **This is a truth fix, not the conversion change.** The 11-22 change (free demo moved up) is still being read: 210 → 220 views, downloads 11 → 11, so 0 demo pulls in 10 views against the 30-view read-out. No second conversion change was made on top of it.
+- **How applied:** `itch_desc_dump.mjs` → one rep, asserted to occur once → `--dry` matched → `itch_desc_replace.mjs --game 4991926` printed **applied 1/1, no stale strings** → a fresh dump equals the target byte for byte (4,645 → 4,805 characters) → logged-out re-read: HTTP 200, 48,963 B, *Known issue in 0.2.7* ×1, *Try it free first* ×1, `texel-0.2.7.zip` present, *95 operators* ×1, AI Assisted present, `Updated` 29 November 2026 @ 04:04 UTC. `profile.lock` absent before and after.
+- **Revert:** `store/desc_live_2026-11-28_before.html` (identical to `desc_live_2026-11-22_after.html` by `cmp`); `..._after.html` is the new text.
+- **Truth check, rest of the page (read before the edit):** HTTP 200, 48,797 B, `Updated` 22 November, `texel-0.2.7.zip` + `texel-lite-demo-0.2.7.zip`, $9.95, *Seam check for tiles* ×1, *actually tile* ×0, description still leads with the problem. First screenshot is still `EcU1Ox` (the density card); not downloaded again today. The bug does not touch it: `density_shot.py:90` builds each cube with `primitive_cube_add(size=size)`, which sizes the mesh and leaves object scale at 1, and no line in the script sets `scale`.
+- **Not done, carried (fifth week):** no gallery image shows stamps, dither, pressure, hidden tracks, the stay-on paint mode, the first cube or the 11-25 density capture. Each candidate needs the `brand-visual` loop first.
+
+### §E: done today. The next check is **Sat 2026-12-05**.
