@@ -3088,3 +3088,57 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **Not done, carried (fifth week):** no gallery image shows stamps, dither, pressure, hidden tracks, the stay-on paint mode, the first cube or the 11-25 density capture. Each candidate needs the `brand-visual` loop first.
 
 ### §E: done today. The next check is **Sat 2026-12-05**.
+
+## Run 2026-11-29 (Sun, a TEXEL day, 15:21-15:35 local / 21:21-21:35Z): NO post (the render reached the 5-round critic cap without passing), two replies, and a measurement that changes how the stills can be captioned
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`) and T-031 (`texel-release`). T-023 is still unanswered, so this routine ran as normal. No top-level post on the account since 11-26 00:19Z (`getAuthorFeed`, re-read at the end of the run), and none was added today.
+
+### The measurement: every remaining `shot_*` still has stretched texels on its non-square faces
+
+The 09-21 note asked for `shot_temple_*` to be measured before use. I built the temple, dungeon and shrine scenes headless from `gameshots.py` (Blender 4.5.9, no render, tiles written to scratch) and measured px/unit **per edge**, not per face area (`promo/temple_square/probe_density.py`, results in `original_density_*.json`).
+
+| Scene | Target | Cubes | Worst objects, lowest to highest edge |
+|---|---|---|---|
+| temple | 52 | crates 52.0 - 52.0 | Floor 8.6 - 314.9, Step0 13.6 - 198.3, Wall 12.1 - 222.7, Col 30.0 - 90.1 |
+| dungeon | 30 | Fore crates 30.0 - 30.0 | Plinth 3.9 - 228.0, Ground 4.2 - 216.3, Back wall 4.6 - 197.5 |
+| shrine | 26 | none | Plaza 4.0 - 171.2, Step0 4.5 - 150.1, Lintel 5.5 - 122.9 |
+
+- **Cause:** `box()` scales a cube and applies the scale, and Blender's default cube unwrap leaves every face a square UV island. `texel.density_apply` rescales an island evenly, so a 6.4 x 0.44 m riser reaches the target as an area average while its texels are 14.5 times wider than tall. `texel-support` recorded the same behaviour on 11-26 (*"stretch stays; Apply scales evenly"*, `repro/density_stretch_20261126/output.txt`). This is with scale applied, so it is separate from T-031.
+- **What it means for this log:** the Sunday captions of 10-18, 11-01, 11-08 and 11-22 quote Apply Density figures per metre. Those figures are what the tool reports (area average per face). I did not measure the `env_*` scenes per edge today; they are built from boxes in the same way, so assume their non-square faces are stretched until someone measures them. Nothing was retracted.
+- **Rule from here:** no density figure goes in a caption over a box-built render unless the scene was measured per edge. `shot_temple_*`, `shot_dungeon_*`, `shot_shrine_*` and `env_shrine_*` are off the Sunday list as they stand.
+- **Named for other rows, not acted on:** whether Apply Density should offer to square up a stretched island is for `texel-release`; whether the listing bullet should say that it does not is for the Sat 12-05 §E check. The listing sentence added 11-28 (*"Apply the scale first ... and both are correct"*) holds for the readout; it says nothing about stretch.
+
+### The render that was built instead, and why it was not posted
+
+`promo/temple_square/render_square.py` rebuilds the temple with one change: before Apply Density, each face gets UVs in its own proportions (world aligned, 1 UV unit per metre). Apply Density then takes them from 64 to the target. The script exits 1 unless every edge of all 22 solids is within 0.01 of the target; it passed on every run (`facts.json`: target 24.0, 22 solids, all edges on target). `gameshots.py` was not edited.
+
+**§4 loop, design-critic, 5 rounds, cap reached without a pass.** Lint does not apply (a Cycles render, no HTML).
+
+| Round | What changed | Verdict | SERIOUS findings |
+|---|---|---|---|
+| 1 | Original camera move, 52 px/m, character in frame | ITERATE | Character texels off-density (measured 4 - 14); fluted jade reads as stretched slats; blown corner; subject at frame edge; far-floor moire |
+| 2 | 24 px/m, character and haze out, jade brick trim, key light | ITERATE | Thumbnail does not read; cropped on three sides; obelisk reads as a stray stick |
+| 3 | Walls 7 m, dais spotlit, props cleared, camera back | ITERATE | Wall bricks dominate and read as a second scale; subject small; all beige |
+| 4 | Closer and lower, room dimmed, column out | ITERATE | Perspective makes near texels bigger on screen; shimmer at 380 px; muddy floor |
+| 5 | Orthographic 35/45 degrees, 2x supersampled, softer spot | **ITERATE** | **Floor does not read as marble; the floor is flat fills, so its texel grid cannot be seen and it cannot back the one-density claim** |
+
+- Round 5 confirmed the round 4 findings resolved (isometric, even texel size on the dais, no shimmer, treads and risers separate).
+- Both outstanding SERIOUS findings are about the flagstone texture's design (`flagstone()` in `gameshots.py`: flat stones, one dark notch each). Fixing them means repainting that texture, which is a sixth round. CLAUDE.md §4 caps the loop at 5 and gives the call to the user, so **nothing was posted**.
+- Files: `promo/temple_square/round5_NOT_POSTED_1280.png` (the round 5 image), `round1_1280.png`, `facts.json`, `post_draft_NOT_SENT.json` (text as drafted for round 3; it says "marble", which round 5 disputes).
+- Live page re-read logged out at 21:30Z: HTTP 200, 48,967 B, `texel-0.2.7.zip` + `texel-lite-demo-0.2.7.zip`.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-11-29 | @dmgthepolyartstuff.bsky.social (11-28 23:50Z, 17 likes, **0 replies**): *"Have a WIP! Feeling happy about this one!"* Image viewed (738x608): a red mechanical wing with three feathers, grey tips and an octagonal hub. | Feedback on work in progress, no tip: the white zigzag band across all three feathers, the hub's yellow and grey wedges, the grey tips; asked whether it is for the yellow and red mech from their 11-24 post. All visible in the image. | [3n3i5zen6bh2e](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3i5zen6bh2e) |
+| 2026-11-29 | @kalosludi.bsky.social (11-28 12:18Z, 4 likes, **0 replies**): *"First time ever drawing with a pen tablet!"* A video; **only its thumbnail was viewed** (1920x1080): five Grease Pencil doodles. | Feedback, no tip: the ladybug's differently coloured spots and red-tipped antennae, the bird's crest, confident outlines for a first day with a pen. All visible in the thumbnail. | [3n3i5zf5p4c24](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3i5zf5p4c24) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 21:29:56.780Z / 21:29:57.337Z, parent URIs correct, 244 / 228 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each, in a separate call. Neither account was replied to before (@kalosludi was listed on 11-28 as a candidate).
+
+### Threads looked at and left alone
+
+- **@onlyhooks** (11-23, lost .blend files, 0 replies, four images not viewed) and **@noxiousblight** (11-20, game-over screen, video): candidates for a later run.
+- **@glitchedlizard**, **@esteeland**, **@57e**, **@matzori**: name other add-ons; standing rule. **@paultriv**, **@doughyanimation**, **@learnblender**: promos. **@nimbuspaw**, **@bunnyhearted**, **@lowpolybear91**, **@liberiarcano**, **@doctorflower**, **@whtvrwrks.io**: replied before.
+
+### §E: not due. The next check is **Sat 2026-12-05**. It should weigh a sentence on the density bullet saying Apply Density rescales evenly and does not square up a stretched unwrap.

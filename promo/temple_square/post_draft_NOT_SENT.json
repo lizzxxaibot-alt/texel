@@ -1,0 +1,9 @@
+{
+  "text": "Temple chamber for an isometric ARPG. Three 64x64 textures: marble flagstones, sandstone brick, jade brick. Each face is unwrapped to its own proportions, then Texel's Apply Density sets 24 texels per metre. Measured after: every edge of every face reads 24.\n\nhttps://z3er1n.itch.io/texel\n\n#pixelart #b3d #lowpoly",
+  "images": [
+    {
+      "path": "C:/Users/opule/Desktop/Make_Money/app_ventures/gumroad/texel/store/stills/shot_temple_square_01_post.jpg",
+      "alt": "A 3D low-poly temple room seen from a high three-quarter angle. A three-step square dais covered in green jade brick sits in a pool of warm light on a flagstone floor, with a sandstone brick block on top. The rest of the room is dim, and two sandstone brick walls meet in the far corner. Every surface shows chunky square pixels of the same size, on the floor, the steps, the block and the walls alike."
+    }
+  ]
+}

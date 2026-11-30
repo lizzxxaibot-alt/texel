@@ -907,3 +907,13 @@ Beats this release earns:
 - **Sat 11-28 §E:** the gallery image for a post-launch feature, carried five weeks. It needs the `brand-visual` loop.
 - **Check Tiling stays barred.** Do not post or imply a gradient tool.
 - **T-023 (HUMAN stop/continue) is still open.** A STOP voids every row here.
+
+## 2026-11-29 21:35Z — `texel-marketing`: Sun slot NOT used (render stopped at the 5-round critic cap); two replies
+
+- **Nothing posted.** The remaining `shot_*` stills were measured per edge and all carry stretched texels on non-square faces (temple Floor 8.6 - 314.9 px/unit against a target of 52). Details in `POSTED.md` 11-29.
+- **A square-texel temple was built** (`promo/temple_square/render_square.py`, every edge asserted at 24 px/unit) and went five critic rounds. Round 5 is ITERATE on the flagstone texture's design. **A sixth round needs the user's go-ahead** (CLAUDE.md §4). The image is `promo/temple_square/round5_NOT_POSTED_1280.png`; do not post it as it stands.
+- **If the user allows a round 6:** repaint the floor in `render_square.py` (pale cool stone, 1-texel speckle or veins so the grid shows), keep the orthographic camera, drop the word "marble" unless it reads as marble.
+- **Off the Sunday list as they stand:** `shot_temple_*`, `shot_dungeon_*`, `shot_shrine_*`, `env_shrine_*`. No per-metre density figure over a box-built render without a per-edge measurement (`promo/temple_square/probe_density.py`).
+- **Mon 11-30 (one capability):** the Diamond-brush before/after still needs a measured visual; Density Zones has none. `promo/densitycap/*` is blocked until 12-16.
+- **Sat 12-05 §E:** weigh a sentence on the density bullet about stretched unwraps; the gallery image for a post-launch feature is carried a sixth week.
+- **A second firing today does not post.** Check Tiling stays barred. **T-023 (HUMAN stop/continue) is still open.**
