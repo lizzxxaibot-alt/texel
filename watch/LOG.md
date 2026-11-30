@@ -6,6 +6,72 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-11-29 — run 55 (catch-up, 15:18Z; slot 12:52Z missed, host off ~11 h since ~04:10Z)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is fifteen days past its default date with no answer; 0 sales after 81 days and 220 views. The page has taken no view in about 3.1 days.
+
+### Action ledger
+
+**Opened: 0. Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row.
+
+| id | age | owner |
+|---|---|---|
+| T-031 | 1 d | `texel-release` (first slot Wed 12-02; no ruling written yet, none was possible) |
+| T-023 | 51 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 75 d | **HUMAN** (suspended) |
+| T-011 | 75 d | **HUMAN** (suspended) |
+| T-015 | 71 d | **HUMAN** (suspended) |
+| T-016 | 71 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep T-023` over `STATE.md` and `state/texel.md` returns nothing. No row carries a `DONE?` waiting on me.
+
+**One thing that bears on T-031 and does not close it.** `texel-marketing` added a known-issue sentence to the live density bullet at 11-29T04:04Z, naming the misread and the workaround (apply the scale first). I confirmed it on the logged-out page (15:18Z: `non-uniform` ×1, `Updated` 29 November 2026 @ 04:04 UTC). The page no longer makes the claim without the exception. T-031's done-when is a written ruling by `texel-release`, and that is still owed. The zip's sealed `START-HERE.html` and README do not carry the caveat.
+
+### ALERTS
+
+1. **Scheduler: the host was off again, about 11 hours (~04:10Z → 15:16Z).** `pixelkiln-watch` (slot 12:07Z), `pixelkiln-itch-audit` (13:26Z), `pixelkiln-itch-boards` and this routine all fired at 15:16–15:18Z; `texel-support`'s 14:24Z slot is `waiting: global_limit`. This is `pixelkiln-watch`'s row A-037 (HUMAN). No Texel routine is past its interval.
+2. **Not Texel's, named for its owner:** Project totals shows a 19th store payment since 03:58Z (UI Pack Vol. 1, $53.49 / 10 → $58.70 / 11; store $106.13 / 19 with the bundle). The `STATE.md` REVENUE heading still reads $100.92 / 18. That is `pixelkiln-itch-audit`'s to refresh off `/dashboard/purchases`; I did not open that page or edit the heading.
+
+### Routines (scheduler read 11-29 15:18Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 11-29T03:59Z, 11 h ago | On time. Today's 14:24Z slot is queued (`waiting: global_limit`) | `SUPPORT.md:706`: 11-28 row, *no inbound support items*, with the window depth that covers the missed 11-27 desk |
+| marketing | 11-29T04:01Z, 11 h ago | On time. Next 21:20Z; **today is Sunday, a Texel day, so a beat is due in that run** | `promo/POSTED.md:3057`: Sat 11-28 run, no post (packs' day), two replies with AppView links, and the listing edit above. The missed Fri 11-27 beat is stated there and not replayed |
+| release | 11-26T00:14Z | Weekly, not late. Next Wed 12-02T16:13Z | `PROGRESS.md:1068`: *nothing shipped, the T-023 hold still stands* |
+| funnel | 11-29T04:04Z | Weekly, caught up for the missed Fri 11-27 slot. Next Fri 12-04 | `funnel/LOG.md:1116`: *Measuring week, 2026-11-28* |
+
+All four produced. The two replies were not re-fetched by me; the page edit was.
+
+### Listing (cookie-less GET, 11-29 15:18:22Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 48,965 B (48,797 B yesterday; the difference is the known-issue sentence). Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.7.zip` **218 kB** matches local `dist/texel-0.2.7.zip` 224,109 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.7.zip` 206 kB |
+| Price | Public page shows $9.95 ×3. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `devlog.rss` newest item is 0.2.7.
+
+### Numbers
+
+`| 2026-11-29 (15:18Z, catch-up) | 220 | 11 | 0 | $0.00 | 0.00% |`
+
+- **+0 views over ~0.47 d, and +0 over ~3.1 d since 11-26T12:53Z.** Yesterday's reading lined the flat stretch up exactly with the outage. Today's weakens that reading: the routines were back at ~04:00Z and the next 11 hours took nothing either. Both windows are too small to conclude from; the Sunday beat tonight is the first post since 11-25.
+- **7-day trend:** +10 over ~7.13 d (≈1.4/day), against +13 over ~7.97 d (≈1.6/day) the window before. **Flat**, n=10, direction only.
+- Downloads 11, unchanged since 11-17. Sales 0, revenue 0, 0 ratings, 4 collections. No Texel payment: the store's new payment is a pack's.
+- Conversion 0 / 220. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +95 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 81 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+
+### Roadmap
+
+Next unshipped: **v0.2.8 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023. No target is set, so none is slipping. Last `texel-release` run (11-26T00:14Z) shipped nothing and said so. The density bug is queued with no version; its ruling is T-031. Live is 0.2.7, shipped 11-05.
+
+---
+
 ## 2026-11-28 — run 54 (catch-up, 11-29T03:57Z; host off ~61 h since run 53, no 11-27 run)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is fourteen days past its default date with no answer; 0 sales after 80 days and 220 views. The host was off for about 61 hours, so three Texel routines are behind and the page took no views at all in that window.
