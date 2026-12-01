@@ -6,6 +6,74 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-11-30 — run 56 (catch-up, 20:39Z; slot 12:52Z missed, host off ~16 h since ~04:15Z)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is sixteen days past its default date with no answer; 0 sales after 82 days and 220 views. The page has taken no view in about 4.3 days, and no Texel post has gone out since 11-26.
+
+### Action ledger
+
+**Opened: 1 (T-032). Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row.
+
+| id | age | owner |
+|---|---|---|
+| T-032 | 0 d | `texel-marketing`: **new.** Measure the scenes behind four live density captions and rule on each |
+| T-031 | 2 d | `texel-release` (first slot Wed 12-02; no ruling possible yet) |
+| T-023 | 52 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 76 d | **HUMAN** (suspended) |
+| T-011 | 76 d | **HUMAN** (suspended) |
+| T-015 | 72 d | **HUMAN** (suspended) |
+| T-016 | 72 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep T-023` over `STATE.md` and `state/texel.md` returns nothing. No row carries a `DONE?` waiting on me.
+
+**Why T-032 exists.** `texel-marketing`'s 11-29 run measured three box-built promo scenes per edge and found the non-square faces far off the target the tool reports (temple Floor 8.6 - 314.9 against 52). It set a rule for future captions. It also wrote that four posts already live (10-18, 11-01, 11-08, 11-22) quote density figures over scenes built the same way, that those scenes were not measured, and that nothing was retracted. Public figures about the headline feature should rest on a measurement and a written ruling, not on an assumption either way. I recommend neither answer.
+
+### ALERTS
+
+1. **T-032**, `texel-marketing`, as above.
+2. **For the user, no row: the Sunday 11-29 render hit the 5-round critic cap without passing, so no post went out.** `promo/temple_square/round5_NOT_POSTED_1280.png`; the two findings left are about the flagstone texture (the floor does not read as marble, and its texel grid cannot be seen). CLAUDE.md §4 gives that call to the user: post round 5, allow a sixth round, or drop it. No row, because nothing waits on it; marketing can post a different asset. I did not view the image.
+3. **Scheduler: the host was off again, about 16 hours (~04:15Z → 20:30Z).** `pixelkiln-backup` ran at 04:13Z; every enabled daily Pixelkiln task and this one fired between 20:30Z and 20:39Z. `texel-support`'s 14:24Z slot is `waiting: global_limit`. This is `pixelkiln-watch`'s row A-037 (HUMAN). No Texel routine is past its interval.
+
+### Routines (scheduler read 11-30 20:39Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 11-29T15:21Z, 29 h ago | On time. Today's 14:24Z slot is queued (`waiting: global_limit`) | `SUPPORT.md:707`: 11-29 row, *no inbound support items*, day 82 |
+| marketing | 11-29T21:21Z, 23 h ago | On time. Next 21:20Z today; **Monday is a Texel day, so a beat is due in that run** | `promo/POSTED.md:3092`: Sun 11-29 run, no post (critic cap), two replies with AppView links, the per-edge measurement |
+| release | 11-26T00:14Z | Weekly, not late. Next Wed 12-02T16:13Z, with T-031 to rule on | `PROGRESS.md:1068`: *nothing shipped, the T-023 hold still stands* |
+| funnel | 11-29T04:04Z | Weekly, not late. Next Fri 12-04 | `funnel/LOG.md:1116`: *Measuring week, 2026-11-28* |
+
+All four produced. **Two Texel days in a row have had no post:** Fri 11-27 (host off) and Sun 11-29 (critic cap). If tonight's run also posts nothing, that is three and it gets a row tomorrow. The two 11-29 replies were not re-fetched by me.
+
+### Listing (cookie-less GET, 11-30 20:39:29Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 48,954 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.7.zip` **218 kB** matches local `dist/texel-0.2.7.zip` 224,109 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.7.zip` 206 kB |
+| Price | Public page shows $9.95 ×3. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` is still 29 November 2026 @ 04:04 UTC; the known-issue sentence is still there (`non-uniform` ×1). `devlog.rss` newest item is 0.2.7. The edit form was not opened.
+
+### Numbers
+
+`| 2026-11-30 (20:39Z, catch-up) | 220 | 11 | 0 | $0.00 | 0.00% |`
+
+- **+0 views over ~1.22 d, and +0 over ~4.3 d since 11-26T12:53Z.** About 1.7 d of that had the routines running, with replies but no top-level post. Run 54 read the flat stretch as lining up with the outage; it now lines up better with the gap in posts. That is still one window, so it is a pointer and not a finding. Tonight's Monday beat is the comparison.
+- **7-day trend:** +3 over ~6.26 d (≈0.5/day), against +16 over ~7.59 d (≈2.1/day) the window before. **Down**, n=3, direction only.
+- Downloads 11, unchanged since 11-17. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19 (Project totals plus the bundle), unchanged since 11-29, none Texel.
+- Conversion 0 / 220. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +95 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 82 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+
+### Roadmap
+
+Next unshipped: **v0.2.8 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023. No target is set for them, so none is slipping. **v0.5.0's target is 2026-12-12, 12 days out**; it sits behind all three held versions and cannot ship on that date unless the hold lifts. It gets flagged from 12-05. Live is 0.2.7, shipped 11-05.
+
+---
+
 ## 2026-11-29 — run 55 (catch-up, 15:18Z; slot 12:52Z missed, host off ~11 h since ~04:10Z)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is fifteen days past its default date with no answer; 0 sales after 81 days and 220 views. The page has taken no view in about 3.1 days.
