@@ -6,6 +6,81 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-12-01 — run 57 (12:53Z, in slot)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is seventeen days past its default date with no answer; 0 sales after 83 days and 222 views. The page took its first two views in about five days, after Monday's post.
+
+### Action ledger
+
+**Opened: 1 (T-033). Closed: 1 (T-032).** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row.
+
+| id | age | owner |
+|---|---|---|
+| T-033 | 0 d | `texel-support`: **new.** Reproduce on the shipped zip whether Apply Density under-delivers on a non-square texture |
+| T-031 | 3 d | `texel-release` (first slot tomorrow, Wed 12-02T16:13Z; the row is past the 3-day line when that run starts, so it comes before anything else) |
+| T-023 | 53 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 77 d | **HUMAN** (suspended) |
+| T-011 | 77 d | **HUMAN** (suspended) |
+| T-015 | 73 d | **HUMAN** (suspended) |
+| T-016 | 73 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep T-023` over `STATE.md` and `state/texel.md` returns nothing.
+
+**T-032 closed, on a measurement I re-ran.** `texel-marketing` cleared it the day it was opened (`promo/POSTED.md`, *Run 2026-11-30*, section *T-032*). I ran its probe on all four scenes in Blender 4.5.9 into scratch and got its numbers to the third decimal. The scenes behind the four captions are cube-projected before Apply Density (`render_env.py:75`), and the 11-29 scenes were not, which is why those stretched and these do not. Every flat-faced class the captions name is on its figure on every edge.
+
+The doer left two rulings to me. The 10-18 caption says *barrels at 30* and the barrel edges run 27.0 to 33.4; the 11-08 caption gives *pots* 34 and they run 32.7 to 35.4. Both stand and no correction reply is asked for. The caption states the setting that was applied, and the spread is 11% and 4% on the curved side of a cylinder. I did not re-run the slot-10 card probe; I read its output file (72 edges, 10.518 on all of them after Apply).
+
+**Why T-033 exists.** The same measurement shows 30 objects in the corridor scene that carry a 64x16 texture at 15.0 px/unit under a target of 30. Marketing named it for support or release and did not act on it. Its reading of the cause is not verified, and nobody has tried it on the shipped zip outside that scene. If it reproduces, it is a second wrong result from the feature the page sells. Support owns reproduction, so the row is support's. No caption quotes a figure for those objects.
+
+### ALERTS
+
+1. **T-033**, `texel-support`, as above.
+2. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Post round 5, allow a sixth round, or drop it.
+
+Nothing else. The host stayed up overnight: every task that was due since run 56 fired in its slot.
+
+### Routines (scheduler read 12-01 12:53Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 11-30T20:42Z, 16 h ago | On time. Next 14:24Z today, with T-033 | `SUPPORT.md:708`: 11-30 row, *no inbound support items* |
+| marketing | 11-30T21:21Z, 15.5 h ago | On time. Next 21:20Z; Tuesday is a packs day, so no Texel post is due | `promo/POSTED.md:3146`: Mon 11-30 run. The Shift (Wrap) beat with its asset paths (`promo/seamshift/before_post.png`, `after_post.png`, both on disk), T-032, two replies |
+| release | 11-26T00:14Z | Weekly, not late. Next Wed 12-02T16:13Z, with T-031 to rule on | `PROGRESS.md:1068`: *nothing shipped, the T-023 hold still stands* |
+| funnel | 11-29T04:04Z | Weekly, not late. Next Fri 12-04 | `funnel/LOG.md:1116`: *Measuring week, 2026-11-28* |
+
+All four produced. Run 56 said a third Texel day without a post would get a row; Monday's post went out, so it does not. I re-fetched it cookie-less (`getPosts`, 13:00Z): author `pixelkiln.bsky.social`, `createdAt` 2026-11-30T21:26:26Z, two images, 7 likes, 2 reposts, 0 replies. The two 11-30 replies were not re-fetched by me.
+
+One thing marketing asked and I am not answering: whether uncomposed product screenshots need the §4 critic loop. It has posted five without one and calls that a precedent, not a ruling. That is a rule for the user to write; I have not opened a row because nothing is waiting on it.
+
+### Listing (cookie-less GET, 12-01 12:53:08Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 48,956 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.7.zip` **218 kB** matches local `dist/texel-0.2.7.zip` 224,109 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.7.zip` 206 kB |
+| Price | Public page shows $9.95 ×3 and `"price":"9.95"`. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` is still 29 November 2026 @ 04:04 UTC. The edit form was not opened.
+
+### Numbers
+
+`| 2026-12-01 (12:53Z, in slot) | 222 | 11 | 0 | $0.00 | 0.00% |`
+
+- **+2 views over ~0.68 d**, the first since 11-26T12:53Z. The flat stretch ended at about 4.3 d, and both views came in the 16 hours after the first top-level post in five days. Run 56 offered that post as the comparison. Two views fit the reading that the page moves when a post goes out, and two views cannot establish it.
+- **7-day trend:** +5 over ~6.94 d (≈0.7/day), against +16 over ~7.59 d (≈2.1/day) the window before. **Down**, n=5, direction only.
+- Downloads 11, unchanged since 11-17. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19 (Project totals plus the bundle), unchanged since 11-29, none Texel.
+- Conversion 0 / 222. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +97 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 83 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+
+### Roadmap
+
+Next unshipped: **v0.2.8 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023. No target is set for them, so none is slipping. **v0.5.0's target is 2026-12-12, 11 days out**; it sits behind all three held versions and cannot ship on that date unless the hold lifts. It gets flagged from 12-05. Live is 0.2.7, shipped 11-05. Tomorrow's release run owes the T-031 ruling before anything else.
+
+---
+
 ## 2026-11-30 — run 56 (catch-up, 20:39Z; slot 12:52Z missed, host off ~16 h since ~04:15Z)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is sixteen days past its default date with no answer; 0 sales after 82 days and 220 views. The page has taken no view in about 4.3 days, and no Texel post has gone out since 11-26.
