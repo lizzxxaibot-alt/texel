@@ -1,0 +1,421 @@
+{
+ "env": "cavern",
+ "blender": "4.5.9 LTS",
+ "summary": {
+  "arch": {
+   "target": 10.0,
+   "objects": 9,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0
+  },
+  "prop": {
+   "target": 28.0,
+   "objects": 12,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0
+  }
+ },
+ "objects": {
+  "Ceiling": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "rock",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Col0": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Col1": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Col2": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Col3": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal0": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal1": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal2": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal3": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal4": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Crystal5": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "crystal Emit",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Drift0": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "snow",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Drift1": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "snow",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Drift2": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "snow",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Snow": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "snow",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Stalag0": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Stalag1": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Stalag2": {
+   "class": "prop",
+   "target": 28.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 28.0,
+   "hi": 28.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Wall-8.5": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Wall8.5": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "WallBack": {
+   "class": "arch",
+   "target": 10.0,
+   "mat": "ice",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 10.0,
+   "hi": 10.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  }
+ }
+}

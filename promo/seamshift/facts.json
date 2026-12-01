@@ -1,0 +1,58 @@
+{
+  "fails": [],
+  "strokes": 28,
+  "brick_indices": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "bricks_tile_under_half_shift": true,
+  "green_indices": [
+    5,
+    6
+  ],
+  "green_texels_before": 38,
+  "vine_rows_left_edge": [
+    2
+  ],
+  "vine_rows_right_edge": [
+    12
+  ],
+  "mode_on_before_shift": false,
+  "shift_result": [
+    "FINISHED"
+  ],
+  "after_equals_independent_roll": true,
+  "texels_changed_by_shift": 76,
+  "changed_texels_not_vine": 0,
+  "green_texels_after": 38,
+  "vine_rows_col15_after": [
+    28
+  ],
+  "vine_rows_col16_after": [
+    18
+  ],
+  "step_at_centre": 10,
+  "index_counts_after": {
+    "1": 573,
+    "2": 117,
+    "3": 117,
+    "4": 179,
+    "5": 32,
+    "6": 6
+  },
+  "area": {
+    "x": 0,
+    "y": 89,
+    "w": 1238,
+    "h": 785
+  },
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users/opule/AppData/Local/Temp/claude/af502bb1ca13086f/5b52ec52-39d4-4329-9865-e9869dd2923d/scratchpad/zip027\\texel\\__init__.py",
+  "tab": "Texel"
+}

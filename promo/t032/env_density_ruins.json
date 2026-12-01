@@ -1,0 +1,459 @@
+{
+ "env": "ruins",
+ "blender": "4.5.9 LTS",
+ "summary": {
+  "arch": {
+   "target": 9.0,
+   "objects": 9,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0
+  },
+  "prop": {
+   "target": 34.0,
+   "objects": 14,
+   "lo": 32.68,
+   "hi": 35.373,
+   "worst_face_ratio": 1.082
+  }
+ },
+ "objects": {
+  "Cap0": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Cap1": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Cap2": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Cap3": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Cap4": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Cap5": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Lintel": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar0": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar1": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar2": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar3": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar4": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pillar5": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Pot0": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "pottery",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 10,
+   "lo": 32.68,
+   "hi": 35.373,
+   "worst_face_ratio": 1.082,
+   "edges": 48
+  },
+  "Pot1": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "pottery",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 10,
+   "lo": 32.68,
+   "hi": 35.373,
+   "worst_face_ratio": 1.082,
+   "edges": 48
+  },
+  "Pot2": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "pottery",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 10,
+   "lo": 32.68,
+   "hi": 35.373,
+   "worst_face_ratio": 1.082,
+   "edges": 48
+  },
+  "Pot3": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "pottery",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 10,
+   "lo": 32.68,
+   "hi": 35.373,
+   "worst_face_ratio": 1.082,
+   "edges": 48
+  },
+  "Rubble0": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Rubble1": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Rubble2": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Rubble3": {
+   "class": "prop",
+   "target": 34.0,
+   "mat": "sandstone",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 34.0,
+   "hi": 34.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Sand": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "sand",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  },
+  "Wall": {
+   "class": "arch",
+   "target": 9.0,
+   "mat": "relief",
+   "px": [
+    64,
+    64
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "faces": 6,
+   "lo": 9.0,
+   "hi": 9.0,
+   "worst_face_ratio": 1.0,
+   "edges": 24
+  }
+ }
+}

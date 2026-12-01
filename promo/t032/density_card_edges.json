@@ -1,0 +1,24 @@
+{
+ "blender": "4.5.9 LTS",
+ "texture_px": [
+  32,
+  32
+ ],
+ "before_edges": {
+  "faces": 18,
+  "edges": 72,
+  "lo": 2.5,
+  "hi": 21.0526,
+  "worst_face_ratio": 1.0
+ },
+ "readout_before": "10.5 px/unit average\nrange 2.5 - 21.1\n8.4x spread",
+ "target": 10.518,
+ "after_edges": {
+  "faces": 18,
+  "edges": 72,
+  "lo": 10.518,
+  "hi": 10.518,
+  "worst_face_ratio": 1.0
+ },
+ "readout_after": "10.5 px/unit average\nrange 10.5 - 10.5\n1.0x spread"
+}

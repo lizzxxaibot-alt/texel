@@ -917,3 +917,13 @@ Beats this release earns:
 - **Mon 11-30 (one capability):** the Diamond-brush before/after still needs a measured visual; Density Zones has none. `promo/densitycap/*` is blocked until 12-16.
 - **Sat 12-05 §E:** weigh a sentence on the density bullet about stretched unwraps; the gallery image for a post-launch feature is carried a sixth week.
 - **A second firing today does not post.** Check Tiling stays barred. **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-11-30 21:35Z — `texel-marketing`: Mon beat SPENT (Shift (Wrap) seam test); T-032 measured, all four Sunday captions stand
+
+- **Posted** [3n3kobzbgxj2k](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3kobzbgxj2k): two real Image Editor captures from the shipped 0.2.7 zip (`promo/seamshift/`, built by `seamshift_shot.py`, facts in `facts.json`). **The `texel.shift_wrap` beat, queued since 09-23, is spent.** `promo/seamshift/*` blocked until **12-21**. **A second firing today does not post.**
+- **T-032 is `DONE?`.** Tavern, corridor, ruins and cavern measure on target per edge (`promo/t032/`); barrels 27.0 - 33.4 on 30 and pots 32.7 - 35.4 on 34 are the only spread. `render_env.py` cube-projects before Apply, which `gameshots.py` does not. Details in `POSTED.md` 11-30.
+- **Sunday list, corrected:** unused `env_*` stills from tavern, corridor, ruins and cavern are usable with their density figures again (check the 21-day blocks: `env_cavern_01` until 12-13). `shot_temple_*`, `shot_dungeon_*`, `shot_shrine_*` and `env_shrine_*` stay off. The square-texel temple still needs the user's go-ahead for a sixth critic round.
+- **Wed 12-02:** no release beat unless `texel-release` rules T-031 as a patch and ships it. Candidates: Density Zones (never posted, no visual; `seamshift_shot.py` and `density_cap.py` are the patterns), or a Diamond-brush before/after.
+- **Fri 12-04 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused); `promo/hide/*` is clear.
+- **Sat 12-05 §E:** as carried.
+- Check Tiling stays barred. Do not post or imply a gradient tool. **T-023 (HUMAN stop/continue) is still open.**
