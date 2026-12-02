@@ -1,0 +1,64 @@
+[env] blender 4.5.9 LTS  zip texel-0.2.7-SHIPPED-2026-11-05.zip  from C:\Users\opule\AppData\Local\Temp\texel_nsq_tuh2iai4\texel\__init__.py
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[ctl-64x64-default] image 64x64  before: readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true area density 16.000 - 16.000
+[ctl-64x64-default] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[ctl-64x64-default] MEASURED after: edges 30.000 - 30.000 px/unit; along U 30.000 - 30.000, along V 30.000 - 30.000; true area density 30.000 - 30.000; target 30.0
+[ctl-64x64-default] every edge on target: True
+Info: 64.0 px/unit average  range 64.0 - 64.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[ctl-64x64-cubeproj] image 64x64  before: readout '64.0 px/unit average | range 64.0 - 64.0 | 1.0x spread', true area density 64.000 - 64.000
+[ctl-64x64-cubeproj] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[ctl-64x64-cubeproj] MEASURED after: edges 30.000 - 30.000 px/unit; along U 30.000 - 30.000, along V 30.000 - 30.000; true area density 30.000 - 30.000; target 30.0
+[ctl-64x64-cubeproj] every edge on target: True
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[wide-default] image 64x16  before: readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true area density 8.000 - 8.000
+[wide-default] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[wide-default] MEASURED after: edges 7.500 - 30.000 px/unit; along U 30.000 - 30.000, along V 7.500 - 7.500; true area density 15.000 - 15.000; target 30.0
+[wide-default] every edge on target: False
+Info: 32.0 px/unit average  range 32.0 - 32.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[wide-cubeproj] image 64x16  before: readout '32.0 px/unit average | range 32.0 - 32.0 | 1.0x spread', true area density 16.000 - 16.000
+[wide-cubeproj] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[wide-cubeproj] MEASURED after: edges 15.000 - 15.000 px/unit; along U 15.000 - 15.000, along V 15.000 - 15.000; true area density 15.000 - 15.000; target 30.0
+[wide-cubeproj] every edge on target: False
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[tall-default] image 16x64  before: readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true area density 8.000 - 8.000
+[tall-default] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[tall-default] MEASURED after: edges 7.500 - 30.000 px/unit; along U 7.500 - 7.500, along V 30.000 - 30.000; true area density 15.000 - 15.000; target 30.0
+[tall-default] every edge on target: False
+Info: 32.0 px/unit average  range 32.0 - 32.0  1.0x spread
+Info: 1 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[plane-wide] image 64x16  before: readout '32.0 px/unit average | range 32.0 - 32.0 | 1.0x spread', true area density 16.000 - 16.000
+[plane-wide] apply says '1 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[plane-wide] MEASURED after: edges 7.500 - 30.000 px/unit; along U 30.000 - 30.000, along V 7.500 - 7.500; true area density 15.000 - 15.000; target 30.0
+[plane-wide] every edge on target: False
+Info: 32.0 px/unit average  range 32.0 - 32.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[wide-128x32] image 128x32  before: readout '32.0 px/unit average | range 32.0 - 32.0 | 1.0x spread', true area density 16.000 - 16.000
+[wide-128x32] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[wide-128x32] MEASURED after: edges 7.500 - 30.000 px/unit; along U 30.000 - 30.000, along V 7.500 - 7.500; true area density 15.000 - 15.000; target 30.0
+[wide-128x32] every edge on target: False
+Info: 16.0 px/unit average  range 16.0 - 16.0  1.0x spread
+Info: 6 faces set to 30.0 px/unit
+Info: 30.0 px/unit average  range 30.0 - 30.0  1.0x spread
+[wide-64x32] image 64x32  before: readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true area density 11.314 - 11.314
+[wide-64x32] apply says '6 faces set to 30.0 px/unit'; readout after '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread'
+[wide-64x32] MEASURED after: edges 15.000 - 30.000 px/unit; along U 30.000 - 30.000, along V 15.000 - 15.000; true area density 21.213 - 21.213; target 30.0
+[wide-64x32] every edge on target: False
+Info: 4 UVs snapped to the 64px grid
+[snap] '4 UVs snapped to the 64px grid'
+[snap] plane-wide 64x16 after Snap: u in px [7.0, 56.0, 56.0, 7.0] on-grid True; v in px [4.75, 4.75, 11.25, 11.25] on-grid False
+RESULT: controls on target: True; non-square cases off target: 6 of 6 ['wide-default', 'wide-cubeproj', 'tall-default', 'plane-wide', 'wide-128x32', 'wide-64x32']; snap V on 16 px grid: False
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:33:45)
+
+Blender quit

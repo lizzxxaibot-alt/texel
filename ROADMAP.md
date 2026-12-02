@@ -573,6 +573,57 @@ face's UVs evenly about its centre, so it never removes stretch that is already
 in the UVs (4 of 6 Plank faces stay at 2:1 with scale applied). A per-axis
 option would be a feature, and nobody has asked for it.
 
+#### BUG — Detect, Apply Density and Snap UVs treat a non-square texture as square · reproduced by `texel-support` 2026-12-01 (`ACTIONS.md` T-033) · **QUEUED, no version and no date (releases held under T-023)**
+**Reproduced on the shipped `texel-0.2.7-SHIPPED-2026-11-05.zip` (byte-identical
+to `dist/texel-0.2.7.zip`), Blender 4.5.9 LTS**
+(`repro/density_nonsquare_20261201/verify.py`, `output.txt`). First seen by
+`texel-marketing` in the corridor scene's 64x16 strips; nobody outside has
+reported it, so it is not a tally entry.
+
+`tex_density._texture_size` returns `max(image.size)` and every density formula
+squares that one number, so a 64x16 image is measured as 64x64.
+`TEXEL_OT_snap_uvs` passes `(size, size)` to `snap_uv_to_grid` for the same
+reason. Target 30 px/unit on a 1 m default cube, measured with the image's real
+width and height:
+
+| texture | unwrap | readout after Apply | along U | along V | true area density |
+|---|---|---|---|---|---|
+| 64x64 (control) | default, and cube-projected | 30.0, 1.0x | 30.0 | 30.0 | **30.0** |
+| 64x16 | default | 30.0, 1.0x | 30.0 | 7.5 | **15.0** |
+| 64x16 | cube-projected first | 30.0, 1.0x | 15.0 | 15.0 | **15.0** |
+| 16x64 | default | 30.0, 1.0x | 7.5 | 30.0 | **15.0** |
+| 128x32 | default | 30.0, 1.0x | 30.0 | 7.5 | **15.0** |
+| 64x32 | default | 30.0, 1.0x | 30.0 | 15.0 | **21.2** |
+
+The delivered area density is `target * sqrt(short side / long side)`: half the
+target at 4:1, 71% at 2:1. Detect has the same error before Apply (a 64x16 cube
+reads 16.0 and is 8.0). **Smallest case:** a default plane with a 64x16 image,
+no other step: Detect reads 32.0, the plane is 32 px/unit along U and 8 along V.
+It does not need a cube projection. With Blender's default unwrap the long
+image axis lands on target and the short one falls short; a cube projection
+corrects the aspect first, so both axes land on the same wrong figure, which is
+the 15.0 in the corridor scene. **Snap UVs to Pixels** on the same 64x16 plane
+snaps V to the 64 grid: v = 0.30 and 0.71 land at 4.75 and 11.25 px, a quarter
+texel off a corner, while the status line says *snapped to the 64px grid*.
+
+**How a user gets a non-square image:** any imported one, and inside the add-on
+Trim to Content (`tex_sprite.py:261`, `img.scale(c.w, c.h)`). The second route
+is read from the code and was not run. New Canvas, Add 1m Cube and Canvas
+Resize all make square images and are unaffected.
+
+**Not data loss, not a crash: queued, does not jump.** It is the second wrong
+reading from Detect/Apply Density after the 11-26 entry above, and
+`texel-release` should weigh the two together when it rules on T-031.
+
+**Fix:** carry `(w, h)` through `_open`; `texel_density` and
+`uv_scale_for_density` use `w * h` in place of `tex_size ** 2`; Snap passes
+`(w, h)`. That makes the readout and the area density true. Hitting the target
+on both axes of a default-unwrapped face also needs a per-axis UV scale, which
+is the feature named under the 11-26 entry. **Regression case:** `plane-wide`
+and `wide-cubeproj` in `verify.py`; readout must equal true area density within
+0.01 and snapped V must be an integer in the image's own pixels, and both must
+fail on the 0.2.7 zip (they do: `RESULT` line).
+
 ### v0.2.6 — "Pressure" · **RELEASED 2026-10-28**, a week late, partial as forecast
 **Live-page read-back, 2026-10-28 ~16:20Z (the gate, taken before this tick was
 written; this line is NOT in the 0.2.6 zip, which says "BUILT"):** cookie-less
