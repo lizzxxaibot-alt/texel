@@ -65,7 +65,7 @@
 <header>
   <h1>Texel<span>.</span></h1>
   <div class="sub">Pixel art painted on the model, in Blender — and animated.</div>
-  <div class="ver">v0.2.7 &nbsp;·&nbsp; Pixelkiln</div>
+  <div class="ver">v0.2.8 &nbsp;·&nbsp; Pixelkiln</div>
 </header>
 
 <p><strong>Thank you for buying this.</strong> It is a small tool from a small
@@ -277,10 +277,18 @@ no pro tier.</p>
         the sidebar. A hidden track now stays hidden on every frame and is left
         out of the sprite sheet, JSON and GIF. Both were asked for by users</td>
       <td>done</td></tr>
-  <tr><td><strong>v0.2.8</strong> Gradient</td>
-      <td>A gradient that dithers between two palette colours. Moved from
-        4 Nov so the two fixes above could go first. It missed 11 Nov and
-        has not shipped</td>
+  <tr><td><strong>v0.2.8</strong> Density fix</td>
+      <td><strong>2 Dec 2026, a patch.</strong> Detect and Apply Density were
+        wrong on a non-square image (half the target on 64x16) and on an
+        object with unapplied non-uniform scale, while the readout said the
+        target. Snap UVs used the wrong grid for V on a non-square image. All
+        fixed. If you ran Apply Density on either kind of object before, run
+        it again</td>
+      <td>done</td></tr>
+  <tr><td><strong>v0.2.9</strong> Gradient</td>
+      <td>A gradient that dithers between two palette colours. It was v0.2.8
+        until the patch above took the number. It missed 11 Nov and has not
+        shipped</td>
       <td>no date yet</td></tr>
   <tr><td><strong>v0.3</strong> Tileset</td>
       <td>Tileset slicing, a tile palette to stamp from, per-tileset seam
@@ -293,10 +301,10 @@ no pro tier.</p>
   <tr><td><strong>v0.5</strong> Lit</td>
       <td>Normal, emission and AO maps generated from the indexed art;
         per-index material slots</td>
-      <td>12 Dec 2026</td></tr>
+      <td>no date yet</td></tr>
   <tr><td><strong>v1.0</strong> Studio</td>
       <td>Tweening between key cels, a dope sheet, a project file</td>
-      <td>30 Jan 2027</td></tr>
+      <td>no date yet</td></tr>
 </table>
 
 <p><span style="color:var(--dim)"><strong>Ordered easiest first</strong> — a
@@ -339,7 +347,7 @@ asked for the difference.</strong></p>
 
 
 <footer>
-  <p><strong>Texel</strong> by Pixelkiln · v0.2.7 ·
+  <p><strong>Texel</strong> by Pixelkiln · v0.2.8 ·
      <a href="https://mintworks.cc/texel">mintworks.cc/texel</a></p>
   <p style="margin-top:10px">Texel was built with AI assistance; every feature
      described here was tested in Blender 4.5.9 and the test suite ships in the

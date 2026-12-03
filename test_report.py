@@ -92,6 +92,15 @@ check("a custom limit is honoured",
 check("a limit of one degrades to one char per line",
       Rp.status_lines("ab", 1) == ["a", "b"], Rp.status_lines("ab", 1))
 
+# the grid Snap UVs names (0.2.8): both sides when the image is not square
+check("a square grid is named by one side", Rp.grid_label(64, 64) == "64px", Rp.grid_label(64, 64))
+check("a non-square grid is named by both sides",
+      Rp.grid_label(64, 16) == "64x16px" and Rp.grid_label(16, 64) == "16x64px",
+      (Rp.grid_label(64, 16), Rp.grid_label(16, 64)))
+check("the snap status still fits the sidebar when wrapped",
+      all(len(x) <= Rp.LIMIT for x in
+          Rp.status_lines(f"4096 UVs snapped to the {Rp.grid_label(1024, 256)} grid")))
+
 print()
 if fails:
     print(f"{len(fails)} FAILED: {fails}"); sys.exit(1)

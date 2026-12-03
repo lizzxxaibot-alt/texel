@@ -29,7 +29,30 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.join(os.environ["TEMP"], "texel_store_check")
-VER = "5.2"                       # the Store package is Blender 5.2.1
+PKG = "BlenderFoundation.Blender"
+
+
+def store_version() -> tuple[str, str]:
+    """(full version, "major.minor") of the installed Store package.
+
+    Asked of Windows on every run. This was a constant, "5.2", until
+    2026-12-02: the Store updated Blender to 5.3.0 by itself, the runner went
+    on being written into the 5.2 config folder, 5.3 never read it, and all 13
+    suites timed out with empty logs. A harness that names a version the
+    machine no longer has cannot test anything.
+    """
+    out = subprocess.run(
+        ["powershell", "-NoProfile", "-Command",
+         f"(Get-AppxPackage {PKG}).Version"],
+        capture_output=True, text=True).stdout.strip()
+    parts = out.split(".")
+    if len(parts) < 2 or not parts[0].isdigit():
+        sys.exit(f"cannot read the Store Blender version (got {out!r}); "
+                 "is the Store build installed?")
+    return out, f"{parts[0]}.{parts[1]}"
+
+
+FULL_VER, VER = store_version()
 
 # The Store build is an MSIX package, so its %APPDATA% is REDIRECTED into the
 # package's private store. A runner dropped in the ordinary
@@ -156,8 +179,17 @@ def one(job, budget=300):
     report = os.path.join(WORK, "report.txt")
     for f in ("job.txt", "report.txt"):
         p = os.path.join(WORK, f)
-        if os.path.exists(p):
-            os.remove(p)
+        # the Blender from the previous job can still hold report.txt for a
+        # moment after taskkill returns (seen on Store 5.3.0, 2026-12-02)
+        for _ in range(20):
+            try:
+                if os.path.exists(p):
+                    os.remove(p)
+                break
+            except PermissionError:
+                time.sleep(0.5)
+        else:
+            sys.exit(f"cannot clear {p}: still locked after 10 s")
     with open(os.path.join(WORK, "job.txt"), "w", encoding="utf-8") as fh:
         fh.write(job)
 
@@ -196,7 +228,7 @@ def main():
     with open(RUNNER, "w", encoding="utf-8") as fh:
         fh.write(src)
     print(f"runner  -> {RUNNER}")
-    print("target  -> Microsoft Store Blender 5.2.1 (launched via the app alias)")
+    print(f"target  -> Microsoft Store Blender {FULL_VER} (launched via the app alias)")
     for name, why in NOT_ON_STORE.items():
         print(f"NOT RUN -> {name}: {why}")
     print()

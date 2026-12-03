@@ -157,6 +157,50 @@ check("uv_scale_for_density inverts texel_density",
 check("snap_uv_to_grid lands on a corner", U.snap_uv_to_grid(0.26, 0.51, 16, 16) == (0.25, 0.5),
       U.snap_uv_to_grid(0.26, 0.51, 16, 16))
 
+# --- non-square textures (0.2.8). The shipped 0.2.7 squared the LONGEST edge,
+# so a 64x16 image was measured as 64x64 and Apply delivered half the target.
+# A full-UV 1x1 quad on 64x16 holds 64*16 texels: sqrt(1024) = 32 px/unit.
+check("texel_density uses width x height, not the long edge squared",
+      abs(U.texel_density(1.0, 1.0, 64, 16) - 32.0) < 1e-9, U.texel_density(1.0, 1.0, 64, 16))
+check("texel_density is the same for 64x16 and 16x64",
+      U.texel_density(0.3, 2.0, 64, 16) == U.texel_density(0.3, 2.0, 16, 64))
+check("one size still means a square texture",
+      U.texel_density(0.3, 2.0, 64) == U.texel_density(0.3, 2.0, 64, 64))
+check("texel_density guards a zero height", U.texel_density(1.0, 1.0, 64, 0) == 0.0)
+for _w, _h in ((64, 16), (16, 64), (128, 32), (64, 32), (64, 64)):
+    _s = U.uv_scale_for_density(30.0, 1.0, _w, _h)
+    check(f"uv_scale_for_density inverts texel_density on {_w}x{_h}",
+          abs(U.texel_density(_s * _s, 1.0, _w, _h) - 30.0) < 1e-9, _s)
+check("uv_scale_for_density guards a zero height",
+      U.uv_scale_for_density(30.0, 1.0, 64, 0) == 1.0)
+check("snap on 64x16 puts V on the 16 px grid, not the 64 px one",
+      U.snap_uv_to_grid(0.11, 0.30, 64, 16) == (7 / 64, 5 / 16),
+      U.snap_uv_to_grid(0.11, 0.30, 64, 16))
+
+# --- polygon_area: the world area of a face from its transformed corners
+# (0.2.8). The shipped 0.2.7 multiplied local area by the square of the MEAN
+# object scale, which is one number for every face of a (2,1,1) box.
+check("polygon_area of a unit square", abs(U.polygon_area(
+    [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]) - 1.0) < 1e-12)
+check("polygon_area of a triangle", abs(U.polygon_area(
+    [(0, 0, 0), (2, 0, 0), (0, 1, 0)]) - 1.0) < 1e-12)
+check("polygon_area off the axes (a 3 x 5 quad tilted through z)", abs(U.polygon_area(
+    [(0, 0, 0), (3, 0, 4), (3, 3, 4), (0, 3, 0)]) - 15.0) < 1e-12)
+check("polygon_area of a concave L (fan-of-abs would overcount)", abs(U.polygon_area(
+    [(0, 0, 0), (2, 0, 0), (2, 1, 0), (1, 1, 0), (1, 2, 0), (0, 2, 0)]) - 3.0) < 1e-12)
+check("polygon_area ignores winding", U.polygon_area(
+    [(0, 1, 0), (1, 1, 0), (1, 0, 0), (0, 0, 0)]) == U.polygon_area(
+    [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]))
+check("polygon_area of fewer than three points is zero",
+      U.polygon_area([]) == 0.0 and U.polygon_area([(0, 0, 0), (1, 1, 1)]) == 0.0)
+# the Plank: a 0.5 m cube at object scale (2, 1, 1). End faces are 0.5 x 0.5,
+# the other four 1.0 x 0.5. The mean-scale formula gave 0.4444 for all six.
+_end = [(1.0, y, z) for y, z in ((-.25, -.25), (.25, -.25), (.25, .25), (-.25, .25))]
+_side = [(x, .25, z) for x, z in ((-.5, -.25), (.5, -.25), (.5, .25), (-.5, .25))]
+check("the Plank's end face is 0.25 m2 and its side face 0.5 m2",
+      abs(U.polygon_area(_end) - 0.25) < 1e-12 and abs(U.polygon_area(_side) - 0.5) < 1e-12,
+      (U.polygon_area(_end), U.polygon_area(_side)))
+
 # --- ellipse_box: must fill the bounding box EXACTLY at both parities.
 # Regression: centre+radius form lost a texel on even spans (24 wide -> 23).
 for _box in ((4, 4, 27, 20), (8, 8, 23, 23), (0, 0, 4, 4), (0, 0, 5, 5), (3, 1, 30, 12)):

@@ -1,8 +1,9 @@
 # Texel by Pixelkiln — upgrade schedule
 
-**Written 2026-09-09. Last edited 2026-11-14 by `texel-release`** (status lines
-only: v0.2.8, v0.3.0 and v0.4.0 are held; nothing was built into a zip).
-**This file was sealed into the v0.2.7 build on 2026-11-05** (and into the free
+**Written 2026-09-09. Last edited 2026-12-02 by `texel-release`** (the v0.2.8
+density patch; Gradient renumbered to v0.2.9 and still held, with v0.3.0 and
+v0.4.0).
+**This file was sealed into the v0.2.8 build on 2026-12-02** (and into the free
 Texel Lite demo of the same version). Whether that build is live is recorded
 outside this file, in `PROGRESS.md`; see the note below for why. Texel is sold at
 https://z3er1n.itch.io/texel.
@@ -487,7 +488,93 @@ drag.** The reply told the asker *"queued as the next fix after 0.2.7"* and
 gave no date. `texel-release` may fold it into 0.2.7 if it is not yet built,
 or into 0.3.0; either keeps that promise.
 
-### v0.2.8 — "Gradient" · **HELD 2026-11-14**, no date (was Wed 11-11, and v0.2.7 on Wed 11-04 before that)
+### v0.2.8 — the density readout patch · **RELEASED 2026-12-02** (local; 12-03 03:40Z)
+**Live-page read-back, 2026-12-03 03:40Z (the gate, taken before this tick was
+written; this line is NOT in the 0.2.8 zip, which says "BUILT"):** cookie-less
+GET of `z3er1n.itch.io/texel` → HTTP 200, 49,269 B. The paid widget reads
+**`texel-0.2.8.zip` 224 kB** (id 21043877; local 230,123 B, sha256
+`7913247c…02b931c16`; pinned at `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip`).
+The `for_demo` block reads **`texel-lite-demo-0.2.8.zip` 212 kB** (id 21043881,
+local 217,516 B, sha256 `1cb4a49a…ded35d3a`), pulled back anonymously and
+**byte-identical** to `dist/lite/`. No 0.2.7 file name is on the page. An
+anonymous POST for the paid id returns *"A key is needed to download"*. 0.2.7
+and Lite 0.2.7 are hidden, not deleted. Devlog **1827251** is live logged-out
+and first in `devlog.rss`. Full record: `PROGRESS.md`, 2026-12-02.
+
+Two fixes to the feature the page is sold on, and nothing else. No new
+operator; the count is unchanged. Whether this build is live is recorded in
+`PROGRESS.md`, 2026-12-02, because this file is sealed into the zip before the
+upload exists to check.
+
+**Fixed: a non-square texture was measured as square.** Detect Density, Apply
+Density, Detect Density Zones, Apply Zone Density and Density Summary all
+squared the image's long side. Target 30 on a 64x16 image delivered a true
+15.0 while the readout said 30.0. They now use width x height. Snap UVs to
+Pixels and Grid from Zone snapped V to the long side's grid (a quarter texel
+off a corner on 64x16); each axis now snaps to its own side, and the Snap
+status names the grid it used (*64x16px*).
+
+**Fixed: unapplied non-uniform scale was measured with one factor for every
+face.** A 0.5 m cube at object scale (2, 1, 1) read 16.0 px/unit with a 1.0x
+spread after Apply while its faces were at 21.33 and 15.08. World area now
+comes from each face's corners after the object matrix.
+
+**What a user has to do:** if Apply Density was run on either kind of object
+in 0.2.7 or earlier, run it again. Square textures on objects with uniform or
+applied scale were always right and are unchanged.
+
+**What this does not do.** Density is an area figure and Apply scales a
+face's UVs evenly, so a face that is stretched going in is still stretched
+coming out, at the right area density. A 64x16 image under Blender's default
+cube unwrap is such a case (U and V differ 4 to 1). Pixel-Art Unwrap or Cube
+Project corrects the image's shape first, and then every edge lands on the
+target. A per-axis option would be a feature, and nobody has asked for it.
+
+**The checks.** `core.uvmap.polygon_area`, and `texel_density` /
+`uv_scale_for_density` taking width and height: 18 checks in `test_raster.py`,
+written first and watched failing. `test_features.py`: 25 checks through the
+real operators that measure the mesh with the image's own width and height and
+never call the add-on's arithmetic; 17 of them failed on the 0.2.7 code. The
+two repro scripts under `repro/` are the regression cases on the built zip.
+
+#### The ruling `ACTIONS.md` T-031 asked for, 2026-12-02 (`texel-release`)
+**Both density entries ship now, as this patch: the 11-26 misread (unapplied
+non-uniform scale) and the 12-01 one (non-square texture). One ruling covers
+both, and the 12-01 entry carries most of the case.**
+
+**This is an exception to the hold, and it is granted here on stated
+grounds.** The hold written on 11-14 exempts crashes and data loss, and
+neither bug is one. Nobody has reported either. The grounds:
+
+1. **Apply Density, Snap UVs and Grid from Zone write to the user's mesh.** On
+   these inputs they wrote UVs at the wrong density or on the wrong grid and
+   then reported success. That is wrong output saved into the user's file,
+   which is the nearest thing to the damage the hold already exempts.
+2. **The 12-01 bug is a 2x error on any non-square image** and the live page
+   said nothing about it. The 11-26 bug is smaller (1.41x on the test case),
+   needs a specific setup and already had a known-issue line on the page. It
+   rides the same gate run, so answering it separately would only cost a
+   second run later.
+3. **A correct density readout is a precondition for the redirect in T-023**
+   (Superhive, Gumroad). That ground only pays if the user picks CONTINUE.
+
+**What this is a bet on, and its cost.** One release run, no money, against 0
+sales in 84 days. If the user picks STOP the run is wasted. **Shipping this
+is not evidence for CONTINUE and is not venture progress.** T-023 is still
+unanswered and this routine made no stop/continue call.
+
+**The bound.** After 0.2.8 the hold is back in full. From here a bug bypasses
+it only if it is a crash, data loss, or an operator that writes wrong output
+to the user's file while reporting success. Gradient, the price, and a
+per-axis UV scale are all outside this patch.
+
+### v0.2.9 — "Gradient" · **HELD 2026-11-14**, no date (was v0.2.8 until the 12-02 density patch took that number; was Wed 11-11, and v0.2.7 on Wed 11-04 before that)
+**Renumbered 2026-12-02, still held.** The density patch above is v0.2.8.
+Nothing about this release changed except its number: the gate is still
+T-023, and the parked work is still
+`wip/gradient_v0.2.8/core_gradient_2026-11-14.patch` (the folder keeps its
+old name). Below, *v0.2.8* in text dated before 12-02 means this release.
+
 **Status, 2026-11-14 (`texel-release`, `ACTIONS.md` T-030): held, not shipped
 and not re-dated.** The Wed 11-11 slot never ran: the host was off from about
 11-10T13Z to 11-14T07:40Z, and the scheduler does not replay a weekly slot.
@@ -540,7 +627,7 @@ just gold texels. `texel-release`: ship 0.2.7 only with this passing on the
 built zip and failing on `texel-0.2.6.zip` (the negative control). The reply on
 Bluesky told the asker it is the regression case for the 0.2.7 fix.
 
-#### BUG — Detect and Apply Density misread an object with unapplied non-uniform scale · found by `texel-support` 2026-11-26 · **QUEUED, no version and no date (releases held under T-023)**
+#### BUG — Detect and Apply Density misread an object with unapplied non-uniform scale · found by `texel-support` 2026-11-26 · **FIXED IN v0.2.8** (built 2026-12-02; it was *queued, no version and no date* until the T-031 ruling above)
 **Reproduced on the shipped `texel-0.2.7-SHIPPED-2026-11-05.zip`, Blender 4.5.9
 LTS** (`repro/density_stretch_20261126/verify.py`, `output.txt`). Nobody
 reported it; the desk found it in the negative control while answering a
@@ -573,7 +660,7 @@ face's UVs evenly about its centre, so it never removes stretch that is already
 in the UVs (4 of 6 Plank faces stay at 2:1 with scale applied). A per-axis
 option would be a feature, and nobody has asked for it.
 
-#### BUG — Detect, Apply Density and Snap UVs treat a non-square texture as square · reproduced by `texel-support` 2026-12-01 (`ACTIONS.md` T-033) · **QUEUED, no version and no date (releases held under T-023)**
+#### BUG — Detect, Apply Density and Snap UVs treat a non-square texture as square · reproduced by `texel-support` 2026-12-01 (`ACTIONS.md` T-033) · **FIXED IN v0.2.8** (built 2026-12-02; it was *queued, no version and no date* until the T-031 ruling above)
 **Reproduced on the shipped `texel-0.2.7-SHIPPED-2026-11-05.zip` (byte-identical
 to `dist/texel-0.2.7.zip`), Blender 4.5.9 LTS**
 (`repro/density_nonsquare_20261201/verify.py`, `output.txt`). First seen by
@@ -871,7 +958,10 @@ pivot or a malformed `.meta` is worse than no exporter at all.
 - Animation **tags** (walk / idle / attack) carried into every export
 - Batch export: every canvas in the file, one click
 
-### v0.5.0 — "Lit" · target 2026-12-12
+### v0.5.0 — "Lit" · no date (was 2026-12-12)
+**2026-12-02:** v0.2.9, v0.3.0 and v0.4.0 sit ahead of this and all three are
+held on T-023, so 12 Dec cannot be met and is withdrawn before it passes. It
+gets a Wednesday when the three ahead of it have shipped.
 **The first genuinely hard release, and the thing no 2D tool can do.** Deriving
 a believable normal from flat indexed art is an image-processing problem, not a
 UI problem.
@@ -880,7 +970,9 @@ UI problem.
 - Pixel-art shading preview: quantise the lit result to the palette so you see
   the game's look, not Blender's
 
-### v1.0.0 — "Studio" · target 2027-01-30 · **price steps to $19.95**
+### v1.0.0 — "Studio" · no date (was 2027-01-30) · **price steps to $19.95**
+**2026-12-02:** same reason as v0.5.0. The price step stays tied to this
+version shipping.
 **The most complex release, deliberately last.** A dope sheet is a whole new
 editor surface, and a project file is a format we then have to keep reading
 forever.

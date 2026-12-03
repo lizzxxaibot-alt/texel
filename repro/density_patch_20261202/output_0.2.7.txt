@@ -1,0 +1,8 @@
+[env] blender 4.5.9 LTS  zip texel-0.2.7-SHIPPED-2026-11-05.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_ujkpl573\texel\__init__.py
+[FAIL] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [21.33, 15.08, 21.33, 15.08, 15.08, 15.08]
+[FAIL] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 15.000 - 15.000
+[FAIL] plane-wide: the true area density is the target (30)  true 15.000 - 15.000
+[FAIL] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 15.000 - 15.000
+[FAIL] wide-cubeproj: the true area density is the target (30)  true 15.000 - 15.000
+[FAIL] snap: V on the 64x16 plane is whole pixels of 16  v in px [4.75, 4.75, 11.25, 11.25]; status '4 UVs snapped to the 64px grid'
+RESULT texel-0.2.7-SHIPPED-2026-11-05.zip: 6 FAILED: ['Plank: true per-face density equals the readout within 0.01', 'plane-wide: readout equals the true area density within 0.01', 'plane-wide: the true area density is the target (30)', 'wide-cubeproj: readout equals the true area density within 0.01', 'wide-cubeproj: the true area density is the target (30)', 'snap: V on the 64x16 plane is whole pixels of 16']

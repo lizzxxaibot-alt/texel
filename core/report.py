@@ -29,6 +29,15 @@ def density_status(lo: float, hi: float, avg: float) -> str:
     return f"{avg:.1f} px/unit average\nrange {lo:.1f} - {hi:.1f}\n{spread}"
 
 
+def grid_label(w: int, h: int) -> str:
+    """Name a texture's pixel grid: "64px" when square, "64x16px" when not.
+
+    Snap UVs prints this. On a non-square image "the 64px grid" would name a
+    grid that only one of the two axes was snapped to.
+    """
+    return f"{w}px" if w == h else f"{w}x{h}px"
+
+
 def status_lines(text: str, limit: int = LIMIT) -> list[str]:
     """Split a status into lines no wider than `limit` characters.
 

@@ -96,6 +96,23 @@ mushy there. So:
 - **Snap UVs to Pixels** moves every UV onto the nearest texel corner, which
   kills half-pixel seams.
 
+Two things about the number itself:
+
+- **It is an area figure.** Each face's density is the square root of the
+  texels it holds over its world area. On a face whose texels are stretched,
+  that is the mean of the two directions, and Apply Density scales a face's UVs
+  evenly, so it sets the amount of texture and leaves a stretch as it found it.
+  A non-square image under Blender's default unwrap is the usual way to get
+  one: unwrap with **Pixel-Art Unwrap** (or Cube Project) first, which corrects
+  for the image's shape, and every edge lands on the target.
+- **Fixed in 0.2.8:** Detect, Apply and the zone tools measured a non-square
+  image as if it were square on its long side, and measured an object with
+  unapplied non-uniform scale with one area factor for every face. Both gave a
+  readout that said the target while the mesh was off it (half the target on a
+  64x16 image). Snap UVs and Grid from Zone also snapped V to the wrong grid on
+  a non-square image. If you ran Apply Density on either kind of object in
+  0.2.7 or earlier, run it again.
+
 ## Known limits, stated plainly
 
 - The canvas is **indexed to 255 colours plus transparent**. Opening an existing

@@ -617,6 +617,174 @@ with bpy.context.temp_override(**ctx):
     check("a static layer's eye still toggles just that layer",
           not st_layer.visible and not tc.track_hidden("Static"))
 
+# ------------------------------------------- density: the readout must be true
+# 0.2.8. Two wrong readings shipped in 0.2.7 (ACTIONS.md T-031, T-033):
+#   - an object with unapplied non-uniform scale was measured with ONE area
+#     factor for every face (the Plank: readout 16.0 / 1.0x, truth 21.33 / 15.08)
+#   - a non-square texture was measured as if square on its long edge
+#     (64x16, target 30: readout 30.0, truth 15.0), and Snap used the 64 grid
+#     for V
+# Everything below measures the mesh itself, with the image's real width and
+# height and the object matrix, and never calls the add-on's own arithmetic.
+import bmesh as _bm_mod
+
+
+def _dens_material(name, w, h):
+    im = bpy.data.images.new(name, w, h, alpha=True)
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    node = mat.node_tree.nodes.new("ShaderNodeTexImage")
+    node.image = im
+    mat.node_tree.nodes.active = node      # cube_project reads its aspect here
+    return mat
+
+
+def _dens_object(name, w, h, kind="cube", size=1.0, scale=(1, 1, 1), cubeproj=False):
+    if kind == "cube":
+        bpy.ops.mesh.primitive_cube_add(size=size)
+    else:
+        bpy.ops.mesh.primitive_plane_add(size=size)
+    o = bpy.context.active_object
+    o.name = name
+    o.scale = scale
+    o.data.materials.append(_dens_material(name, w, h))
+    if cubeproj:
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action="SELECT")
+        bpy.ops.uv.cube_project(cube_size=1.0)
+        bpy.ops.object.mode_set(mode="OBJECT")
+    bpy.context.view_layer.update()
+    bpy.context.view_layer.objects.active = o
+    return o
+
+
+def _dens_measure(o, w, h):
+    """(true area density per face, px/unit along every edge), from the mesh."""
+    bm = _bm_mod.new()
+    bm.from_mesh(o.data)
+    uvl = bm.loops.layers.uv.active
+    mw = o.matrix_world
+    faces, edges = [], []
+    for f in bm.faces:
+        loops = list(f.loops)
+        for i, l in enumerate(loops):
+            n = loops[(i + 1) % len(loops)]
+            wl = ((mw @ n.vert.co) - (mw @ l.vert.co)).length
+            du = (n[uvl].uv[0] - l[uvl].uv[0]) * w
+            dv = (n[uvl].uv[1] - l[uvl].uv[1]) * h
+            edges.append((du * du + dv * dv) ** 0.5 / wl)
+        uv = [l[uvl].uv for l in loops]
+        ua = sum(abs((uv[i][0] - uv[0][0]) * (uv[i + 1][1] - uv[0][1])
+                     - (uv[i + 1][0] - uv[0][0]) * (uv[i][1] - uv[0][1])) * 0.5
+                 for i in range(1, len(uv) - 1))
+        wa = sum(((mw @ loops[i].vert.co - mw @ loops[0].vert.co)
+                  .cross(mw @ loops[i + 1].vert.co - mw @ loops[0].vert.co)).length * 0.5
+                 for i in range(1, len(loops) - 1))
+        faces.append((ua * w * h / wa) ** 0.5)
+    bm.free()
+    return faces, edges
+
+
+def _dens_readout():
+    """(avg, lo, hi) as the panel prints them, after a Detect."""
+    bpy.ops.texel.density_detect()
+    s = bpy.context.scene.texel.status.split("\n")
+    lo, hi = (float(x) for x in s[1].replace("range", "").split(" - "))
+    return bpy.context.scene.texel.target_density, lo, hi
+
+
+def _dens_apply(target):
+    bpy.context.scene.texel.target_density = target
+    return bpy.ops.texel.density_apply()
+
+
+# the Plank: a 0.5 m cube at object scale (2, 1, 1), scale NOT applied
+plank = _dens_object("Plank", 64, 64, size=0.5, scale=(2, 1, 1))
+tf, _te = _dens_measure(plank, 64, 64)
+avg, lo, hi = _dens_readout()
+check("Plank before Apply: the readout's range is the true range",
+      abs(lo - min(tf)) < 0.06 and abs(hi - max(tf)) < 0.06, (lo, hi, min(tf), max(tf)))
+check("Plank before Apply: the readout's average is the true average",
+      abs(avg - sum(tf) / len(tf)) < 0.01, (avg, sum(tf) / len(tf)))
+check("Plank: density_apply ran", _dens_apply(16.0) == {"FINISHED"})
+tf, _te = _dens_measure(plank, 64, 64)
+avg, lo, hi = _dens_readout()
+check("Plank after Apply: every face is truly at the target",
+      all(abs(d - 16.0) < 0.01 for d in tf), [round(d, 3) for d in tf])
+check("Plank after Apply: the readout equals the true density",
+      abs(avg - sum(tf) / len(tf)) < 0.01 and abs(lo - min(tf)) < 0.06
+      and abs(hi - max(tf)) < 0.06, (avg, lo, hi, [round(d, 3) for d in tf]))
+
+# uniform scale and a plain unscaled cube must not have moved
+for _name, _size, _scale in (("Unscaled", 1.0, (1, 1, 1)), ("Uniform3", 0.5, (3, 3, 3))):
+    _o = _dens_object(_name, 64, 64, size=_size, scale=_scale)
+    _dens_apply(30.0)
+    tf, te = _dens_measure(_o, 64, 64)
+    avg, lo, hi = _dens_readout()
+    check(f"{_name} 64x64 cube: every edge on the target after Apply",
+          all(abs(e - 30.0) < 0.01 for e in te), (min(te), max(te)))
+    check(f"{_name} 64x64 cube: readout says the target", abs(avg - 30.0) < 0.01, avg)
+
+# the smallest non-square case: a default 2 m plane, UVs 0..1, a 64x16 image
+pw = _dens_object("PlaneWide", 64, 16, kind="plane", size=2.0)
+tf, _te = _dens_measure(pw, 64, 16)
+avg, lo, hi = _dens_readout()
+check("64x16 plane before Apply: Detect reads the true area density (16, not 32)",
+      abs(tf[0] - 16.0) < 0.01 and abs(avg - tf[0]) < 0.01, (avg, tf))
+_dens_apply(30.0)
+tf, _te = _dens_measure(pw, 64, 16)
+avg, lo, hi = _dens_readout()
+check("64x16 plane after Apply: the true area density is the target",
+      all(abs(d - 30.0) < 0.01 for d in tf), tf)
+check("64x16 plane after Apply: the readout equals the true density",
+      abs(avg - tf[0]) < 0.01, (avg, tf))
+
+# the corridor recipe: cube-project first, which corrects the image aspect, so
+# here every EDGE lands on the target as well as the area
+for _name, _w, _h in (("WideProj", 64, 16), ("TallProj", 16, 64), ("Wide2to1", 64, 32)):
+    _o = _dens_object(_name, _w, _h, cubeproj=True)
+    _dens_apply(30.0)
+    tf, te = _dens_measure(_o, _w, _h)
+    avg, lo, hi = _dens_readout()
+    check(f"{_w}x{_h} cube-projected: every edge on the target after Apply",
+          all(abs(e - 30.0) < 0.01 for e in te), (min(te), max(te)))
+    check(f"{_w}x{_h} cube-projected: readout equals the true area density",
+          abs(avg - sum(tf) / len(tf)) < 0.01 and all(abs(d - 30.0) < 0.01 for d in tf),
+          (avg, min(tf), max(tf)))
+
+# Snap UVs to Pixels on the 64x16 plane: V must land on the 16 px grid
+for _l, _uv in zip(pw.data.uv_layers.active.data,
+                   ((0.11, 0.30), (0.87, 0.30), (0.87, 0.71), (0.11, 0.71))):
+    _l.uv = _uv
+bpy.context.view_layer.objects.active = pw
+check("snap_uvs on a non-square image", bpy.ops.texel.snap_uvs() == {"FINISHED"})
+_uvs = [tuple(l.uv) for l in pw.data.uv_layers.active.data]
+check("Snap on 64x16: U is whole pixels of 64",
+      all(abs(u * 64 - round(u * 64)) < 1e-4 for u, _v in _uvs), _uvs)
+check("Snap on 64x16: V is whole pixels of 16",
+      all(abs(v * 16 - round(v * 16)) < 1e-4 for _u, v in _uvs),
+      [round(v * 16, 3) for _u, v in _uvs])
+check("Snap on 64x16 names the grid it used",
+      "64x16" in bpy.context.scene.texel.status, bpy.context.scene.texel.status)
+
+# zones share the same measurement, and Grid from Zone snaps too
+check("zone_info reads a 64x16 plane at its true density",
+      bpy.ops.texel.zone_info() == {"FINISHED"}
+      and f"@ {_dens_measure(pw, 64, 16)[0][0]:.1f}" in bpy.context.scene.texel.status,
+      (bpy.context.scene.texel.status, _dens_measure(pw, 64, 16)[0]))
+_bm = _bm_mod.new()
+_bm.from_mesh(pw.data)
+_lay = _bm.faces.layers.int.get("texel_zone") or _bm.faces.layers.int.new("texel_zone")
+for _f in _bm.faces:
+    _f[_lay] = 1
+_bm.to_mesh(pw.data)
+_bm.free()
+check("zone_grid on a non-square image", bpy.ops.texel.zone_grid(zone=1) == {"FINISHED"})
+_uvs = [tuple(l.uv) for l in pw.data.uv_layers.active.data]
+check("Grid from Zone on 64x16: V is whole pixels of 16",
+      all(abs(v * 16 - round(v * 16)) < 1e-4 for _u, v in _uvs),
+      [round(v * 16, 3) for _u, v in _uvs])
+
 texel.unregister()
 print()
 if fails:

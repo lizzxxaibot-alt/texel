@@ -18,7 +18,8 @@ from . import tex_doc
 from .core import raster as R
 from .core import tools
 from .core import uvmap
-from .tex_density import _active_mesh, _texture_size
+from .core import report
+from .tex_density import _active_mesh, _texture_dims
 
 GRID_LAYER = "Pixel Grid"
 
@@ -526,8 +527,8 @@ class TEXEL_OT_pixel_art_unwrap(Operator):
 
     def execute(self, context):
         obj = _active_mesh(context)
-        size = _texture_size(obj)
-        if not size:
+        size = _texture_dims(obj)
+        if not (size[0] and size[1]):
             self.report({"WARNING"}, "No image texture on this object")
             return {"CANCELLED"}
         prev = obj.mode
@@ -549,7 +550,8 @@ class TEXEL_OT_pixel_art_unwrap(Operator):
         if prev != "OBJECT":
             bpy.ops.object.mode_set(mode=prev)
         context.scene.texel.status = (
-            f"Unwrapped ({self.method.title()}), uniform density, snapped to {size}px")
+            f"Unwrapped ({self.method.title()}), uniform density, "
+            f"snapped to {report.grid_label(*size)}")
         self.report({"INFO"}, context.scene.texel.status)
         return {"FINISHED"}
 

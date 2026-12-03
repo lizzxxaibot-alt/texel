@@ -1,0 +1,48 @@
+[env] blender 4.2.23 LTS  zip texel-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_mpzwhp9s\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-0.2.8.zip: ALL PASS
+[env] blender 4.2.23 LTS  zip texel-lite-demo-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_ncgw5npb\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-lite-demo-0.2.8.zip: ALL PASS
+[env] blender 4.5.9 LTS  zip texel-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_0l3iynw_\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-0.2.8.zip: ALL PASS
+[env] blender 4.5.9 LTS  zip texel-lite-demo-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_itm96e98\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-lite-demo-0.2.8.zip: ALL PASS
+[env] blender 5.2.1 LTS  zip texel-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_c32sb4qf\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-0.2.8.zip: ALL PASS
+[env] blender 5.2.1 LTS  zip texel-lite-demo-0.2.8.zip  from C:\Users\opule\AppData\Local\Temp\texel_dpatch_gidgtq6d\texel\__init__.py
+[ok  ] Plank: true per-face density equals the readout within 0.01  readout '16.0 px/unit average | range 16.0 - 16.0 | 1.0x spread', true [16.0, 16.0, 16.0, 16.0, 16.0, 16.0]
+[ok  ] plane-wide: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] plane-wide: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] wide-cubeproj: readout equals the true area density within 0.01  readout '30.0 px/unit average | range 30.0 - 30.0 | 1.0x spread', true 30.000 - 30.000
+[ok  ] wide-cubeproj: the true area density is the target (30)  true 30.000 - 30.000
+[ok  ] snap: V on the 64x16 plane is whole pixels of 16  v in px [5.0, 5.0, 11.0, 11.0]; status '4 UVs snapped to the 64x16px grid'
+RESULT texel-lite-demo-0.2.8.zip: ALL PASS

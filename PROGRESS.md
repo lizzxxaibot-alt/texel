@@ -1095,3 +1095,136 @@ untouched. The parked patch is still
 - The price stays $9.95: the $14.95 step is tied to v0.4.0 shipping, not to
   11-25 (`ROADMAP.md` v0.4.0).
 - T-023 is the user's. This run made no stop/continue call.
+
+## 2026-12-02 - v0.2.8, the density readout patch (`texel-release`, Wed slot, started ~02:25Z on 12-03)
+
+**Ledger first, per section 0.** One open row was owned by `texel-release`:
+**T-031**, 4 days old, so it froze the run until answered. It asked for a
+written ruling on whether the 11-26 density misread ships under the T-023
+hold, and watch's 12-02 note asked that the ruling name the 12-01 entry too.
+
+**The ruling: both ship, as this patch, as a stated exception to the hold.**
+The full text is in `ROADMAP.md` under v0.2.8. In short: neither bug is a
+crash or data loss, so the hold as written did not exempt them, and this run
+granted an exception on three grounds. Apply Density, Snap UVs and Grid from
+Zone wrote wrong UVs into the user's mesh and reported success; the 12-01 bug
+is a 2x error on any non-square image; and a correct readout is a
+precondition for the T-023 redirect. `venture-critic` reviewed the draft
+first and returned PROCEED with three SERIOUS findings, all folded in: record
+it as an exception and not as a reading of the hold's wording; drop the
+argument that section 6 requires a fix (a truthful known-issue line satisfies
+it); say that the 12-01 bug carries the case. **The hold is back in full
+after this.** T-023 is still unanswered and this run made no stop/continue
+call. Shipping 0.2.8 is not evidence for CONTINUE.
+
+**Read before building:** `itch_analytics.mjs` *Project totals*, 02:30Z, no
+`profile.lock`: Texel 225 views, 11 downloads, **0 payments**. `grep T-023`
+over `STATE.md` and `state/*.md`: no match. `SUPPORT.md`: no crash or
+data-loss report open, no ask at 3 or more.
+
+### What changed
+- **`core/uvmap.py`:** `texel_density` and `uv_scale_for_density` take width
+  and height (one size still means square). New `polygon_area(points)`: the
+  area of a face from its corners, cross products summed as vectors so a
+  concave face is right. 18 checks in `test_raster.py`, written first and
+  watched failing (`TypeError`).
+- **`core/report.py`:** `grid_label(w, h)`, "64px" or "64x16px". 3 checks in
+  `test_report.py`.
+- **`tex_density.py`:** `_texture_dims` returns (w, h) and replaces
+  `_texture_size`. `_face_areas` takes world area from the face's corners
+  after `matrix_world`, in place of local area times the mean scale squared.
+  Detect, Apply and Snap use both sides; Snap's status names the grid.
+- **`tex_zones.py`:** the three density zone operators use the same
+  measurement. **Grid from Zone had the Snap fault too** (it rounded both axes
+  to the long side's grid) and now snaps each axis to its own side. That was
+  not in either bug entry; it was found reading the call sites.
+- `tex_setup.py`: Pixel-Art Unwrap's status names the real grid.
+- No new operator. The count is unchanged.
+- **`test_features.py`, +25 checks** through the real operators. They measure
+  the mesh with the image's own width and height and the object matrix, and
+  never call the add-on's arithmetic. **On the 0.2.7 code 17 failed**; the
+  square and uniform-scale controls passed, so the checks separate the cases.
+- **`repro/density_patch_20261202/verify.py`** runs the cases the two bug
+  entries name on a BUILT zip: the Plank, `plane-wide`, `wide-cubeproj`, and
+  Snap on the 64x16 plane.
+  - `texel-0.2.7-SHIPPED-2026-11-05.zip`: **6 FAILED of 6** (`output_0.2.7.txt`).
+  - `texel-0.2.8.zip` and `texel-lite-demo-0.2.8.zip`: **ALL PASS** on 4.2.23,
+    4.5.9 and 5.2.1 (`output_0.2.8.txt`), and on the Lite zip pulled back from
+    the live page.
+- Docs sealed in the zip: README (density is an area figure; what 0.2.8
+  fixed; run Apply again), START-HERE (version, a v0.2.8 row, Gradient
+  renumbered to v0.2.9, **v0.5 and v1.0 changed from 12 Dec 2026 and 30 Jan
+  2027 to "no date yet"**, because three held releases sit ahead of them),
+  ROADMAP.
+
+### What the fix does not do
+Density is an area figure and Apply scales a face's UVs evenly. A 64x16 image
+under Blender's default cube unwrap ends at the right area density with U and
+V 4 to 1 apart. Cube Project or Pixel-Art Unwrap first corrects the image's
+shape, and then every edge lands on the target (checked: 64x16, 16x64 and
+64x32, every edge 30.0). The README, ROADMAP and devlog all say this. A
+per-axis UV scale would be a feature and was left out.
+
+### The gate, in full
+- 6 headless suites pass. `core/` is at **100.0%** (1,116 statements, 0 missed).
+- 7 headless Blender suites pass on 4.5.9.
+- `test_panels` traceback grep is **0** on 4.2.23, 4.5.9 and 5.2.1.
+- Version bumped in `blender_manifest.toml` and `bl_info` **before** the first
+  build. `build.py` and `--lite` both build. `cmp` of `dist/texel-0.2.7.zip`
+  against its shipped copy afterwards: identical.
+- `test_versions.sh`: **pass=3 fail=0** (8 suites and the install test on
+  each of 4.2.23, 4.5.9, 5.2.1).
+- `run_gui_versions.sh`: six suites on three versions, **18 of 18 pass**,
+  including `test_e2e` (no Lospec timeout this run). `test_paintmode_gui` on
+  the extracted Lite zip: ALL PASS.
+- **`store_check.py` first came back 13 FAILED of 13, and that was the
+  harness.** Every suite ran to its 300 s limit with an empty log. The Store
+  had updated Blender from 5.2.1 to **5.3.0** by itself; `store_check.py`
+  carried `VER = "5.2"` as a constant, so the runner was written into a config
+  folder 5.3 never reads. It now asks Windows for the installed package
+  version on every run. A second fault showed on the next run (the previous
+  Blender still held `report.txt` after `taskkill`); the delete now retries
+  for 10 s and exits loudly if it cannot. **Final run: 13 of 13 pass inside
+  Store Blender 5.3.0**, and its `test_install` log names `texel-0.2.8.zip`.
+  No threshold was changed. No zip was rebuilt after the gate.
+- **So 0.2.8 has been run on Blender 5.3.0 only through the Store build.**
+  There is no portable 5.3 in `C:\Users\opule\tools`, so `test_versions.sh`,
+  the GUI suites and `test_paintmode_gui` have not run on 5.3.
+
+### Live-page verification (D.4), taken before the ROADMAP tick, devlog and queue
+- `itch_upload.mjs --game 4991926 --expect texel`, one file at a time, no
+  `profile.lock`: `texel-0.2.8.zip` (id 21043877, 0.2.7 hidden), then
+  `texel-lite-demo-0.2.8.zip` (id 21043881, `--demo`, Lite 0.2.7 hidden).
+- **Cookie-less GET of `z3er1n.itch.io/texel` at 03:40Z → HTTP 200, 49,269 B:**
+  - The widget lists **`texel-0.2.8.zip` 224 kB** (local 230,123 B, sha256
+    `7913247ce919…02b931c16`).
+  - The `for_demo` block lists **`texel-lite-demo-0.2.8.zip` 212 kB** (local
+    217,516 B, sha256 `1cb4a49a039a…ded35d3a`).
+  - No 0.2.7 file name is on the page. `Updated` reads 03 December 2026 @
+    03:40 UTC.
+  - An anonymous POST to `/file/21043877` returns *"A key is needed to
+    download"*. The same POST for the demo id returned a signed URL; the file
+    is 217,516 B and **`cmp`-identical** to `dist/lite/`. That pull is ours:
+    **subtract 1 from the Lite 0.2.8 download count.**
+  - Pinned copies: `dist/shipped/*-SHIPPED-2026-12-02.zip`.
+- Devlog **1827251**, *"0.2.8: the density readout was wrong in two cases, and
+  both are fixed"*, returns HTTP 200 logged-out with 6 `h2` and 0 stray `**`,
+  and is first in `devlog.rss`. It credits @jasonstoneg's question for the
+  scale bug, says we found the other ourselves, says what the fix does not do,
+  and says the three dates from the 0.2.7 devlog passed without a release.
+  It gives no new date.
+
+### Not done / open
+- **The live description still carries the two "Known issue in 0.2.7"
+  sentences** while the page serves 0.2.8. They are true of 0.2.7 and stale
+  for a reader. Listing copy is `texel-marketing`'s (T-034); handed over in
+  `promo/QUEUE.md`.
+- **The live compatibility line names 5.2.1 and the Store build.** The Store
+  build is now 5.3.0 and was tested today; 5.3 portable was not. Also
+  `texel-marketing`'s to word.
+- No price milestone crossed. The price stays $9.95.
+- Not tested: a non-square image made by Trim to Content inside the add-on
+  (the route `texel-support` read from the code). The fix does not depend on
+  how the image became non-square.
+- Gradient is v0.2.9, held, and its parked patch is untouched.
+- T-023 is the user's.

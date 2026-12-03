@@ -43,23 +43,50 @@ def interp_uv(bary, uv_a, uv_b, uv_c) -> tuple[float, float]:
             uv_a[1] * x + uv_b[1] * y + uv_c[1] * z)
 
 
-def texel_density(uv_area: float, world_area: float, tex_size: int) -> float:
+def polygon_area(points) -> float:
+    """Area of a planar polygon from its corners, in whatever space they are in.
+
+    Hand it a face's corners after the object matrix and it is the area a
+    viewer sees, whatever the object's scale. Summing the cross products as
+    vectors (Newell) keeps a concave face honest; a fan of absolute triangle
+    areas would count the notch twice.
+    """
+    n = len(points)
+    if n < 3:
+        return 0.0
+    sx = sy = sz = 0.0
+    for i in range(n):
+        ax, ay, az = points[i]
+        bx, by, bz = points[(i + 1) % n]
+        sx += ay * bz - az * by
+        sy += az * bx - ax * bz
+        sz += ax * by - ay * bx
+    return 0.5 * (sx * sx + sy * sy + sz * sz) ** 0.5
+
+
+def texel_density(uv_area: float, world_area: float, tex_w: int,
+                  tex_h: int | None = None) -> float:
     """Pixels per world unit for a face. The number the whole category is about.
 
-    A face covering `uv_area` of UV space on a `tex_size` texture, occupying
-    `world_area` square units, resolves at sqrt(uv_area * tex_size^2 / world_area).
+    A face covering `uv_area` of UV space on a `tex_w` x `tex_h` texture,
+    occupying `world_area` square units, holds uv_area * tex_w * tex_h texels
+    and resolves at the square root of that over the world area. One size means
+    a square texture. This is an AREA figure: on a face whose texels are not
+    square in the world it is the geometric mean of the two axes.
     """
-    if world_area <= 0 or uv_area <= 0:
+    tex_h = tex_w if tex_h is None else tex_h
+    if world_area <= 0 or uv_area <= 0 or tex_w <= 0 or tex_h <= 0:
         return 0.0
-    return (uv_area * tex_size * tex_size / world_area) ** 0.5
+    return (uv_area * tex_w * tex_h / world_area) ** 0.5
 
 
 def uv_scale_for_density(target_px_per_unit: float, world_area: float,
-                         tex_size: int) -> float:
+                         tex_w: int, tex_h: int | None = None) -> float:
     """How much to scale a face's UVs to hit a target density."""
-    if world_area <= 0 or tex_size <= 0 or target_px_per_unit <= 0:
+    tex_h = tex_w if tex_h is None else tex_h
+    if world_area <= 0 or tex_w <= 0 or tex_h <= 0 or target_px_per_unit <= 0:
         return 1.0
-    return (target_px_per_unit ** 2 * world_area / (tex_size * tex_size)) ** 0.5
+    return (target_px_per_unit ** 2 * world_area / (tex_w * tex_h)) ** 0.5
 
 
 def snap_uv_to_grid(u: float, v: float, w: int, h: int) -> tuple[float, float]:

@@ -14,7 +14,7 @@ from bpy.props import EnumProperty, FloatProperty, IntProperty, StringProperty
 from bpy.types import Operator
 
 from .core import uvmap
-from .tex_density import _active_mesh, _face_areas, _texture_size
+from .tex_density import _active_mesh, _face_areas, _texture_dims
 
 ATTR = "texel_zone"
 MAX_ZONES = 8
@@ -123,12 +123,12 @@ class TEXEL_OT_detect_zones(_ZoneOp):
         if opened is None:
             return {"CANCELLED"}
         obj, bm, lay, uvl = opened
-        size = _texture_size(obj)
-        if not size:
+        size = _texture_dims(obj)
+        if not (size[0] and size[1]):
             bm.free()
             self.report({"WARNING"}, "No image texture on this object")
             return {"CANCELLED"}
-        rows = [(f, uvmap.texel_density(ua, wa, size))
+        rows = [(f, uvmap.texel_density(ua, wa, *size))
                 for f, ua, wa in _face_areas(obj, bm, uvl) if wa > 0 and ua > 0]
         if not rows:
             bm.free()
@@ -179,8 +179,8 @@ class TEXEL_OT_zone_apply(_ZoneOp):
         if opened is None:
             return {"CANCELLED"}
         obj, bm, lay, uvl = opened
-        size = _texture_size(obj)
-        if not size:
+        size = _texture_dims(obj)
+        if not (size[0] and size[1]):
             bm.free()
             self.report({"WARNING"}, "No image texture on this object")
             return {"CANCELLED"}
@@ -188,7 +188,7 @@ class TEXEL_OT_zone_apply(_ZoneOp):
         for f, ua, wa in _face_areas(obj, bm, uvl):
             if f[lay] != self.zone or wa <= 0 or ua <= 0:
                 continue
-            want = uvmap.uv_scale_for_density(self.density, wa, size)
+            want = uvmap.uv_scale_for_density(self.density, wa, *size)
             have = ua ** 0.5
             if have <= 0:
                 continue
@@ -218,12 +218,14 @@ class TEXEL_OT_zone_info(_ZoneOp):
         if opened is None:
             return {"CANCELLED"}
         obj, bm, lay, uvl = opened
-        size = _texture_size(obj) or 1
+        size = _texture_dims(obj)
+        if not (size[0] and size[1]):
+            size = (1, 1)
         per: dict[int, list[float]] = {}
         for f, ua, wa in _face_areas(obj, bm, uvl):
             if wa <= 0 or ua <= 0:
                 continue
-            per.setdefault(f[lay], []).append(uvmap.texel_density(ua, wa, size))
+            per.setdefault(f[lay], []).append(uvmap.texel_density(ua, wa, *size))
         bm.free()
         if not per:
             self.report({"WARNING"}, "No usable faces")
@@ -251,7 +253,9 @@ class TEXEL_OT_zone_grid(_ZoneOp):
         if opened is None:
             return {"CANCELLED"}
         obj, bm, lay, uvl = opened
-        size = _texture_size(obj) or 64
+        w, h = _texture_dims(obj)
+        if not (w and h):
+            w = h = 64
         faces = [f for f in bm.faces if f[lay] == self.zone]
         if not faces:
             bm.free()
@@ -259,7 +263,7 @@ class TEXEL_OT_zone_grid(_ZoneOp):
             return {"CANCELLED"}
         cols = max(1, int(len(faces) ** 0.5 + 0.999))
         cell = 1.0 / cols
-        snap = 1.0 / size
+        # each axis snaps to its own side: on a 64x16 image V has 16 rows
         for i, f in enumerate(faces):
             gx, gy = i % cols, i // cols
             us = [l[uvl].uv[0] for l in f.loops]
@@ -272,7 +276,7 @@ class TEXEL_OT_zone_grid(_ZoneOp):
                 u, v = l[uvl].uv
                 nu = gx * cell + (u - umin) * k
                 nv = gy * cell + (v - vmin) * k
-                l[uvl].uv = (round(nu / snap) * snap, round(nv / snap) * snap)
+                l[uvl].uv = uvmap.snap_uv_to_grid(nu, nv, w, h)
         self._close(obj, bm)
         context.scene.texel.status = f"Zone {self.zone}: {len(faces)} faces gridded {cols}x"
         self.report({"INFO"}, context.scene.texel.status)
