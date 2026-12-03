@@ -1,0 +1,61 @@
+{
+  "fails": [],
+  "strokes": 36,
+  "sprite_texels": 142,
+  "sprite_matches_map": true,
+  "letter_indices": {
+    "R": [
+      1
+    ],
+    "W": [
+      2
+    ],
+    "D": [
+      3
+    ],
+    "C": [
+      4
+    ],
+    "S": [
+      5
+    ]
+  },
+  "colours_before": 5,
+  "palette_len_before": 6,
+  "mode_on_before_outline": false,
+  "outline_result": [
+    "FINISHED"
+  ],
+  "texels_changed": 46,
+  "independent_ring_4": 46,
+  "independent_ring_8": 64,
+  "changed_equals_independent_ring": true,
+  "changed_texels_that_were_opaque": 0,
+  "outline_indices": [
+    6
+  ],
+  "colours_after": 6,
+  "palette_len_after": 7,
+  "outlined_bounds_wh": [
+    16,
+    16
+  ],
+  "sprite_bounds_wh": [
+    14,
+    14
+  ],
+  "canvas": 24,
+  "area": {
+    "x": 0,
+    "y": 89,
+    "w": 1238,
+    "h": 785
+  },
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users\\opule\\AppData\\Local\\Temp\\texel_shipped_027_1230\\texel\\__init__.py",
+  "tab": "Texel"
+}

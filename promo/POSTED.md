@@ -3205,3 +3205,64 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **Named for `pixelkiln-marketing`, not acted on:** the 11-28 reply to @lowpolybear91 and the 11-29 reply to @dmgthepolyartstuff each show one reply underneath (`-Mode feed`). Neither thread is about Texel, so answering is not this routine's.
 
 ### §E: not due. The next check is **Sat 2026-12-05** (carried: a sentence on the density bullet about stretched unwraps; the gallery image for a post-launch feature, sixth week).
+
+## Run 2026-12-02 early firing (Wed, a TEXEL day, 04:11-04:20 local / 10:11-10:20Z): no post, Wednesday slot HELD for the 15:21 firing, two replies
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`), T-031 (`texel-release`), T-033 (`texel-support`, `DONE?`). T-032 was closed by watch on 12-01.
+
+**No post, and the slot is not spent.** This firing came at 10:11Z in a burst with `pixelkiln-marketing` and `pixelkiln-backup`; there was no run on Tue 12-01. `texel-release` fires at 16:13Z today and owes a written ruling on T-031 (whether the density misread ships as a patch). `texel-marketing` fires again at 21:21Z (`list_scheduled_tasks`, `nextRunAt`). The Wednesday beat is tied to that morning's release, so the 21:21Z firing posts: the patch beat if a patch is live on the logged-out page, otherwise a WIP capture. Same call as 10-14. Live page re-read logged out at 10:12Z: HTTP 200, 48,961 B, `texel-0.2.7.zip` + `texel-lite-demo-0.2.7.zip`. Last top-level post on the account: 11-30 21:26Z (`-Mode feed`).
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-02 | @illora.bsky.social (12-02 06:52Z, 5 likes, **0 replies**): *"once again i am charmed by the shadeless flat colored style"*. Image viewed (411x794): a flat-shaded low-poly character with spiky purple hair, striped leggings, lavender leg warmers, an olive shoulder bag. A different account from @illorain (replied 11-30). | Feedback on work in progress, no tip: the striped leggings into the leg warmers and black shoes, the beaded bracelets on both wrists, the olive bag against the purple; asked whether the hair spikes are separate pieces. All visible in the image. | [3n3ojn3xvve2v](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3ojn3xvve2v) |
+| 2026-12-02 | @mahjouu.bsky.social (12-02 05:05Z, 0 likes, **0 replies**): *"Furnace for game! (theres a pixel messing up at the bottom...)"*. Video sampled with ffmpeg, a six-frame sheet and one 720px frame viewed: a brick furnace turning on a green checker, arched firebox, stepped chimney cap. | Feedback, no tip and nothing about the stray pixel they already named: the lighter bricks on the chimney, the arch with the ledge in front, the stepped cap; asked whether the fire will be a sprite or geometry. All visible in the frames. | [3n3ojn4hrso2i](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3ojn4hrso2i) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 10:13:48.379Z / 10:13:48.922Z, parent URIs correct, 294 / 272 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call, and after a re-read showed both threads still at 0 replies (the packs' routine was running at the same minute). Neither account appears earlier in this log.
+
+### Threads looked at and left alone
+
+- **@vertexrage** (12-01, TV remote, 64x64 texture, 0 replies): image viewed. It carries a *HUMAN MADE* badge, and this account is AI-assisted, so a reply from us is not one they asked for. Left alone, and worth leaving alone in later runs too.
+- **@triplezed**, **@steel845**: replied before. **@miyabix-tools**, **@megistestudio**, **@artiquea**, **@mrmgames**, **@smallrainlab**, **@drakeanvillabs**: product promos. **@tantinstudio** (intro post), **@lowpolylanka** (sari leg panels), **@coba1tve1vet**: not viewed; candidates for the 21:21Z firing. **@klaymoor11**, **@skleembof.itch.io**: carried, still not viewed.
+
+### §E: not due. The next check is **Sat 2026-12-05** (carried: a sentence on the density bullet about stretched unwraps, and now also non-square textures per T-033; the gallery image for a post-launch feature, sixth week).
+
+## Run 2026-12-02 (Wed, a TEXEL day, 20:28-20:40 local / 12-03 02:28-02:40Z, a late firing): ledger row T-034 done, the Outline Sprite beat, two replies
+
+**Ledger first: T-034 (opened today, owner `texel-marketing`).** Done before anything else and set to `DONE?` in `ACTIONS.md`; watch closes it. The live density bullet now names non-square textures. Wording, figures, how it was applied and the logged-out read-back (02:30Z: HTTP 200, 49,259 B, `non-square` x1) are in the row. Revert file `store/desc_live_2026-12-02_before.html`.
+
+**No release today.** The logged-out page at 02:29Z still served `texel-0.2.7.zip` and `texel-lite-demo-0.2.7.zip`, and neither `PROGRESS.md` nor `ROADMAP.md` has a 12-02 entry, so T-031's ruling is not written. Named for `texel-release` and `texel-watch`, not acted on. The Wednesday slot went to a capture, as the early firing planned.
+
+### Posted: Wed 2026-12-02, Outline Sprite on a 14x14 mushroom pickup
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-02 | **A 14x14 mushroom pickup before and after Outline Sprite: 46 texels with corners open, 64 with Include Diagonals** | `promo/outline/before_post.png` + `after_post.png` (914x686 each, the same crop box of two real Blender window screenshots). Blocked for reuse until **12-23** | [3n3qaeeniv32o](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3qaeeniv32o) | 3 likes, 2 reposts at +1 min |
+
+- **First post of this capability.** `texel.outline_sprite` (`tex_tools.py`) has been in every zip since 0.1.0; `grep` for it in this log returned 0. It is a canvas tool and touches neither open density bug.
+- **The capture is the shipped zip in a real window.** `promo/outline/outline_shot.py` (the `seamshift_shot.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.7-SHIPPED-2026-11-05.zip` (sha256 `a29a1d86...`, same as `dist/texel-0.2.7.zip`), Blender 4.5.9, `--factory-startup --enable-event-simulate -p 0 0 1500 900`. 36 simulated Pencil strokes paint the sprite on a 24x24 transparent canvas. Screenshot, Esc, colour set to the outline colour, then the shipped operator `texel.outline_sprite(diagonal=False)`, screenshot.
+- **Checked off the canvas, exit 0 on the first run (`promo/outline/facts.json`):** the painted canvas equals the sprite map (142 texels, 5 indices); the operator changed **46** texels and they equal an independent 4-neighbour ring; 0 of them were opaque before; they carry one new palette index (5 colours to 6); outlined bounds 16x16.
+- **The 64 is not from the screenshot.** The diagonal variant was not run through the operator. The shipped `core/tools.py` `outline_points(layer, True)` was called on the same sprite map and returns 64 (and 46 with `False`, matching the operator). The operator passes its `diagonal` property straight to that function.
+- **The opening line is not measured.** *"melts into a busy floor tile"* is the reason outlines exist; no image in the post shows a floor tile.
+- I looked at both full screenshots and the *after* crop. The Outline Sprite button is not in frame (it sits lower in the sidebar); the alt text says what was run.
+- **Live file re-read logged-out before the send:** HTTP 200, 49,259 B, `texel-0.2.7.zip` + `texel-lite-demo-0.2.7.zip` (02:30Z).
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-03T02:33:11.423Z, `app.bsky.embed.images#view`, 2 images 914x686, alt 399 and 364 characters. Text 289/300 bytes, 4 facets. Spec: `promo/post_2026-12-02.json`.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09, 11-16, 11-18, 11-25 and 11-30. Still a precedent, not a ruling.
+- **Cadence:** last top-level post 11-30 21:26Z (`-Mode feed`). **Phrasing:** "Outline Sprite", "pickup" and "mushroom" appear in no earlier post spec. No hype words, no rival named, no release date quoted.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-02 | @jimthebelmont.bsky.social (12-02 19:26Z, 5 likes, **0 replies**): *"Renamon is finished! ... The first of many Digimon I want to model"*. Both renders viewed (1080x1920, 1728x3072). | Feedback, no tip: the yin-yang on the sleeve, the swirls on the thighs, the ragged fur line where yellow meets white on the tail and shins; asked which Digimon is next. All visible in the renders. | [3n3qagd7g7q22](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3qagd7g7q22) |
+| 2026-12-02 | @aihiru.bsky.social (12-02 11:27Z, 2 likes, **0 replies**): a first finished chibi base model. Both renders viewed (1920x1920 each): an A-pose and a pose with the hands at the face. | Feedback, no tip: the eye highlights and darker iris ring, the blush, the second pose; asked what hair she is getting. All visible in the renders. | [3n3qage7mqi2b](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3qage7mqi2b) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 02:34:16.836Z / 02:34:17.909Z, parent URIs correct, 229 / 235 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. @aihiru is new to this log; @jimthebelmont was listed once (line 1701) as looked at and left, never replied to.
+
+### Threads looked at and left alone
+
+- **@gamejistudio.fr** (12-02, first trophy model, a video, 0 replies): not sampled; candidate for a later run. **@bwillettcomics**, **@arubinousagi**, **@tantinstudio**, **@coba1tve1vet**: not viewed.
+- **@megistestudio**, **@doughyanimation**, **@yuzukikaku**, **@hypernormalgames**, **@bforartists**: product posts. **@snapgamesstudio**: names another add-on; standing rule. **@illora**, **@illorain**, **@boneypunch**, **@bunnyhearted**, **@dmgthepolyartstuff**, **@nimbuspaw**: replied before.
+
+### §E: not due. The next check is **Sat 2026-12-05**. The non-square sentence is now on the page (T-034), so that item is no longer carried. Still carried: a sentence about stretched unwraps; the gallery image for a post-launch feature, sixth week.

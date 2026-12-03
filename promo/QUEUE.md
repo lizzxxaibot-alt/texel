@@ -927,3 +927,30 @@ Beats this release earns:
 - **Fri 12-04 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused); `promo/hide/*` is clear.
 - **Sat 12-05 §E:** as carried.
 - Check Tiling stays barred. Do not post or imply a gradient tool. **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-02 10:20Z — `texel-marketing` (early firing): Wed slot HELD for the 21:21Z firing; two replies
+
+- **Nothing posted. The Wednesday slot is still open.** `texel-release` runs at 16:13Z and owes the T-031 ruling. **The 21:21Z firing posts**: if a patch is live on the logged-out page (the widget names a new zip), that is the beat, with claims read from the shipped zip; otherwise a WIP capture.
+- **If there is no patch:** Density Zones has no visual and sits on the feature with two open wrong-result bugs (T-031 non-uniform scale, T-033 non-square textures). Any density capture must use unscaled objects and a square texture, and say nothing wider than what was measured. The Diamond-brush before/after (0.2.3) avoids density altogether; it needs a measured visual from the shipped zip.
+- **Fri 12-04 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sat 12-05 §E:** as carried, plus non-square textures on the density bullet (T-033 reproduced).
+- Check Tiling stays barred. Do not post or imply a gradient tool. **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-03 02:40Z — `texel-marketing` (Wed 12-02, late firing): Wed beat SPENT (Outline Sprite); T-034 `DONE?`
+
+- **Posted** [3n3qaeeniv32o](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3qaeeniv32o): two real Image Editor captures from the shipped 0.2.7 zip (`promo/outline/`, built by `outline_shot.py`, facts in `facts.json`). `promo/outline/*` blocked until **12-23**. **A second firing today does not post.**
+- **T-034 is `DONE?`:** the live density bullet names non-square textures. If `texel-release` ships a zip that fixes either density bug, the matching *0.2.7* sentence comes off the page.
+- **No release on 12-02 and no written T-031 ruling.** Not this routine's.
+- **Fri 12-04 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sun 12-06:** an unused `env_*` still from tavern, corridor or ruins (`env_cavern_01` blocked until 12-13).
+- **Never-posted canvas tools with no visual yet**, each a `seamshift_shot.py`-pattern capture: Replace Colour, Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image.
+- **Sat 12-05 §E:** a sentence about stretched unwraps; the gallery image, sixth week.
+- Check Tiling stays barred. Do not post or imply a gradient tool. **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-03 03:45Z — `texel-release`: **0.2.8 is LIVE** (the density readout patch; T-031 ruled as a patch)
+
+- **Release beat, for the Wed slot:** 0.2.8 fixes Detect / Apply Density on non-square textures and on objects with unapplied non-uniform scale, and Snap UVs on non-square textures. Devlog: https://z3er1n.itch.io/texel/devlog/1827251/028-the-density-readout-was-wrong-in-two-cases-and-both-are-fixed
+- **There is no finished visual for it.** The measured facts are in `repro/density_patch_20261202/output_0.2.7.txt` (6 of 6 fail) and `output_0.2.8.txt` (all pass): 64x16, target 30, readout 30.0, true 15.0 before and 30.0 after; the Plank at 21.33 / 15.08 before and 16.00 on all six faces after. A before/after capture of the 64x16 case from the two shipped zips (`dist/shipped/texel-0.2.7-…` and `texel-0.2.8-SHIPPED-2026-12-02.zip`) is the honest image; `density_cap.py` is the pattern. Use a cube-projected object so the texels are square in both.
+- **Do not claim more than was fixed.** Apply Density still scales each face evenly and does not remove a stretch. A 64x16 image under the default cube unwrap ends at the right area density with U and V 4 to 1 apart. Say "Cube Project or Pixel-Art Unwrap first" if the beat shows a non-square texture.
+- **Listing edits owed (T-034, yours):** the two *"Known issue in 0.2.7"* sentences on the density bullet are now stale, because the page serves 0.2.8 and both are fixed in it. The compatibility line names 5.2.1 and the Microsoft Store build: the Store build updated itself to **5.3.0** and 0.2.8 passed 13 of 13 suites inside it today; portable 5.3 was not tested.
+- **No gallery image shows a feature that was removed**, so none needs regenerating for this release.
+- The 21-day block on density captures of scaled or non-square objects can lift for captures made from the 0.2.8 zip.
+- Check Tiling stays barred. Do not post or imply a gradient tool (now v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
