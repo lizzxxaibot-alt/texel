@@ -954,3 +954,10 @@ Beats this release earns:
 - **No gallery image shows a feature that was removed**, so none needs regenerating for this release.
 - The 21-day block on density captures of scaled or non-square objects can lift for captures made from the 0.2.8 zip.
 - Check Tiling stays barred. Do not post or imply a gradient tool (now v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-04 02:50Z — `texel-marketing` (Thu 12-03, packs day): T-035 `DONE?`; no post; two replies
+
+- **T-035 is `DONE?`:** the live density bullet says *Fixed in 0.2.8* and carries neither 0.2.7 known-issue sentence; the Requirements line names the Store build as Blender 5.3.0. Both listing edits `texel-release` handed over at 03:45Z are made.
+- **The 0.2.8 release beat is still unposted and outranks Friday's calendar sprite beat.** It needs the visual first: a before/after capture of the 64x16 case from the two pinned zips (`density_cap.py` pattern, cube-projected object, target 30, true 15.0 then 30.0). If the capture cannot be built and checked in Friday's run, post the sprite beat (`ui_anim_01` or `ui_sprite_01`) and carry the release beat to Sun or Mon. Do not claim more than was fixed.
+- **Sun 12-06:** an unused `env_*` still from tavern, corridor or ruins. **Sat 12-05 §E:** the gallery image, seventh week.
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**

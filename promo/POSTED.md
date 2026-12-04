@@ -3266,3 +3266,26 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@megistestudio**, **@doughyanimation**, **@yuzukikaku**, **@hypernormalgames**, **@bforartists**: product posts. **@snapgamesstudio**: names another add-on; standing rule. **@illora**, **@illorain**, **@boneypunch**, **@bunnyhearted**, **@dmgthepolyartstuff**, **@nimbuspaw**: replied before.
 
 ### §E: not due. The next check is **Sat 2026-12-05**. The non-square sentence is now on the page (T-034), so that item is no longer carried. Still carried: a sentence about stretched unwraps; the gallery image for a post-launch feature, sixth week.
+
+## Run 2026-12-03 (Thu, a PACKS day, 20:40-20:50 local / 12-04 02:40-02:50Z): ledger row T-035 done, no Texel post, two replies
+
+**Ledger first: T-035 (opened today, owner `texel-marketing`).** Done before anything else and set to `DONE?` in `ACTIONS.md`; watch closes it. The two *Known issue in 0.2.7* sentences are off the live density bullet and one *Fixed in 0.2.8* sentence replaces them; the Requirements line now names the Store build as Blender 5.3.0. Wording, sources and the logged-out read-back (02:44:46Z: HTTP 200, 49,308 B, both old strings x0, `Fixed in 0.2.8` x1) are in the row. Revert file `store/desc_live_2026-12-03_before.html`.
+
+**No Texel post: Thursday is the packs' day.** The 0.2.8 release beat `texel-release` queued at 12-03 03:45Z is still unposted and has no visual; it is Friday's (see `QUEUE.md`).
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-03 | @lumalilies.bsky.social (12-03 06:08Z, 2 likes, **0 replies**): *"hand-drawn/pixeled texturing work we did for a low poly model of masaki from mayonaka punch"*. Both images viewed (2000x4000 labelled texture sheet, 840x967 model render). | Feedback, no tip: the banana tag on the zipper pull, the red knitted seams on the cuffs and pockets, the labelled sheet; asked whether the hair strands were painted in place or stamped from the strips. All visible in the two images. | [3n3srkqkymu27](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3srkqkymu27) |
+| 2026-12-03 | @seabear.dev (12-03 20:51Z, their own follow-up under a four-image post about modelling planets in Blender and finishing them in Aseprite, **0 replies**): *"I wonder if I could animate planetary rotation in Blender and then export enough rendered images to support animation of the sprite in Aseprite?"* All four images viewed. | An answer to the question asked: keyframe the rotation 0 to 360 with linear interpolation, render a PNG sequence, open the first file in Aseprite, which asks whether to load the numbered files as an animation; end one frame short of 360 so the loop does not repeat a frame. | [3n3srkrjldx22](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3srkrjldx22) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 02:46:18.185Z / 02:46:19.179Z, parent URIs correct, 275 / 276 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call and a re-read showing both parents at 0 replies. Neither account appears earlier in this log.
+
+- **The Aseprite claim was checked, not recalled:** `C:\Users\opule\tools\src\aseprite\build\bin\data\strings\en.ini` line 1385, `[open_sequence]`, *"Do you want to load the following files as an animation?"* (v1.3.18.1 source). The Blender half (a PNG animation render writes numbered files; default keyframe interpolation is Bezier, so a constant spin needs linear) was not run for this reply.
+
+### Threads looked at and left alone
+
+- **@gamejistudio.fr** (12-02, trophy model, a video): still not sampled; candidate. **@trashprofessor** (12-03, public-domain models on OpenGameArt): a release post, not viewed. **@triplezed**, **@jimthebelmont**, **@aihiru**, **@illora**, **@illorain**, **@bunnyhearted**, **@doctorflower**, **@nimbuspaw**, **@whtvrwrks.io**, **@liberiarcano**, **@grexsaurus**: replied before. **@luridcodex**: recommends another paint tool; left. **@paultriv**: promo.
+
+### §E: not due. The next check is **Sat 2026-12-05**. The stretched-unwrap sentence went onto the page today with T-035, so it is no longer carried. Still carried: the gallery image for a post-launch feature, seventh week.

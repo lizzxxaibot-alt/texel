@@ -1,0 +1,6 @@
+[
+ ["Known issue in 0.2.7: Detect and Apply Density misjudge an object with unapplied non-uniform scale. Apply the scale first (Ctrl+A, Scale) and both are correct. Also in 0.2.7: Detect, Apply Density and Snap UVs treat a non-square texture as square. On a 64x16 image a target of 30 px/unit gives a true 15 while the readout says 30, and Snap UVs leaves the short axis off the grid. On a square texture (64x64 tested) Detect and Apply Density land on target.",
+  "Fixed in 0.2.8: Detect and Apply Density now measure an object with unapplied non-uniform scale correctly, and Detect, Apply Density and Snap UVs use the real size of a non-square texture (64x16 tested: a target of 30 px/unit gives a true 30). If you ran Apply Density on either kind of object in 0.2.7, run it again. Apply Density scales each face evenly and leaves a stretched unwrap stretched, so use Pixel-Art Unwrap or Cube Project first."],
+ ["5.2.1 and the Microsoft Store build ",
+  "5.2.1 and the Microsoft Store build (Blender 5.3.0) "]
+]
