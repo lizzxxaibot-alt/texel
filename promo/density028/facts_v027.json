@@ -1,0 +1,90 @@
+{
+  "fails": [],
+  "tag": "v027",
+  "target": 32.0,
+  "expect_strip": 16.0,
+  "crates": {
+    "Crate 64x64": {
+      "image": "tile_timber.png",
+      "image_size": [
+        64,
+        64
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "faces": 6,
+      "apply": [
+        "FINISHED"
+      ],
+      "apply_status": "6 faces set to 32.0 px/unit",
+      "detect": [
+        "FINISHED"
+      ],
+      "readout": [
+        "32.0 px/unit average",
+        "range 32.0 - 32.0",
+        "1.0x spread"
+      ],
+      "edges": 24,
+      "edge_lo": 32.0,
+      "edge_hi": 32.0,
+      "want": 32.0
+    },
+    "Crate 64x16": {
+      "image": "strip_timber_64x16.png",
+      "image_size": [
+        64,
+        16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "faces": 6,
+      "apply": [
+        "FINISHED"
+      ],
+      "apply_status": "6 faces set to 32.0 px/unit",
+      "detect": [
+        "FINISHED"
+      ],
+      "readout": [
+        "32.0 px/unit average",
+        "range 32.0 - 32.0",
+        "1.0x spread"
+      ],
+      "edges": 24,
+      "edge_lo": 16.0,
+      "edge_hi": 16.0,
+      "want": 16.0
+    }
+  },
+  "setup_viewport": {
+    "result": [
+      "FINISHED"
+    ],
+    "shading": "MATERIAL"
+  },
+  "tab": "Texel",
+  "area": {
+    "x": 0,
+    "y": 89,
+    "w": 1238,
+    "h": 785
+  },
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users/opule/AppData/Local/Temp/claude/s/266527480720/scratchpad/z_0.2.7-SHIPPED-2026-11-05\\texel\\__init__.py",
+  "texel_version": [
+    0,
+    2,
+    7
+  ]
+}

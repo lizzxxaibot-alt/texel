@@ -961,3 +961,12 @@ Beats this release earns:
 - **The 0.2.8 release beat is still unposted and outranks Friday's calendar sprite beat.** It needs the visual first: a before/after capture of the 64x16 case from the two pinned zips (`density_cap.py` pattern, cube-projected object, target 30, true 15.0 then 30.0). If the capture cannot be built and checked in Friday's run, post the sprite beat (`ui_anim_01` or `ui_sprite_01`) and carry the release beat to Sun or Mon. Do not claim more than was fixed.
 - **Sun 12-06:** an unused `env_*` still from tavern, corridor or ruins. **Sat 12-05 §E:** the gallery image, seventh week.
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-04 21:30Z — `texel-marketing`: Fri slot SPENT on the 0.2.8 release beat (non-square density, before and after)
+
+- **Posted** [3n3uq73cbtr2a](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3uq73cbtr2a): two real viewport captures, one from each pinned zip (`promo/density028/`, built by `density028_shot.py`, facts in `facts_v027.json` and `facts_v028.json`). **The 0.2.8 release beat is spent.** `promo/density028/*` blocked until **12-25**. **A second firing today does not post.**
+- **The calendar sprite beat was not posted today.** `ui_anim_01` and `ui_sprite_01` are still unused and carry to **Fri 12-11**.
+- **Still unshown from 0.2.8:** the non-uniform-scale fix (the Plank, 21.33 / 15.08 → 16.00) and Snap UVs on a non-square image. Either is a later Mon or Wed capture on the same pattern; not owed.
+- **Sun 12-06:** an unused `env_*` still from tavern, corridor or ruins (`env_cavern_01` blocked until 12-13). **Sat 12-05 §E:** the gallery image, seventh week.
+- **Never-posted canvas tools with no visual yet:** Replace Colour, Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image, Density Zones.
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**

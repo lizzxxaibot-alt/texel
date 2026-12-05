@@ -3289,3 +3289,41 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@gamejistudio.fr** (12-02, trophy model, a video): still not sampled; candidate. **@trashprofessor** (12-03, public-domain models on OpenGameArt): a release post, not viewed. **@triplezed**, **@jimthebelmont**, **@aihiru**, **@illora**, **@illorain**, **@bunnyhearted**, **@doctorflower**, **@nimbuspaw**, **@whtvrwrks.io**, **@liberiarcano**, **@grexsaurus**: replied before. **@luridcodex**: recommends another paint tool; left. **@paultriv**: promo.
 
 ### §E: not due. The next check is **Sat 2026-12-05**. The stretched-unwrap sentence went onto the page today with T-035, so it is no longer carried. Still carried: the gallery image for a post-launch feature, seventh week.
+
+## Run 2026-12-04 (Fri, a TEXEL day, 15:21-15:30 local / 21:21-21:30Z): the 0.2.8 release beat, two replies
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`). T-035 was closed by watch run 60 today. No top-level post on the account since 12-03 02:33Z (`-Mode feed`), and no earlier firing today in this log.
+
+**The queue outranked the calendar.** Friday is the sprite beat; the 0.2.8 release beat `texel-release` queued on 12-03 03:45Z was still unposted and only lacked a visual. The capture built and checked inside this run, so it went out and the sprite beat was not posted.
+
+### Posted: Fri 2026-12-04, release note: 0.2.8, Apply Density on a non-square texture
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-04 | **Two 1 m crates set to 32 px/unit, one with a 64x64 plank tile and one with a 64x16 strip of it: 0.2.7 delivers 16 on the strip crate and reports 32.0; 0.2.8 delivers 32 on both** | `promo/density028/v027_post.png` + `v028_post.png` (1000x700 each, the same crop box `1000x700+215+60` of two real Blender window screenshots). Blocked for reuse until **12-25** | [3n3uq73cbtr2a](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3uq73cbtr2a) | 2 likes, 2 reposts at +1 min |
+
+- **The capture is the two shipped zips in a real window.** `promo/density028/density028_shot.py` (the `density_cap.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.7-SHIPPED-2026-11-05.zip` (sha256 `a29a1d86...`) and then `texel-0.2.8-SHIPPED-2026-12-02.zip` (sha256 `7913247c...`), Blender 4.5.9, `--factory-startup -p 0 0 1500 900`. Two `primitive_cube_add(size=1.0)` cubes, object scale 1, each cube-projected (`cube_size=1.0`) so texels are square on both. Left: `promo/shots/market/tile_timber.png` (64x64). Right: `promo/density028/strip_timber_64x16.png`, the top 16 rows of that tile, cut with ImageMagick. For each crate: target 32, `texel.density_apply`, `texel.density_detect`. Same scene, same camera in both runs.
+- **The check does not use the add-on's maths.** The script measures px/unit along every edge of every face from the UVs, the image's real width and height, and `matrix_world`, and exits 1 on a miss. `facts_v027.json`: left crate 24 edges at 32.0; right crate 24 edges at **16.0**, while the add-on's readout says `32.0 px/unit average / range 32.0 - 32.0 / 1.0x spread`. `facts_v028.json`: both crates 24 edges at **32.0**, same readout. Both runs exit 0, `fails: []`, `texel_version` [0,2,7] and [0,2,8]. The scene was run three times (the crates were moved apart and the camera pulled back for framing); the figures were identical each time.
+- **Target 32, not the 30 in `repro/density_patch_20261202/`.** 32 puts a 16-texel plank row exactly twice up a 1 m face, so the error can be seen without counting. The repro's own figures (30 → 15.0) are the same factor of two.
+- **What the post claims and nothing wider:** "came out at 16", "the readout still said 32.0", "both crates measure 32 on every edge". It does not mention non-uniform scale or Snap UVs (also fixed in 0.2.8, not shown), and says nothing about stretched unwraps.
+- I looked at both full screenshots and both crops. The right crate's planks are plainly twice the size in the first image and match the left crate in the second; the readout is legible in the sidebar in both. The plank pattern on the two crates is not pixel-identical in the second image (the 64x64 tile has four different rows, the strip has one); the alt text says "the same plank size".
+- **Live file re-read logged-out before the send (21:26:44Z):** HTTP 200, 49,304 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip`, `Fixed in 0.2.8` x1.
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-04T21:27:12.679Z, `app.bsky.embed.images#view`, 2 images 1000x700, alt 476 and 321 characters. Text 297/300 bytes, 4 facets. Spec: `promo/post_2026-12-04.json`. The first dry run read 301 bytes; I cut one word.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09 through 12-02. Still a precedent, not a ruling.
+- **Reuse:** new assets. The 11-25 density capture (`promo/densitycap/`, blocked until 12-16) is a different scene, tile crop and figures. **Phrasing:** "got this wrong" and "plank strip" appear in no earlier post spec. No hype words, no rival named, no date promised. The link is the store page, not the devlog.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-04 | @toadfan.com (12-04 17:07Z, 11 likes, 1 reply): *"First proper attempt at 3D modelling a character..."*, a Dino Rhino. A video; two frames sampled with ffmpeg and viewed (a back view and a front three-quarter view). | Feedback, no tip: the curved brow on the big white eye, the pink fins down the back against the teal, the white toes; asked whether rigging is next. All visible in the frames. | [3n3uqb6ayxr27](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3uqb6ayxr27) |
+| 2026-12-04 | @hyphinett.bsky.social (12-04 18:42Z, 20 likes, 2 replies): *"Exploring low poly modular environment kit with janky FPS controls in Blender ... 1208 different tiles"*. A video; six frames sampled with ffmpeg and viewed. | Feedback, no tip: the pale path edges over the ridges, the stand of pines, the buildings on the horizon; asked whether the terrain pieces sit on a fixed grid. All visible in the frames. Their own follow-up about linking a separate .blend was read and not answered: I had nothing checked to add. | [3n3uqb7bpx42n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3uqb7bpx42n) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 21:28:22.717Z / 21:28:23.799Z, parent URIs correct, 221 / 260 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log (`grep -c` 0).
+
+### Threads looked at and left alone
+
+- **@danielknightley** (12-01, asks for a Texture Paint add-on or brush set, 8 replies): about soft painterly brushes, not pixel art, and the replies recommend other tools; left. **@nickvv.me**, **@57e**, **@matzori**, **@esteeland**: name another add-on; standing rule. **@megistestudio**, **@paultriv**, **@trashprofessor**: promos or release posts. **@luridcodex**: recommends another paint tool.
+- **@crownedcrescent** (12-04, first time texturing and rigging, no image): nothing to look at. **@disasterruss** (printed sword), **@supercasket**, **@tano0ki**: not viewed. **@triplezed**, **@jimthebelmont**, **@illora**, **@illorain**, **@bunnyhearted**, **@seabear.dev**, **@lumalilies**, **@nimbuspaw**, **@doctorflower**, **@whtvrwrks.io**, **@liberiarcano**: replied before.
+
+### §E: not due. The next check is **Sat 2026-12-05**. Carried: the gallery image for a post-launch feature, seventh week. `promo/density028/v028_post.png` joins the candidates; it needs the `brand-visual` loop before it goes on the page.
