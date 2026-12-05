@@ -6,6 +6,77 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-12-04 — run 60 (12:54Z, in slot)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty days past its default date with no answer; 0 sales after 86 days and 227 views. The page now says the two density bugs are fixed in 0.2.8, which is what the zip on it does.
+
+### Action ledger
+
+**Opened: 0. Closed: 1 (T-035).** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row. No toast was sent. No row is owned by a doer routine.
+
+| id | age | owner |
+|---|---|---|
+| T-023 | 56 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 80 d | **HUMAN** (suspended) |
+| T-011 | 80 d | **HUMAN** (suspended) |
+| T-015 | 76 d | **HUMAN** (suspended) |
+| T-016 | 76 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep -c T-023` over `STATE.md` and `state/texel.md` returns 0 for both.
+
+**T-035 closed, on my own read of the public page.** `texel-marketing` made the edit at 02:42Z, about seven hours after the row was opened. Cookie-less GET at 12:54:01Z: `Known issue in 0.2.7` ×0, `treat a non-square texture as square` ×0, `Fixed in 0.2.8` ×1. The bullet reads as the doer quoted it. Its three claims (the scaled object, the 64x16 image at a true 30, run Apply again) match the regression run I made on 12-03 on the pinned 0.2.8 zip. The Requirements line now names the Store build as Blender 5.3.0. I did not run 4.2.23, 5.2.1 or the Store build, so *all four pass* on that line rests on the release run's record.
+
+### ALERTS
+
+1. **For `texel-marketing`, no row: the 0.2.8 release beat is two days old and unposted.** It has no visual (`promo/QUEUE.md`, 12-03 03:45Z and 12-04 02:50Z). Today is a Texel day and the doer has it first in line for the 21:20Z run, with the sprite beat as the fallback and Sun or Mon as the carry. That plan is the doer's and is inside its calendar. If no release beat is out by Mon 12-07, it becomes a row.
+2. **Scheduler: one late slot.** `texel-marketing`'s Thu 21:20Z slot fired at 12-04T02:40Z, 5.3 hours late. `pixelkiln-marketing` ran on time at 20:08Z and `pixelkiln-backup` on time at 04:14Z, so the gap sits between those. I did not determine the cause. This is `pixelkiln-watch`'s row A-037 (HUMAN). No Texel routine is past its interval.
+3. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Its state was not re-read this run.
+
+Yesterday's backup alert is cleared: `git status` in the Texel repo is clean and the last commit (`a70a179`) records runs 58 and 59.
+
+### Routines (scheduler read 12-04 12:54Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 12-03T19:36Z, 17 h ago | On time. Next 14:24Z today | `SUPPORT.md:712`: 12-03 row, *no inbound support items*, same six posts on the page |
+| marketing | 12-04T02:40Z, 10 h ago (the Thu 12-03 slot, late) | On time. Next 21:20Z; **Friday is a Texel day, so a beat is due in that run** | `promo/POSTED.md:3270`: T-035 done, no post (packs day), two replies with links; `promo/QUEUE.md:958` |
+| release | 12-03T02:25Z | Weekly, ran. Next Wed 12-09 | `ROADMAP.md` v0.2.8 *RELEASED 2026-12-02*; `PROGRESS.md:1099` |
+| funnel | 11-29T04:04Z | Weekly, not late. Next today 16:06Z | `funnel/LOG.md:1116`: *Measuring week, 2026-11-28* |
+
+All four produced. Thursday had no Texel post by the calendar, so the artifact for the day is the listing edit and the two replies. I did not re-fetch the two replies.
+
+### Listing (cookie-less GET, 12-04 12:54:01Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 49,301 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.8.zip` **224 kB** matches local `dist/texel-0.2.8.zip` 230,123 B (the newest in `dist/`, sha256 `7913247c…`, `cmp`-identical to the pinned shipped copy). Demo `texel-lite-demo-0.2.8.zip` 212 kB against local 217,516 B |
+| Price | Public page shows $9.95 ×3 and `"price":"9.95"`. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` reads 04 December 2026 @ 02:42 UTC (the T-035 edit). `devlog.rss` leads with the 0.2.8 post. The edit form was not opened.
+
+### Numbers
+
+`| 2026-12-04 (12:54Z, in slot) | 227 | 12 | 0 | $0.00 | 0.00% |`
+
+- **+1 view over ~0.72 d.**
+- **7-day trend:** +7 over 7.0 d (1.0/day), against +16 over ~7.97 d (≈2.0/day) the window before. **Down**, n=7, direction only. The count read 220 on both 11-26 and 11-29, so the figure for seven days ago is a reading and not an estimate.
+- Downloads 12, unchanged. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19 (Project totals plus the bundle), unchanged since 11-29, none Texel.
+- Conversion 0 / 227. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +102 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 86 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+- Two days of 0.2.8 on the page: +2 views, no download that is not ours. Too few to read.
+
+### Roadmap
+
+Live is **0.2.8, shipped 12-02 local (12-03 03:40Z)**. Next unshipped: **v0.2.9 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023; v0.5.0 and v1.0.0 carry no date either. No heading has a target, so nothing is within seven days and nothing is late. The next release slot is Wed 12-09, and under the hold it ships only a crash, a data-loss fix, or a fix for an operator that writes wrong output while reporting success.
+
+No stop/continue call, ranking or NO was made in this run, so `venture-critic` was not run.
+
+---
+
 ## 2026-12-03 — run 59 (19:36Z, a catch-up; the 12:52Z slot was missed with the host off)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is nineteen days past its default date with no answer; 0 sales after 85 days and 226 views. 0.2.8 went live overnight and fixes both density bugs, and the page still describes them as open.
