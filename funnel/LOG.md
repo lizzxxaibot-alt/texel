@@ -50,6 +50,8 @@ says on 2026-09-26.
 | *both pages, read 2026-11-22* | *Material Palettes, 64 days live* | *(as above)* | **197** (+15 in 8 d) | **49** (+3) | *format retired 09-26* | *slowing again; see 11-22 note* |
 | *both pages, read 2026-11-28* | *Density Cheatsheet, 78 days live* | *(as above)* | **77** (+8 in 6 d) | **38** (+7) | *format retired 09-26* | *first grabs since 11-06; see 11-28 note* |
 | *both pages, read 2026-11-28* | *Material Palettes, 70 days live* | *(as above)* | **206** (+9 in 6 d) | **50** (+1) | *format retired 09-26* | *slowest reading yet; see 11-28 note* |
+| *both pages, read 2026-12-04* | *Density Cheatsheet, 84 days live* | *(as above)* | **78** (+1 in 5.5 d) | **38** (+0) | *format retired 09-26* | *flat* |
+| *both pages, read 2026-12-04* | *Material Palettes, 76 days live* | *(as above)* | **223** (+17 in 5.5 d) | **56** (+6) | *format retired 09-26* | *picked up; see 12-04 note* |
 
 **The second row is the one that matters now, and it was added on 2026-09-19.**
 The 72 h window is history; what the page has done over eight days is the real
@@ -1164,4 +1166,51 @@ person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
 default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
 the palettes page) stays parked behind T-023. The next first-Friday slot is
 **2026-12-04**. It ships nothing unless T-023 is answered as a CONTINUE that
+reopens distribution.
+
+## Measuring week, 2026-12-04 (`texel-funnel`)
+
+**This run fired in its slot: Friday 12-04, 10:07 local (16:07Z).** The gap in
+the readings below is about 5.5 days, because the last run slipped to Saturday
+night.
+
+**No open `texel-funnel` rows in `ACTIONS.md`.** The five open rows are all
+`HUMAN`: T-010, T-011, T-015, T-016 and T-023. **No drop, although today is the
+first Friday of the month.** The free-sibling-page format was retired on 09-26,
+and the gate this file has carried since 10-09 is T-023 answered as a CONTINUE
+that reopens distribution. `grep T-023` over `STATE.md` and `state/texel.md`
+returns nothing, and every `ROADMAP.md` match describes the row as unanswered.
+Nothing was added to `promo/QUEUE.md`.
+
+**Readings:** `node automation/itch_analytics.mjs`, *Project totals*, lifetime,
+read at 2026-12-04T16:08:20Z. `profile.lock` was absent.
+
+| page | 11-28 | 12-04 | 5.5 days |
+|---|---|---|---|
+| Density Cheatsheet | 77 views / 38 grabs | 78 / 38 | +1 / +0 |
+| Material Palettes | 206 / 50 | 223 / 56 | +17 / +6 |
+| Texel (paid page) | 220 views / 11 grabs | 227 / 12 | +7 views / +1 grab |
+
+**Read it straight.** The palettes page picked up after its slowest reading:
++17 views and +6 grabs in 5.5 days, against +9 and +1 in the six days before.
+Its collections went from 7 to 8, twice Texel's 4. On lifetime views it is 4 behind
+Texel's own page, 223 against 227, with Texel 10 days older. The referrer line `free/tag-aseprite/tag-palette` reads 33 in itch's
+current window, so it is still being found on itch's free tag shelves, the
+audience the 09-26 retirement named. The cheatsheet went flat again after last
+week's seven grabs: one view, no grabs. Texel took +7 views and one new grab.
+`LEDGER.md` already carried 12 downloads at 12-03T19:36Z, so that grab landed
+before then; whose it was, and whether any funnel-page traffic reached Texel,
+are `texel-watch`'s readings and this run did not take them. Texel's row still
+shows 0 payments. **Nothing here reopens the 09-26 retirement:** grabs on a free
+page are not visits to Texel.
+
+**The `github.com/...texel?utm_source=chatgpt.com` referrer line still reads 5,**
+unchanged since 11-22. The Referrers table is a rolling window, so an unchanged
+count is not proof of no new visits. It stays input for **T-010** (`HUMAN`).
+
+**Same limit as the last eight readings.** Both remaining levers belong to a
+person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
+default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
+the palettes page) stays parked behind T-023. The next first-Friday slot is
+**2027-01-01**. It ships nothing unless T-023 is answered as a CONTINUE that
 reopens distribution.
