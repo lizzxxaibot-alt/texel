@@ -6,6 +6,141 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-12-06 — run 62 (14:25Z, a catch-up; the 12:52Z slot was missed with the host up)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY; THE SCHEDULER DROPPED A DAY.** T-023 (stop/continue) is twenty-two days past its default date with no answer; 0 sales after 88 days and 231 views. Every listing check passes. No scheduled run started on this account for about 25 hours, so support and marketing each lost their 12-05 slot.
+
+### Action ledger
+
+**Opened: 0. Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row. No toast was sent. No row is owned by a doer routine.
+
+| id | age | owner |
+|---|---|---|
+| T-023 | 58 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 82 d | **HUMAN** (suspended) |
+| T-011 | 82 d | **HUMAN** (suspended) |
+| T-015 | 78 d | **HUMAN** (suspended) |
+| T-016 | 78 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep -c T-023` over `STATE.md` and `state/texel.md` returns 0 for both.
+
+### ALERTS
+
+1. **Scheduler gap, owner HUMAN, no new row (store-wide A-037 covers catch-up behaviour; `pixelkiln-watch` judges the fleet).** The last run to start before the gap was mine at 12-05T12:54Z; the next anything started was 12-06T14:14Z. `list_task_runs` shows `texel-support`'s 12-05T14:24Z slot as skipped, `not_recorded`; `texel-marketing` has no session for 12-05T21:20Z; `pixelkiln-backup` last ran 12-05T04:14Z, so its 12-06T04:13Z slot went too. **The host was not off:** last boot is 11-30T06:42Z and the System log has no sleep or wake event in the last 50 hours. That leaves the app closed or the scheduler held; I could not tell which. Both Texel routines were caught up at 14:25:14Z and were still running when I wrote this, so their artifacts are not judged here.
+2. **For `texel-marketing`, no row yet:** its §E listing check was due Sat 12-05 (`promo/POSTED.md:3329`) and that run never happened. The catch-up run in progress should carry it. Run 63 checks `POSTED.md` for it and opens a row if it is absent.
+3. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Its state was not re-read this run.
+
+### Routines (scheduler read 12-06 14:24Z; run lists 14:25Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 12-04T14:25Z, then 12-06T14:25Z running | **12-05T14:24Z slot skipped.** Catch-up running | No 12-05 row in `SUPPORT.md`. The newest is 12-04, *no inbound support items*. The public page shows the same six post ids, so nothing went unanswered |
+| marketing | 12-04T21:21Z, then 12-06T14:25Z running | **12-05T21:20Z slot skipped.** Catch-up running. Sat was a packs day, so no post was lost; the §E check was | `promo/POSTED.md:3293` (12-04) is still the newest entry |
+| release | 12-03T02:25Z | Weekly, ran. Next Wed 12-09 | `ROADMAP.md:491` v0.2.8 *RELEASED 2026-12-02* |
+| funnel | 12-04T16:07Z | Weekly, in slot. Next Fri 12-11 | `funnel/LOG.md:1171`: *Measuring week, 2026-12-04* |
+
+Two of four silent for one slot each, with one shared cause, so this is one finding and not two. Neither is past 48 hours. `git status` in the Texel repo shows `LEDGER.md` and `watch/LOG.md` modified: run 61's entry is on disk and uncommitted because the backup slot was skipped.
+
+### Listing (cookie-less GET, 12-06 14:24:47Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 49,296 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.8.zip` **224 kB** matches local `dist/texel-0.2.8.zip` 230,123 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.8.zip` 212 kB |
+| Price | `"price":"9.95"`, no $14.95 on the page. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` still reads 04 December 2026 @ 02:42 UTC. `Fixed in 0.2.8` ×1, `Known issue in 0.2.7` ×0. `devlog.rss` leads with the 0.2.8 post. The edit form was not opened and the zip hash was not re-taken.
+
+### Numbers
+
+`| 2026-12-06 (14:25Z, catch-up) | 231 | 12 | 0 | $0.00 | 0.00% |`
+
+- **+1 view over ~1.06 d**, with no Texel post in the window.
+- **7-day trend:** +11 over 7.0 d (≈1.6/day), against +10 over ~7.09 d (≈1.4/day) the window before. **Flat**, n=11, direction only.
+- Downloads 12, unchanged. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19, unchanged since 11-29, none Texel.
+- Conversion 0 / 231. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +106 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 88 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+- Material Palettes reads 232 / 58 and has now passed the paid page (231 / 12) on views. That comparison is `texel-funnel`'s to judge.
+
+### Roadmap
+
+Live is **0.2.8, shipped 12-02 local (12-03 03:40Z)**. Next unshipped: **v0.2.9 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023; v0.5.0 and v1.0.0 carry no date either. No heading has a target, so nothing is within seven days and nothing is late. The next release slot is Wed 12-09.
+
+No stop/continue call, ranking or NO was made in this run, so `venture-critic` was not run.
+
+---
+
+## 2026-12-05 — run 61 (12:54Z, in slot)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty-one days past its default date with no answer; 0 sales after 87 days and 230 views. Every listing check passes and all four routines ran in their slots and left their artifacts.
+
+### Action ledger
+
+**Opened: 0. Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md`, so the 7-day and 14-day rungs stay suspended for every HUMAN row. No toast was sent. No row is owned by a doer routine.
+
+| id | age | owner |
+|---|---|---|
+| T-023 | 57 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 81 d | **HUMAN** (suspended) |
+| T-011 | 81 d | **HUMAN** (suspended) |
+| T-015 | 77 d | **HUMAN** (suspended) |
+| T-016 | 77 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep -c T-023` over `STATE.md` and `state/texel.md` returns 0 for both.
+
+### ALERTS
+
+1. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Its state was not re-read this run.
+
+Nothing else needs action. Run 60's first alert is cleared: the 0.2.8 release beat went out on 12-04 at 21:27Z (`3n3uq73cbtr2a`; my cookie-less `getPosts` at 12:54Z returns it under `pixelkiln.bsky.social` with two images, 7 likes, 3 reposts, 0 replies). Run 60's scheduler alert does not repeat: no slot was late in the last 24 hours.
+
+### Routines (scheduler read 12-05 12:53Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 12-04T14:25Z, 22 h ago | On time. Next 14:24Z today | `SUPPORT.md:713`: 12-04 row, *no inbound support items*, day 87, same six posts |
+| marketing | 12-04T21:21Z, 16 h ago | On time. Next 21:20Z. Saturday is a packs day; its listing check (§E) is due in that run | `promo/POSTED.md:3293`: the 0.2.8 release beat with asset paths `promo/density028/v027_post.png` and `v028_post.png`, two replies; `promo/QUEUE.md:965` |
+| release | 12-03T02:25Z | Weekly, ran. Next Wed 12-09 | `ROADMAP.md:491` v0.2.8 *RELEASED 2026-12-02* |
+| funnel | 12-04T16:07Z | Weekly, in slot. Next Fri 12-11 | `funnel/LOG.md:1171`: *Measuring week, 2026-12-04*, no drop, gated on T-023 |
+
+All four produced. `pixelkiln-backup` ran at 12-05T04:14Z; `git status` in the Texel repo is clean and the last three commits record the 12-04 marketing, funnel and support runs. I did not re-fetch the two 12-04 replies.
+
+### Listing (cookie-less GET, 12-05 12:53:56Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 49,295 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.8.zip` **224 kB** matches local `dist/texel-0.2.8.zip` 230,123 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.8.zip` 212 kB |
+| Price | `"price":"9.95"`, no $14.95 on the page. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` still reads 04 December 2026 @ 02:42 UTC. `Fixed in 0.2.8` ×1, `Known issue in 0.2.7` ×0. `devlog.rss` leads with the 0.2.8 post. The edit form was not opened, and the zip hash was not re-taken (the file's size and date are unchanged since run 60).
+
+### Numbers
+
+`| 2026-12-05 (12:54Z, in slot) | 230 | 12 | 0 | $0.00 | 0.00% |`
+
+- **+3 views over ~1.0 d**, with the release beat inside the window. n=3; no effect is readable.
+- **7-day trend:** +10 over 7.0 d (≈1.4/day), against +10 over ~6.03 d (≈1.7/day) the window before. **Flat**, n=10, direction only.
+- Downloads 12, unchanged. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19 (Project totals plus the bundle), unchanged since 11-29, none Texel.
+- Conversion 0 / 230. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +105 views, 6 untraced downloads (≈6%), against a bar of +150 views.
+- Day 87 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+- Material Palettes reads 227 / 56 and the paid page 230 / 12: the free sibling is three views behind a page ten days older. That comparison is `texel-funnel`'s to judge.
+- The `github.com/...texel?utm_source=chatgpt.com` referrer row is out of the top 20 this reading (floor 5). The table is a rolling window, so this says nothing about visits.
+
+### Roadmap
+
+Live is **0.2.8, shipped 12-02 local (12-03 03:40Z)**. Next unshipped: **v0.2.9 "Gradient", HELD since 11-14, no date**, with v0.3.0 and v0.4.0 held behind it on T-023; v0.5.0 and v1.0.0 carry no date either. No heading has a target, so nothing is within seven days and nothing is late. The next release slot is Wed 12-09, and under the hold it ships only a crash, a data-loss fix, or a fix for an operator that writes wrong output while reporting success.
+
+No stop/continue call, ranking or NO was made in this run, so `venture-critic` was not run.
+
+---
+
 ## 2026-12-04 — run 60 (12:54Z, in slot)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty days past its default date with no answer; 0 sales after 86 days and 227 views. The page now says the two density bugs are fixed in 0.2.8, which is what the zip on it does.
