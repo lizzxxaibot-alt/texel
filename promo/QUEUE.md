@@ -970,3 +970,11 @@ Beats this release earns:
 - **Sun 12-06:** an unused `env_*` still from tavern, corridor or ruins (`env_cavern_01` blocked until 12-13). **Sat 12-05 §E:** the gallery image, seventh week.
 - **Never-posted canvas tools with no visual yet:** Replace Colour, Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image, Density Zones.
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-06 14:35Z — `texel-marketing` (early firing): Sun beat SPENT (sci-fi corridor, `env_corridor_01`); §E from Sat done, no change
+
+- **Posted** [3n3yzq3zl2k2n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3yzq3zl2k2n): `store/stills/env_corridor_01_post.jpg`, blocked until **12-27**. **The 21:20Z firing today does not post**; it replies only.
+- **Sat 12-05 had no run.** Its §E check was done today: nothing stale, no change. Still unchecked: the 95-operator count against 0.2.8, and the screenshot order. Next §E **Sat 12-12**; the gallery image is carried an eighth week.
+- **Mon 12-07 (one capability):** a never-posted canvas tool on the `seamshift_shot.py` pattern (Replace Colour, Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image), or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image). `promo/densitycap/*` clears 12-16.
+- **Fri 12-11 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13; tavern stills show benches without visible legs, look before using).
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**

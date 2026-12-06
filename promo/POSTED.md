@@ -3327,3 +3327,45 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@crownedcrescent** (12-04, first time texturing and rigging, no image): nothing to look at. **@disasterruss** (printed sword), **@supercasket**, **@tano0ki**: not viewed. **@triplezed**, **@jimthebelmont**, **@illora**, **@illorain**, **@bunnyhearted**, **@seabear.dev**, **@lumalilies**, **@nimbuspaw**, **@doctorflower**, **@whtvrwrks.io**, **@liberiarcano**: replied before.
 
 ### §E: not due. The next check is **Sat 2026-12-05**. Carried: the gallery image for a post-launch feature, seventh week. `promo/density028/v028_post.png` joins the candidates; it needs the `brand-visual` loop before it goes on the page.
+
+## Run 2026-12-06 (Sun, a TEXEL day, 08:25-08:35 local / 14:25-14:35Z, an early firing): the sci-fi corridor render, two replies, the §E check owed from Sat with no change
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`). No top-level post on the account since 12-04 21:27Z (`-Mode feed`). **Sat 12-05 had no run in this log**, so its §E check is done below. This firing came at 14:25Z in a burst with the other routines; the scheduler lists another firing at 21:20Z today. Sunday's beat depends on nothing later in the day, so it went out now (the 11-18 call, not the 12-02 one).
+
+### Posted: Sun 2026-12-06, best render = `env_corridor_01` (first post of this still)
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-06 | **Station corridor for a sci-fi level, four textures: panels, floor and crates at 64x64, and one 64x16 strip in three colours for every light and the door** | `store/stills/env_corridor_01.png`, saved as `store/stills/env_corridor_01_post.jpg` (JPEG q95 4:4:4, 223,338 B, 1280x720). Blocked for reuse until **12-27** | [3n3yzq3zl2k2n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3yzq3zl2k2n) | 2 likes, 2 reposts at +1 min |
+
+Every claim was read from the code that made the render (`envs.py`):
+- **"four textures"**: `tex_corridor(size=64)` returns `panel`, `floor`, `strip`, `crate`. Panel, floor and crate are `Canvas(size, size)`; the strip is `Canvas(size, 16)`.
+- **"Every light strip and the glowing door share one 64x16 texture"**: `build_corridor` gives `mats["strip"]` to `Strip*L`, `Strip*R`, `StripC*`, `DoorGlow` and both `DoorTrim*`, and to nothing else.
+- **"three colours: dark teal, cyan and a white core two texels tall"**: the strip canvas adds exactly three colours, (22,92,116), (94,232,255), (226,252,255); the core is the filled rect rows 7 to 8.
+- **No density figure in the caption.** The 11-01 post already gave 11 and 30. The strips in this render measure 15.0 against a target of 30 (T-032, the 0.2.7 non-square bug, fixed in 0.2.8), so nothing is said about their density. The post does not say the textures were hand-painted; they are drawn by `envs.py` through Texel's canvas and raster code.
+- I looked at all six unused tavern, corridor and ruins stills. `env_corridor_01` has the most depth and shows the strips on both walls and the ceiling. The tavern stills show benches with no visible legs; the ruins stills have a flat sky.
+- **Live file re-read logged-out before the send (14:25:59Z):** HTTP 200, 49,297 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip`, `Fixed in 0.2.8` x1, $9.95.
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-06T14:28:26.506Z, `app.bsky.embed.images#view`, 1 image 1280x720, alt 568 characters. Text 289/300 bytes, 4 facets. Spec: `promo/post_2026-12-06.json`.
+- **Not run:** the §4 design-critic loop. An unmodified store still, the same call as the earlier Sunday renders. Still a precedent, not a ruling.
+- **Reuse:** `env_corridor_02` went out 11-01 (35 days ago); `env_corridor_01` never. **Phrasing:** "Station corridor", "built from four textures" and "white core" appear in no earlier post text. No hype words, no rival named.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-06 | @twocleanforks.bsky.social (12-04 02:03Z, 8 likes, 1 reply): *"Beachside strip, noon. More changes to go, but I can't wait to see it in motion!"* (#lowrez #retrographics). Image viewed (1440x1152): a low-res coast road with a red car, a green bike lane, umbrellas, a cruise ship, shopfronts with a BAR sign. | Feedback on work in progress, no tip: the floral banners on the lamp posts, the red and white umbrellas receding down the beach, the curved screen edge; asked whether the camera will follow the car. All visible in the image; the arcade-cabinet comparison is an opinion. | [3n3yzqritbq2d](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3yzqritbq2d) |
+| 2026-12-06 | @greetingsfromocnj.bsky.social (12-04 12:58Z, 3 likes, **0 replies**): *"Night 2 of my #wip produce aisle in #blender. The orange-looking things in that top box are placeholder spheres to see if the mirror near the ceiling looks right."* Image viewed (1920x1280): three shelves of wooden crates, one with orange spheres, their reflection above. | Feedback, no tip: the wire guards on each shelf front, the green mat under the crates, the vent grille along the base; said the spheres in the mirror read right (they asked; an opinion); asked whether the basset sign goes above this run (the sign is from their own 12-02 post, read in search results). | [3n3yzqsgnkc2i](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3yzqsgnkc2i) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 14:28:48.870Z / 14:28:49.842Z, parent URIs correct, 253 / 272 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call and a re-read of both parents' reply counts. Neither account appears earlier in this log (`grep -c` 0).
+
+### Threads looked at and left alone
+
+- **@kurffy** (12-04, first finished model, 2 images) and **@motwera** (12-06, first character model): thread text read, images not viewed; candidates for a later run. **@randomgamer427**, **@nnkstuff**: not viewed. **@togetusyobou**, **@koro56maru3**: Japanese-language posts; I would not trust my reply.
+- **@megistestudio**, **@paultriv**, **@mediocremodels**, **@trashprofessor**: promos or release posts. **@luridcodex**: recommends another paint tool. **@hyphinett**, **@toadfan.com**, **@seabear.dev**, **@jimthebelmont**, **@illora**, **@illorain**, **@bunnyhearted**, **@triplezed**, **@nimbuspaw**, **@doctorflower**, **@whtvrwrks.io**, **@liberiarcano**, **@grexsaurus**: replied before.
+
+### §E: the listing check owed from Sat 12-05, no change
+
+- Logged-out page, 14:25:59Z: *Try it free first* x1 and ahead of *What it does*; *Getting started* x1; *95 operators* x1; *AI Assisted* present; *Blender 5.3.0* x1; 20 `screenshot` entries; tags 3d, animation, blender, pixel-art, sprites, textures; `Updated` 04 December 2026 @ 02:42 UTC (the T-035 edit). The tagline is unchanged.
+- **Not checked this run:** that 0.2.8 still registers 95 operators; whether the first screenshot is the strongest one (no screenshot was viewed).
+- **No change made.** Nothing on the page is stale that I read. The 11-22 change (free step moved up) is still inside its reading window.
+- **Carried, eighth week:** a gallery image for a post-launch feature. `promo/density028/v028_post.png` is a candidate; it needs the `brand-visual` loop. The next check is **Sat 2026-12-12**.
