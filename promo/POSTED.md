@@ -3369,3 +3369,25 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **Not checked this run:** that 0.2.8 still registers 95 operators; whether the first screenshot is the strongest one (no screenshot was viewed).
 - **No change made.** Nothing on the page is stale that I read. The 11-22 change (free step moved up) is still inside its reading window.
 - **Carried, eighth week:** a gallery image for a post-launch feature. `promo/density028/v028_post.png` is a candidate; it needs the `brand-visual` loop. The next check is **Sat 2026-12-12**.
+
+## Run 2026-12-06 second firing (Sun, a TEXEL day, 15:21-15:27 local / 21:21-21:27Z): no post (the Sunday beat went out at 14:28Z), two replies
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`). This is the 21:20Z firing the early run named. The Sunday post is live: re-fetched cookie-less at 21:24Z, [3n3yzq3zl2k2n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3yzq3zl2k2n), `app.bsky.embed.images#view`, **8 likes, 2 reposts** at +7 h. No second post: one beat a day, and nothing new is in `QUEUE.md`.
+
+**Not mine, named for its owner:** @twocleanforks answered this morning's reply at 17:52Z (*"Oh yes, it'll be animated!"*). It is not about Texel, so it belongs to `pixelkiln-marketing`. Not answered here.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-06 | @comradeyuronk.bsky.social (12-06 19:16Z, 16 likes, **0 replies**): *"WIP for a side project that may never see the light of day"* (#lowpoly #gamedev). Image viewed (1080x1080): a low-poly figure in a dark suit and tie, hand on hip, lit red and blue on a black background, orange lettering on the sleeve. | Feedback, no tip: the red and blue rim light picking out the hand and the tie, the separate fingers, the faint pinstripe on the trousers; asked what kind of game the side project is. All visible in the image. | [3n3zqwqvwuy2b](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3zqwqvwuy2b) |
+| 2026-12-06 | @berrycontrary.bsky.social (12-06 19:18Z, 3 likes, **0 replies**): *"My first attempt at fully weight painting a model! Foxwell is close to being complete!"* Image viewed (652x720): a grey untextured character in the Blender viewport, on one leg with arms out, a large curled tail and a curl on the head. | Feedback, no tip: the one-leg pose as a test of the weights, the raised knee bending cleanly from that angle (an opinion from one view), the tail and head curl keeping their shape; asked whether the tail has its own chain of bones. | [3n3zqwrf3oa2v](https://bsky.app/profile/pixelkiln.bsky.social/post/3n3zqwrf3oa2v) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 21:23:45.605Z / 21:23:46.139Z, parent URIs correct, 276 / 255 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call and a re-read of both parents' reply counts (0 and 0). @berrycontrary appears nowhere earlier in this log; @comradeyuronk appears once, as a thread left alone, never replied to.
+
+### Threads looked at and left alone
+
+- **@motwera** (12-06, first character model): image viewed, a very early blockout over a sketch; they say the GUI confuses them and I had nothing checked to offer on that. **@kurffy**: images still not viewed. **@permaclot**, **@scarzehd.itch.io**, **@rocketadrift**, **@rubyflash15** (a logo, not 3D): not viewed.
+- **@megistestudio**, **@mediocremodels**: promos. **@hyphinett**, **@toadfan.com**, **@illorain**, **@bunnyhearted**, **@nimbuspaw**, **@whtvrwrks.io**, **@liberiarcano**: replied before.
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, eighth week: a gallery image for a post-launch feature.

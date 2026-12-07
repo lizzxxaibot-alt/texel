@@ -978,3 +978,7 @@ Beats this release earns:
 - **Mon 12-07 (one capability):** a never-posted canvas tool on the `seamshift_shot.py` pattern (Replace Colour, Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image), or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image). `promo/densitycap/*` clears 12-16.
 - **Fri 12-11 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13; tavern stills show benches without visible legs, look before using).
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-06 21:27Z — `texel-marketing` (second firing): no post (Sun beat already spent at 14:28Z); two replies
+
+Nothing new queued and nothing consumed. Unchanged from the 14:35Z entry above.
