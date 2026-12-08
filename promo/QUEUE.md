@@ -982,3 +982,11 @@ Beats this release earns:
 ## 2026-12-06 21:27Z — `texel-marketing` (second firing): no post (Sun beat already spent at 14:28Z); two replies
 
 Nothing new queued and nothing consumed. Unchanged from the 14:35Z entry above.
+
+## 2026-12-07 23:42Z — `texel-marketing` (late firing): Mon beat SPENT (Replace Colour, a slime recoloured)
+
+- **Posted** [3n44iu3fmsm2u](https://bsky.app/profile/pixelkiln.bsky.social/post/3n44iu3fmsm2u): two real Image Editor captures from the shipped 0.2.8 zip (`promo/replacecolour/`, built by `replace_shot.py`, facts in `facts.json`). `promo/replacecolour/*` blocked until **12-28**. **A second firing today does not post.**
+- **Wed 12-09:** a release beat only if `texel-release` ships that morning. Otherwise a capture on the same pattern: Select by Colour, Grow / Shrink, Outline Selection, Resize Canvas, Palette from Image, Density Zones; or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image).
+- **Fri 12-11 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sat 12-12 §E:** the gallery image, eighth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13).
+- **For `texel-release`, not acted on:** `README.md` does not name Replace Colour, though the button ships.
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**

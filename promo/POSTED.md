@@ -3391,3 +3391,42 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@megistestudio**, **@mediocremodels**: promos. **@hyphinett**, **@toadfan.com**, **@illorain**, **@bunnyhearted**, **@nimbuspaw**, **@whtvrwrks.io**, **@liberiarcano**: replied before.
 
 ### §E: not due. The next check is **Sat 2026-12-12**. Carried, eighth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-07 (Mon, a TEXEL day, 17:30-17:42 local / 23:30-23:42Z, a late firing): the Replace Colour beat, two replies
+
+**Ledger first.** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. Open: T-010, T-011, T-015, T-016, T-023 (all `HUMAN`). No earlier firing today is in this log, and `-Mode feed` showed no top-level post since 12-06 14:28Z.
+
+### Posted: Mon 2026-12-07, one capability: Replace Colour, a slime recoloured green to fire
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-07 | **A 16x12 slime before and after four runs of Replace Colour: 158 texels recoloured, 0 repainted, the eyes untouched** | `promo/replacecolour/before_post.png` + `after_post.png` (914x686 each, crop `914x686+300+52` of two real Blender window screenshots). Blocked for reuse until **12-28** | [3n44iu3fmsm2u](https://bsky.app/profile/pixelkiln.bsky.social/post/3n44iu3fmsm2u) | 1 like, 0 reposts at +2 min |
+
+- **First post of this capability.** `texel.replace_colour` (`tex_tools.py:165`, the eyedropper button beside Generate Ramp, `tex_ui.py:286`) is in the 0.2.8 zip; `grep` for it in this log returned 0. **`README.md` does not name it** (`grep -i replace` returns nothing), so the claim rests on the shipped zip, not on the README. A canvas tool; it touches no density code.
+- **The capture is the shipped zip in a real window.** `promo/replacecolour/replace_shot.py` (the `outline_shot.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip` (sha256 `7913247c...`, same as `dist/texel-0.2.8.zip`), Blender 4.5.9, `--factory-startup --enable-event-simulate -p 0 0 1500 900`. 50 simulated Pencil strokes paint the slime on a 24x24 transparent canvas. Screenshot, Esc, then the shipped operator `texel.replace_colour(index=...)` four times (swatches 1, 2, 5, 3: outline, body, shade, highlight), each with the current colour set to the new one. Screenshot.
+- **Checked off the canvas and off the Blender image's pixels, exit 0 on the first run (`promo/replacecolour/facts.json`):** the painted canvas equals the sprite map (166 texels, 5 indices); the index buffer is byte-identical after the swaps; the four palette entries equal the new colours and the eye swatch did not move; in `img.pixels`, 42 + 90 + 21 + 5 = **158** texels changed, the 8 eye texels and all empty texels did not, and every letter is one colour before and after. Palette length 6 before and after.
+- **The operator was called with `EXEC_DEFAULT`.** In the UI the button opens a dialog asking for the swatch number; the dialog is not in either screenshot. The alt text says what was run.
+- **"0 repainted"** is the identical index buffer. **The opening line is not measured**: *"usually means repainting it shade by shade"* is the reason the tool exists. The post says nothing about layers or frames; the swap is a palette-entry change (`core/canvas.py:107`), so it should reach every layer and frame, and that was not tested here.
+- I looked at both full screenshots and the *after* crop.
+- **Live file re-read logged-out before the send:** HTTP 200, 49,302 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip` (23:36:28Z).
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-07T23:37:05.579Z, `app.bsky.embed.images#view`, 2 images 914x686, alt 450 and 386 characters. Text 299/300 bytes, 4 facets. Spec: `promo/post_2026-12-07.json`. The first dry run read 302 bytes; one word changed.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09 through 12-02. Still a precedent, not a ruling.
+- **Cadence:** last top-level post 12-06 14:28Z. **Phrasing:** "slime", "fire variant" and "Replace Colour" appear in no earlier post spec (grep). No hype words, no rival named.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-07 | @ragiscal.bsky.social (12-07 18:34Z, 3 likes, **0 replies**): *"Making head variants and customization options to my ant character ... Can you guess what the inspiration is?"* Image viewed (2560x1334): a Blender window, a brown and a blue-green anthropomorphic ant with upturned mandibles meeting a horn; the status bar reads *Anthropod Hell Ant F+C Armature*. | Answered the question they asked, as a guess: hell ants, read from the armature name in their own status bar. Then feedback: the sharp-angled brown head and the crescent blue one, the beaded antennae; asked whether the heads share one body rig. The line about Cretaceous hell ants' mandibles swinging up against a horn is from memory, not looked up. | [3n44iy666hr2b](https://bsky.app/profile/pixelkiln.bsky.social/post/3n44iy666hr2b) |
+| 2026-12-07 | @dracosuchus.bsky.social (12-06 15:24Z, 3 likes, **0 replies**): *"Here is my new sculpt base model i just finished, I cant make it to look same one as in the #novel ..."* Image viewed (1920x1044): a grey dragon base mesh in three Blender viewports, the outliner split into Foot, Hand, Wing, Jaw, Skul, Body, Tail, `jawPivot` selected, a reference board beside it. | Feedback: the separate parts and the jaw on its own pivot as a base for posing. One opinion, hedged, drawn from their own reference sheet: the spines behind the head and the thin tail carry the look more than the body. Asked whether the spikes are next. | [3n44iy6xfun2a](https://bsky.app/profile/pixelkiln.bsky.social/post/3n44iy6xfun2a) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 23:39:22.455Z / 23:39:23.325Z, parent URIs correct, 283 / 275 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call; both parents read 0 replies a few minutes before the send. Neither account appears earlier in this log (`grep -c` 0).
+
+### Threads looked at and left alone
+
+- **@vertexrage** (12-07, sliding window WIP): the *HUMAN MADE* stamp again; left alone as on 12-02. **@seyff** (12-07, first post): opens with being tired of AI; the same reason.
+- **@whimsybonk** (12-03) and **@greatsagaimperium** (12-07): video only, nothing viewed. **@blooperstupid**, **@blacktalonred**, **@gamesized**, **@kreativekreates**, **@drfreakware**, **@eldarian**: not viewed.
+- **@paultriv**: promos. **@irsyakistasakhavi**, **@comradeyuronk**, **@illorain**, **@hyphinett**, **@nimbuspaw**, **@liberiarcano**, **@whtvrwrks.io**: in this log already.
+- **Named for `pixelkiln-marketing`, not acted on:** `-Mode feed` shows one reply each under the 12-06 replies to @berrycontrary, the produce-shelf thread and the beach-strip thread, and under the 12-04 replies to @hyphinett and the zipper-pull thread. None is about Texel.
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, eighth week: a gallery image for a post-launch feature.

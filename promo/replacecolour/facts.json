@@ -1,0 +1,213 @@
+{
+  "fails": [],
+  "strokes": 50,
+  "sprite_texels": 166,
+  "flat_top_down": true,
+  "letter_index": {
+    "O": 1,
+    "B": 2,
+    "H": 3,
+    "K": 4,
+    "S": 5
+  },
+  "letter_texels": {
+    "O": 42,
+    "B": 90,
+    "S": 21,
+    "H": 5,
+    "K": 8
+  },
+  "palette_len_before": 6,
+  "palette_before": {
+    "O": [
+      18,
+      61,
+      41,
+      255
+    ],
+    "B": [
+      77,
+      184,
+      84,
+      255
+    ],
+    "H": [
+      199,
+      240,
+      158,
+      255
+    ],
+    "K": [
+      15,
+      15,
+      26,
+      255
+    ],
+    "S": [
+      41,
+      128,
+      77,
+      255
+    ]
+  },
+  "swap_results": {
+    "O": [
+      "FINISHED"
+    ],
+    "B": [
+      "FINISHED"
+    ],
+    "S": [
+      "FINISHED"
+    ],
+    "H": [
+      "FINISHED"
+    ]
+  },
+  "index_buffer_identical": true,
+  "palette_len_after": 6,
+  "palette_after": {
+    "O": [
+      92,
+      18,
+      26,
+      255
+    ],
+    "B": [
+      237,
+      107,
+      33,
+      255
+    ],
+    "H": [
+      255,
+      219,
+      107,
+      255
+    ],
+    "K": [
+      15,
+      15,
+      26,
+      255
+    ],
+    "S": [
+      189,
+      51,
+      31,
+      255
+    ]
+  },
+  "image_texels_changed": {
+    "O": 42,
+    "B": 90,
+    "S": 21,
+    "H": 5,
+    "K": 0
+  },
+  "image_texels_changed_total": 158,
+  "image_empty_texels_changed": 0,
+  "image_colours_before": {
+    "O": [
+      [
+        18,
+        61,
+        41,
+        255
+      ]
+    ],
+    "B": [
+      [
+        77,
+        184,
+        84,
+        255
+      ]
+    ],
+    "S": [
+      [
+        41,
+        128,
+        77,
+        255
+      ]
+    ],
+    "H": [
+      [
+        199,
+        240,
+        158,
+        255
+      ]
+    ],
+    "K": [
+      [
+        15,
+        15,
+        26,
+        255
+      ]
+    ]
+  },
+  "image_colours_after": {
+    "O": [
+      [
+        92,
+        18,
+        26,
+        255
+      ]
+    ],
+    "B": [
+      [
+        237,
+        107,
+        33,
+        255
+      ]
+    ],
+    "S": [
+      [
+        189,
+        51,
+        31,
+        255
+      ]
+    ],
+    "H": [
+      [
+        255,
+        219,
+        107,
+        255
+      ]
+    ],
+    "K": [
+      [
+        15,
+        15,
+        26,
+        255
+      ]
+    ]
+  },
+  "swapped_texels": 158,
+  "operator_calls": 4,
+  "canvas": 24,
+  "sprite_bounds_wh": [
+    16,
+    12
+  ],
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users/opule/AppData/Local/Temp/claude/s/805288788822/scratchpad/z028\\texel\\__init__.py",
+  "texel_version": [
+    0,
+    2,
+    8
+  ],
+  "tab": "Texel"
+}
