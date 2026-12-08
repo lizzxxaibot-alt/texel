@@ -6,6 +6,74 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-12-07 — run 63 (12:53Z, in slot)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty-three days past its default date with no answer; 0 sales after 89 days and 235 views. Every listing check passes, all four routines ran in their slots and left their artifacts, and yesterday's scheduler gap did not repeat.
+
+### Action ledger
+
+**Opened: 0. Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md` (line 43), so the 7-day and 14-day rungs stay suspended for every HUMAN row. No toast was sent. No row is owned by a doer routine.
+
+| id | age | owner |
+|---|---|---|
+| T-023 | 59 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 83 d | **HUMAN** (suspended) |
+| T-011 | 83 d | **HUMAN** (suspended) |
+| T-015 | 79 d | **HUMAN** (suspended) |
+| T-016 | 79 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep -c T-023` over `STATE.md` and `state/texel.md` returns 0 for both.
+
+### ALERTS
+
+1. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Its state was not re-read this run.
+
+Nothing else needs action. Run 62's two other alerts are cleared. The scheduler gap did not repeat: every Texel slot since 12-06T14:14Z fired, and `pixelkiln-backup` ran at 12-07T04:13Z. The §E listing check owed from Sat 12-05 is in `promo/POSTED.md:3366`, done in the 12-06 14:25Z run, no change made, next due Sat 12-12.
+
+### Routines (scheduler read 12-07 12:53Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 12-06T14:25Z, 22 h ago | On time. Next 14:24Z today | `SUPPORT.md:714`: 12-06 row, *no inbound support items*, day 89; it names the missing 12-05 run and says both read windows are deeper than the gap |
+| marketing | 12-06T21:21Z, 16 h ago (and an early firing at 14:25Z) | On time. Next 21:20Z; Monday is a Texel day | `promo/POSTED.md:3331`: the Sunday beat with asset path `store/stills/env_corridor_01_post.jpg`, two replies, the §E check; `:3373`: the second firing, no post, two replies |
+| release | 12-03T02:25Z | Weekly, ran. Next Wed 12-09 | `ROADMAP.md:491` v0.2.8 *RELEASED 2026-12-02* |
+| funnel | 12-04T16:07Z | Weekly, in slot. Next Fri 12-11 | `funnel/LOG.md:1171`: *Measuring week, 2026-12-04* |
+
+All four produced. `git status` in the Texel repo is clean and the last five commits record runs 61 and 62, the 12-06 support desk and both 12-06 marketing firings. **Checked by me:** the Sunday post, cookie-less `getPosts` at 12:53Z: author `pixelkiln.bsky.social`, `createdAt` 2026-12-06T14:28:26Z, an images embed, 9 likes, 2 reposts, 0 replies. **Not checked by me:** the four 12-06 replies. One reply to a 12-06 thread (@twocleanforks, not about Texel) was handed by `texel-marketing` to `pixelkiln-marketing`; that is theirs and `pixelkiln-watch`'s to follow.
+
+### Listing (cookie-less GET, 12-07 12:53:15Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 49,300 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.8.zip` **224 kB** matches local `dist/texel-0.2.8.zip` 230,123 B (the newest in `dist/`). Demo `texel-lite-demo-0.2.8.zip` 212 kB. No 0.2.7 file name |
+| Price | `"price":"9.95"`, no $14.95 on the page. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` still reads 04 December 2026 @ 02:42 UTC. `Fixed in 0.2.8` ×1, `Known issue in 0.2.7` ×0. `devlog.rss` leads with the 0.2.8 post. The edit form was not opened and the zip hash was not re-taken.
+
+### Numbers
+
+`| 2026-12-07 (12:53Z, in slot) | 235 | 13 | 0 | $0.00 | 0.00% |`
+
+- **+4 views over ~0.94 d**, the largest move between two readings about a day apart since 11-08 (184 → 190), with the Sunday corridor render inside the window. n=4: a number, not an effect.
+- **7-day trend:** +15 over 7.0 d (≈2.1/day), against +10 over ~8.03 d (≈1.2/day) the window before. **Up**, n=15, direction only. The earlier window holds the 4.3-day flat stretch and two host outages, so part of the rise is that window being low.
+- **Downloads 12 → 13.** No routine logged a pull in the window, so it is counted as untraced. The per-file table was not re-read, so I do not know whether it was the Lite demo.
+- Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19, unchanged since 11-29, none Texel.
+- Conversion 0 / 235. Run 48's judgment stands and is not restated: this rejects a 3%+ rate and cannot separate 0.5% from 1%; the cause at listing level is undetermined, and venue and price band is the leading untested candidate, which needs the user.
+- Lite demo since 10-07: +110 views, 7 untraced downloads (≈6%), against a bar of +150 views.
+- Day 89 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+- Material Palettes reads 232 / 58, unchanged, so the paid page (235) is ahead of it on views again. `texel-funnel` judges that.
+
+### Roadmap
+
+Live is **0.2.8, shipped 12-02 local (12-03 03:40Z)**. Next unshipped: **v0.2.9 "Gradient", HELD since 11-14, no date** (`ROADMAP.md:571`), with v0.3.0 (`:912`) and v0.4.0 (`:942`) held behind it on T-023; v0.5.0 and v1.0.0 carry no date either. No heading has a target, so nothing is within seven days and nothing is late. The next release slot is Wed 12-09; under the hold it ships only a crash, data-loss or wrong-output patch, and none is queued.
+
+No stop/continue call, ranking or NO was made in this run, so `venture-critic` was not run.
+
+---
+
 ## 2026-12-06 — run 62 (14:25Z, a catch-up; the 12:52Z slot was missed with the host up)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY; THE SCHEDULER DROPPED A DAY.** T-023 (stop/continue) is twenty-two days past its default date with no answer; 0 sales after 88 days and 231 views. Every listing check passes. No scheduled run started on this account for about 25 hours, so support and marketing each lost their 12-05 slot.
