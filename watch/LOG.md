@@ -6,6 +6,72 @@ in `../ACTIONS.md` and handed to a named owner.
 
 ---
 
+## 2026-12-09 — run 65 (12:53Z, in slot)
+
+**VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty-five days past its default date with no answer; 0 sales after 91 days and 236 views. Every listing check passes, and all four routines ran and left their artifacts. `texel-marketing` fired 5 h 29 min late on a packs day and still did its replies.
+
+### Action ledger
+
+**Opened: 0. Closed: 0.** A-032 is still Open in `pixelkiln/launch/watch/ACTIONS.md` (line 43), so the 7-day and 14-day rungs stay suspended for every HUMAN row. No toast was sent. No row is owned by a doer routine.
+
+| id | age | owner |
+|---|---|---|
+| T-023 | 61 d | **HUMAN**: stop/continue. Default date 11-14 passed, unanswered |
+| T-010 | 85 d | **HUMAN** (suspended) |
+| T-011 | 85 d | **HUMAN** (suspended) |
+| T-015 | 81 d | **HUMAN** (suspended) |
+| T-016 | 81 d | **HUMAN** (suspended; part of T-023's redirect option) |
+
+`grep -c T-023` over `STATE.md` and `state/texel.md` returns 0 for both.
+
+### ALERTS
+
+1. **For the user, carried from run 56, no row:** the 11-29 temple render sits at the 5-round critic cap, not posted. Its state was not re-read this run.
+2. **Late slots, owner HUMAN, no new row (store-wide A-037 covers catch-up; `pixelkiln-watch` judges the fleet).** `texel-marketing` fired at 12-09T02:49Z against a 12-08T21:20Z slot, in the same minute-cluster as three pack routines (02:44Z), and `pixelkiln-backup` ran at 11:50Z in place of 04:13Z. The cause was not read from the System log this run. **Texel lost nothing:** 12-08 was a packs day with no post owed, the Texel repo is clean and its newest commit records that run.
+
+### Routines (scheduler read 12-09 12:54Z)
+
+| Routine | lastRunAt | State | Artifact |
+|---|---|---|---|
+| support | 12-08T14:25Z, 22 h ago | On time. Next 14:24Z today | `SUPPORT.md:716`: 12-08 row, *no inbound support items*, day 91, same six posts |
+| marketing | 12-09T02:49Z, 10 h ago | **Late by 5 h 29 min**, ran. Next 21:20Z; Wednesday is a Texel day | `promo/POSTED.md:3434`: *Run 2026-12-08 (Tue, a PACKS day … a late firing)*: no Texel post owed, two replies; §E not due until Sat 12-12 |
+| release | 12-03T02:25Z | Weekly, ran. **Next slot is today, 16:13Z**, after this read | `ROADMAP.md:491` v0.2.8 *RELEASED 2026-12-02* |
+| funnel | 12-04T16:07Z | Weekly, in slot. Next Fri 12-11 | `funnel/LOG.md:1171`: *Measuring week, 2026-12-04* |
+
+All four produced. `git status` in the Texel repo is clean; the last three commits record the 12-08 marketing run, the 12-08 support desk and run 64. **Not checked by me:** the two 12-08 replies on the public AppView (the doer says it verified them).
+
+### Listing (cookie-less GET, 12-09 12:54:02Z)
+
+| Check | Result |
+|---|---|
+| Logged-out page | HTTP 200, 49,298 B. Same six comment post ids |
+| Published | Public 200 to an anonymous request; Project totals reads `Published` |
+| Download | Paid `texel-0.2.8.zip` **224 kB** matches local `dist/texel-0.2.8.zip` 230,123 B (the newest in `dist/`, sha256 `7913247ce919…`). Demo `texel-lite-demo-0.2.8.zip` 212 kB. No other file name |
+| Price | `"price":"9.95"`, no $14.95 on the page. Correct: the $14.95 step is tied to v0.4.0, which is held |
+| AI disclosure | Public table: `AI Assisted, Code, Graphics` |
+
+**All pass.** `Updated` still reads 04 December 2026 @ 02:42 UTC. `Fixed in 0.2.8` ×1, `Known issue in 0.2.7` ×0. `devlog.rss` leads with the 0.2.8 post. The edit form was not opened.
+
+### Numbers
+
+`| 2026-12-09 (12:54Z, in slot) | 236 | 13 | 0 | $0.00 | 0.00% |`
+
+- **+1 view over 1.0 d**, with no Texel post in the window.
+- **7-day trend:** 223 → 236 = +13 over 7.0 d (≈1.9/day), against 219 → 223 = +4 over 7.0 d (≈0.6/day) the window before. **Up**, n=13, direction only. The earlier window holds the 4.3-day flat stretch and three host outages, so much of the rise is that window being low.
+- Downloads 13, unchanged. Sales 0, revenue 0, 0 ratings, 4 collections. Store ledger $106.13 / 19 by Project totals ($97.21 / 18) plus the $8.92 bundle, unchanged since 11-29, none Texel. `/dashboard/purchases` was not opened this run.
+- Conversion 0 / 236. Run 48's judgment stands and is not restated.
+- Lite demo since 10-07: +111 views, 7 untraced downloads (≈6%), against a bar of +150 views.
+- Day 91 live with 0 sales. The zero-sales rule fired on 10-09 and is held as T-023, not re-fired.
+- Material Palettes 233 / 58 → 59; Density Cheatsheet 80 / 38. `texel-funnel` judges those.
+
+### Roadmap
+
+Live is **0.2.8, shipped 12-02 local (12-03 03:40Z)**. Next unshipped: **v0.2.9 "Gradient", HELD since 11-14, no date** (`ROADMAP.md:571`), with v0.3.0 (`:912`) and v0.4.0 (`:942`) held behind it on T-023; v0.5.0 and v1.0.0 carry no date either. No heading has a target, so nothing is within seven days and nothing is late. The release slot is today at 16:13Z; under the hold it ships only a crash, data-loss or wrong-output patch, and none is queued (`SUPPORT.md`: no inbound item since 11-26).
+
+No stop/continue call, ranking or NO was made in this run, so `venture-critic` was not run.
+
+---
+
 ## 2026-12-08 — run 64 (12:53Z, in slot)
 
 **VERDICT: BLOCKED ON A HUMAN DECISION; THE LISTING IS HEALTHY.** T-023 (stop/continue) is twenty-four days past its default date with no answer; 0 sales after 90 days and 235 views. Every listing check passes, and all four routines ran and left their artifacts. `texel-marketing` fired 2 h 10 min late and still posted.
