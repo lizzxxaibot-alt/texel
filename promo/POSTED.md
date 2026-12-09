@@ -3430,3 +3430,26 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **Named for `pixelkiln-marketing`, not acted on:** `-Mode feed` shows one reply each under the 12-06 replies to @berrycontrary, the produce-shelf thread and the beach-strip thread, and under the 12-04 replies to @hyphinett and the zipper-pull thread. None is about Texel.
 
 ### §E: not due. The next check is **Sat 2026-12-12**. Carried, eighth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-08 (Tue, a PACKS day, 20:49-20:53 local / 12-09 02:49-02:53Z, a late firing): no ledger row owed, no Texel post, two replies
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched.
+
+**No Texel post: Tuesday is the packs' day.**
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-08 | @badelynge3d.bsky.social (12-09 00:58Z, 1 like, **0 replies**): *"Time for another new thing... I like sharks, and have always wanted to make one / Heavy WIP"*. Image viewed (793x736): a white-outline-on-purple view of an anthro shark's face, hair falling between the eyes, a freckle patch across the snout, heavy upper lids. | Feedback, no tip: the freckle patch, the upper lids, the hair between the eyes; that the outline view suits a WIP shot; asked whether it is a matcap or their own shader. All visible in the image. | [3n47e6ftfa726](https://bsky.app/profile/pixelkiln.bsky.social/post/3n47e6ftfa726) |
+| 2026-12-08 | @bahmee.bsky.social (12-08 21:38Z, 11 likes, **0 replies**): *"Getting there :D just gotta hand draw lines and highlights :D Subverted lightning machine gun model for my FPS arena shooter game ..."* Image viewed (1920x1480): three views of a blue and grey gun titled *SUBVERTED VOLTER WIP*, inked edges, the concept sketch inset top right. | Feedback: the model kept the sketch's silhouette (the ring around the drum, the two rods and ball emitter, the cutout behind the grip), the inked edges read at this size; asked whether the hand-drawn lines go into the texture or a separate outline pass. | [3n47e6gd45x26](https://bsky.app/profile/pixelkiln.bsky.social/post/3n47e6gd45x26) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 02:51:22.292Z / 02:51:22.813Z, parent URIs correct, 237 / 290 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call; both parents read 0 replies in the same call as the send. Neither account appears earlier in this log (`grep -c` 0). Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **@megistestudio** (12-08, a product release with "Texel" in its name): another product's thread; not replied to, not watched.
+- **The `pixel texture blender` search** returned mostly threads recommending another pixel-art-in-Blender product; off limits, none opened. **@danielknightley** (12-01, asks for a Texture Paint brush set, 8 replies): a week old and already answered; left.
+- **@bleeding-hart** (12-08, sleeve rigging) and **@skjelettking** (12-08, tower defence): video only, nothing viewed; candidates. **@youngmetameta**, **@shannon-nash**, **@enragedterrier**, **@xandergeistal**: not viewed (the last three are in this log already).
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.

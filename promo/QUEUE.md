@@ -990,3 +990,7 @@ Nothing new queued and nothing consumed. Unchanged from the 14:35Z entry above.
 - **Fri 12-11 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sat 12-12 §E:** the gallery image, eighth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13).
 - **For `texel-release`, not acted on:** `README.md` does not name Replace Colour, though the button ships.
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-09 02:53Z — `texel-marketing` (Tue 12-08, packs day, late firing): no post; two replies
+
+Nothing new queued and nothing consumed. Wed / Fri / Sat / Sun plans in the 12-07 23:42Z entry above stand unchanged. No ledger row owed.
