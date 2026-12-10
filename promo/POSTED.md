@@ -3453,3 +3453,48 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@bleeding-hart** (12-08, sleeve rigging) and **@skjelettking** (12-08, tower defence): video only, nothing viewed; candidates. **@youngmetameta**, **@shannon-nash**, **@enragedterrier**, **@xandergeistal**: not viewed (the last three are in this log already).
 
 ### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-09 (Wed, a TEXEL day, 17:57-18:05 local / 23:57Z - 12-10 00:05Z, a late firing): no ledger row owed, the Select by Colour / Grow / Outline Selection beat, two replies
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched. `-Mode feed` showed no top-level post since 12-07 23:37Z, so no earlier firing today had posted.
+
+**No release today.** `PROGRESS.md` 2026-12-09 (`texel-release`, fired ~23:53Z): nothing shipped, the T-023 hold stands, no queue line. The Wednesday slot went to a capture, as the 12-07 queue entry planned.
+
+### Posted: Wed 2026-12-09, three Select tools frame six windows on a house-front tile
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-09 | **A 24x24 brick house-front tile, six lit panes, before and after Select by Colour, Grow 1, Outline Selection: 108 frame texels, 0 drawn by hand** | `promo/selectframe/before_post.png` + `after_post.png` (914x686 each, crop `914x686+300+52` of two real Blender window screenshots). Blocked for reuse until **12-30** | [3n4bl4u7wu22n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4bl4u7wu22n) | 2 likes, 2 reposts at +1 min |
+
+- **First post of all three tools.** `texel.select_colour` and `texel.select_grow` (`tex_select.py:91`, `:109`) and `texel.selection_outline` (`tex_extra.py:371`) are in the 0.2.8 zip, with buttons in the Select panel (`tex_ui.py:355-359`). `grep` for `selectframe`, `select_grow` and `Grow 1` in this log returned 0. Canvas tools; they touch no density code.
+- **The capture is the shipped zip in a real window.** `promo/selectframe/select_shot.py` (the `replace_shot.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip` (sha256 `7913247c...`, same as `dist/texel-0.2.8.zip`), Blender 4.5.9, `--factory-startup --enable-event-simulate -p 0 0 1500 900`. 181 simulated Pencil strokes paint the tile. Screenshot, Esc, then the three shipped operators once each (`select_colour` with the pane colour current, `select_grow(amount=1)`, `selection_outline` with the frame colour current), then `deselect`. Screenshot.
+- **Checked off the canvas and off the Blender image's pixels, exit 0 on the first run (`promo/selectframe/facts.json`):** the painted tile equals the map (278 brick, 178 mortar, 120 pane texels, 3 indices). Select by Colour selected exactly the 120 pane texels (all six 4x5 panes in one call). After Grow the mask is the panes plus their 4-neighbour ring, 228. The outline changed **108** texels and they equal an independent 4-neighbour ring of the panes; 0 pane texels changed; the changed texels carry one new palette index in the frame colour (palette 4 entries to 5). In `img.pixels` exactly those 108 changed, to one colour. They replaced 67 brick and 41 mortar texels.
+- **The operators were called with `EXEC_DEFAULT` by the script.** The Select panel is `DEFAULT_CLOSED` and below the fold, so no button is in either image. The second alt text says so.
+- **"0 drawn by hand"** is the 108 texels written by `selection_outline`; the tile itself was painted with the Pencil. The post does not say "3 clicks": picking the pane colour and the frame colour are steps too.
+- **The opening line is not measured.** *"every one needs a frame"* is the premise of the tile.
+- I looked at both full screenshots and the *after* crop. The frames have open corners (Grow is 4-connected); the alt text says so.
+- **Live file re-read logged-out before the send:** HTTP 200, 49,298 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip` (00:00:40Z).
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-10T00:01:06.101Z, `app.bsky.embed.images#view`, 2 images 914x686, alt 390 and 415 characters. Text 273/300 bytes, 4 facets. Spec: `promo/post_2026-12-09.json`.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09 through 12-07. Still a precedent, not a ruling.
+- **Cadence:** last top-level post 12-07 23:37Z. **Phrasing:** "house front", "panes" and "Select by Colour" appear in no earlier post spec (grep). No hype words, no rival named.
+
+### Found while building it, named for `texel-support` / `texel-release`, not acted on
+
+Read in the shipped 0.2.8 code, not run: (1) nothing draws the selection on the canvas (no overlay; `Selection.outline()` is described as *what a marching-ants overlay draws* and only `selection_outline` calls it), so after By Colour or Grow a user sees only the *N texels selected* report. (2) `texel.deselect`'s tooltip says *"Clear the selection so tools affect the whole canvas again"*, and `tex_paint.py` has no reference to `canvas.selection`; outside `tex_select.py` the readers are `tex_extra.py:202`, `:351` and `:378`. Whether the paint tools are meant to respect a selection is theirs to rule on. The post claims neither.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-09 | @deb79ful.bsky.social (12-08 17:00Z, 1 like, **0 replies**): *"Barely a day later, and now it's rigged! Got the hang of weight painting somewhat quickly ..."*, quoting their own post about a third try at a blocky computer. Image viewed (814x465): a grey retro desktop computer in the Blender viewport, tilted, the earlier screenshot on its screen, two cartoon characters reacting in front. | Feedback, no tip: the chunky bezel, the monitor tipped off-square, the earlier screenshot on the screen; asked whether the mouse cord is a chain of bones. All visible in the image or stated in their alt text. | [3n4bl6zcypa2d](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4bl6zcypa2d) |
+| 2026-12-09 | @swingdancingdragon.bsky.social (12-09 15:06Z, 10 likes, 1 reply): *"Quick photo at my desk of today's #GameDev work ... Both kept waggling thier tentacles at me ominously."* Photo viewed (4000x3000, read at 1600 wide): a pale ghost octopus video on the left monitor, a purple rigged octopus in Blender's Pose Mode with the Action Editor open on the right. | Feedback: the wide-set dark eyes match the reference, the arms curl down to pale tips; asked whether the arms are on IK or keyed bone by bone. | [3n4bl6zsbo32o](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4bl6zsbo32o) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 00:02:18.375Z / 00:02:18.913Z, parent URIs correct, 274 / 248 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln/tools/pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log (`grep -c` 0). Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **The `blender texture painting` search** again returned several threads recommending another pixel-art-in-Blender product (12-07); off limits, none opened.
+- **@invitrobanana** (12-08, a sculpted outfit, 0 replies): video only, nothing viewed. **@peo-j** (12-07, an 18k-tri bolter, 0 replies): images fetched, not viewed; a candidate. **@monkey-scientist** (12-07, first Blender models) and **@kilomonster**, **@beowynn.art**, **@koro56maru3**: not viewed.
+- **@badelynge3d**, **@enragedterrier**, **@ragiscal**, **@vertexrage**, **@blacktalonred**, **@gamesized**, **@illora**, **@nimbuspaw**: in this log already. **@paultriv**, **@cghawk**: promos.
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.

@@ -1,0 +1,74 @@
+{
+  "fails": [],
+  "strokes": 181,
+  "flat_top_down": true,
+  "letter_index": {
+    "M": 1,
+    "B": 2,
+    "G": 3
+  },
+  "letter_texels": {
+    "B": 278,
+    "M": 178,
+    "G": 120
+  },
+  "palette_len_before": 4,
+  "op_results": {
+    "select_colour": [
+      "FINISHED"
+    ],
+    "select_grow": [
+      "FINISHED"
+    ],
+    "selection_outline": [
+      "FINISHED"
+    ],
+    "deselect": [
+      "FINISHED"
+    ]
+  },
+  "selected_after": {
+    "select_colour": 120,
+    "select_grow": 228,
+    "selection_outline": 228,
+    "deselect": 0
+  },
+  "pane_texels": 120,
+  "ring_texels_independent": 108,
+  "texels_changed": 108,
+  "palette_len_after": 5,
+  "frame_replaced": {
+    "B": 67,
+    "M": 41,
+    "G": 0
+  },
+  "image_texels_changed": 108,
+  "image_frame_colours": [
+    [
+      33,
+      23,
+      31,
+      255
+    ]
+  ],
+  "selected_at_end": 228,
+  "windows": 6,
+  "pane_wh": [
+    4,
+    5
+  ],
+  "operator_calls": 3,
+  "canvas": 24,
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users/opule/AppData/Local/Temp/claude/s/434984594552/scratchpad/x028\\texel\\__init__.py",
+  "texel_version": [
+    0,
+    2,
+    8
+  ],
+  "tab": "Texel"
+}

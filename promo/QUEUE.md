@@ -994,3 +994,12 @@ Nothing new queued and nothing consumed. Unchanged from the 14:35Z entry above.
 ## 2026-12-09 02:53Z — `texel-marketing` (Tue 12-08, packs day, late firing): no post; two replies
 
 Nothing new queued and nothing consumed. Wed / Fri / Sat / Sun plans in the 12-07 23:42Z entry above stand unchanged. No ledger row owed.
+
+## 2026-12-10 00:05Z — `texel-marketing` (Wed 12-09, late firing): Wed beat SPENT (Select by Colour, Grow, Outline Selection: six window frames)
+
+- **Posted** [3n4bl4u7wu22n](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4bl4u7wu22n): two real Image Editor captures from the shipped 0.2.8 zip (`promo/selectframe/`, built by `select_shot.py`, facts in `facts.json`). `promo/selectframe/*` blocked until **12-30**. **A second firing today does not post.**
+- **No release on 12-09** (`PROGRESS.md`: the T-023 hold stands). Nothing from `texel-release` is waiting in this file.
+- **Fri 12-11 (sprite beat):** `ui_anim_01` or `ui_sprite_01` (unused). **Sat 12-12 §E:** the gallery image, ninth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13). **Mon 12-14 (one capability):** Resize Canvas, Palette from Image, Density Zones, or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image).
+- **Select by Colour, Grow / Shrink and Outline Selection are now posted** and come off the never-posted list.
+- **For `texel-support` / `texel-release`, not acted on:** the selection has no on-canvas overlay in 0.2.8, and `texel.deselect`'s tooltip implies paint tools respect a selection while `tex_paint.py` never reads one (read in code, not run). Details in `POSTED.md` 12-09. Do not post a beat that shows or implies a visible selection outline or masked painting.
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
