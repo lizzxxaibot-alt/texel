@@ -1228,3 +1228,42 @@ per-axis UV scale would be a feature and was left out.
   how the image became non-square.
 - Gradient is v0.2.9, held, and its parked patch is untouched.
 - T-023 is the user's.
+
+## 2026-12-09 - nothing shipped: the T-023 hold still stands (`texel-release`, Wed slot, fired ~23:53Z)
+
+**The slot.** `texel-watch` run 65 expected this run at 16:13Z. It fired at
+about 23:53Z, some 7.5 hours late. Nothing was lost by the delay.
+
+**Ledger, per section 0.** No open row is owned by `texel-release`. The open
+rows are all `HUMAN` (T-010, T-011, T-015, T-016, T-023).
+
+**What was read before holding, each by this run:**
+- `itch_analytics.mjs` *Project totals*, 23:55Z. `profile.lock` was held by
+  `itch_daily_views.mjs` at the start; this run waited until it cleared, and it
+  was absent before and after the read. Texel: 237 views, 13 downloads,
+  **0 payments**. Day 92.
+- `grep T-023` over `STATE.md` and `state/*.md`: no match. `ROADMAP.md` carries
+  no user decision either. T-023 is unanswered.
+- `SUPPORT.md`: no inbound Texel item since 11-26, nothing escalated, no crash
+  or data-loss report open, no ask at 3 or more (every tally row is at 1).
+  `ROADMAP.md`: every `BUG` heading reads fixed.
+- Logged-out page (cookie-less `curl -L`, 23:53Z): HTTP 200, 49,300 B, file
+  names `texel-0.2.8.zip` and `texel-lite-demo-0.2.8.zip` only, price $9.95,
+  `Updated` 04 December 2026 @ 02:42 UTC, 6 posts.
+- **Blender builds the 4.2+ claim rests on:** the Store build is still
+  **5.3.0.0** (`Get-AppxPackage`), the version 0.2.8 was gated on, and
+  `C:\Users\opule\tools` still holds 4.2.23, 4.5.9 and 5.2.1 only. Nothing has
+  changed under the live zip since the 12-02 gate, so the gate was not re-run.
+
+Neither lifting condition exists (no sale, no answer to T-023), and nothing
+meets the 12-02 bound (a crash, data loss, or an operator that writes wrong
+output while reporting success). The hold applies unchanged. **No build, no
+gate run, no version bump, no upload, no devlog, no queue line.** Manifest and
+`bl_info` are both 0.2.8. `dist/texel-0.2.8.zip` is `cmp`-identical to its
+pinned shipped copy. `core/raster.py` has no gradient code; the parked patch is
+still `wip/gradient_v0.2.8/core_gradient_2026-11-14.patch` (7,705 B).
+
+### Not done / open
+- 0.2.8 has still been run on Blender 5.3 only through the Store build. There
+  is no portable 5.3 on this machine.
+- T-023 is the user's. This run made no stop/continue call.
