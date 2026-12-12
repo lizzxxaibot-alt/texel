@@ -52,6 +52,8 @@ says on 2026-09-26.
 | *both pages, read 2026-11-28* | *Material Palettes, 70 days live* | *(as above)* | **206** (+9 in 6 d) | **50** (+1) | *format retired 09-26* | *slowest reading yet; see 11-28 note* |
 | *both pages, read 2026-12-04* | *Density Cheatsheet, 84 days live* | *(as above)* | **78** (+1 in 5.5 d) | **38** (+0) | *format retired 09-26* | *flat* |
 | *both pages, read 2026-12-04* | *Material Palettes, 76 days live* | *(as above)* | **223** (+17 in 5.5 d) | **56** (+6) | *format retired 09-26* | *picked up; see 12-04 note* |
+| *both pages, read 2026-12-11* | *Density Cheatsheet, 91 days live* | *(as above)* | **82** (+4 in 7.4 d) | **39** (+1) | *format retired 09-26* | *flat* |
+| *both pages, read 2026-12-11* | *Material Palettes, 83 days live* | *(as above)* | **234** (+11 in 7.4 d) | **61** (+5) | *format retired 09-26* | *slower per day; see 12-11 note* |
 
 **The second row is the one that matters now, and it was added on 2026-09-19.**
 The 72 h window is history; what the page has done over eight days is the real
@@ -1209,6 +1211,52 @@ unchanged since 11-22. The Referrers table is a rolling window, so an unchanged
 count is not proof of no new visits. It stays input for **T-010** (`HUMAN`).
 
 **Same limit as the last eight readings.** Both remaining levers belong to a
+person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
+default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
+the palettes page) stays parked behind T-023. The next first-Friday slot is
+**2027-01-01**. It ships nothing unless T-023 is answered as a CONTINUE that
+reopens distribution.
+
+## Measuring week, 2026-12-11 (`texel-funnel`)
+
+**This run fired nine hours late: Friday 12-11, 19:02 local (12-12T01:02Z),
+against a 10:00 slot.** The gap in the readings below is about 7.4 days.
+
+**No open `texel-funnel` rows in `ACTIONS.md`.** The five open rows are all
+`HUMAN`: T-010, T-011, T-015, T-016 and T-023. **No drop:** the free-sibling-page
+format was retired on 09-26, the second Friday of the month is a measuring week
+in any case, and T-023 is still unanswered (`grep T-023` over `STATE.md` and
+`state/texel.md` returns nothing; every `ROADMAP.md` match describes work held on
+it). Nothing was added to `promo/QUEUE.md`.
+
+**Readings:** `node automation/itch_analytics.mjs`, *Project totals*, lifetime,
+read at 2026-12-12T01:03:00Z. `profile.lock` was absent.
+
+| page | 12-04 | 12-11 | 7.4 days |
+|---|---|---|---|
+| Density Cheatsheet | 78 views / 38 grabs | 82 / 39 | +4 / +1 |
+| Material Palettes | 223 / 56 | 234 / 61 | +11 / +5 |
+| Texel (paid page) | 227 views / 12 grabs | 241 / 13 | +14 views / +1 grab |
+
+**Read it straight.** The palettes page slowed per day: +11 views over 7.4 days
+(about 1.5 a day) against +17 over 5.5 (about 3.1 a day). Grabs held up better,
++5 against +6. Its collections stay at 8, twice Texel's 4. The referrer line
+`free/tag-aseprite/tag-palette` reads 22 in itch's current window, down from 33;
+that table is a rolling window, so the drop says the shelf sent fewer visits
+lately and nothing about lifetime. The cheatsheet stayed flat: four views, one
+grab. Texel took +14 views over 7.4 days (about 1.9 a day), in line with the
++12 to +15 this file recorded for most weeks since October, and now leads the palettes page on lifetime views by 7 (241
+against 234) after trailing it by 4 a week ago. `LEDGER.md` carried 13 downloads
+at 12-07T12:53Z, so the one new grab landed before then. Texel's row still shows
+0 payments. Whether any funnel-page traffic reached Texel is `texel-watch`'s
+per-project referrer reading, and this run did not take it. **Nothing here
+reopens the 09-26 retirement:** grabs on a free page are not visits to Texel.
+
+**The `github.com/...texel?utm_source=chatgpt.com` referrer line still reads 5,**
+unchanged since 11-22, in a rolling window. It stays input for **T-010**
+(`HUMAN`).
+
+**Same limit as the last nine readings.** Both remaining levers belong to a
 person: BlenderNation (**T-016**) and the stop/continue call (**T-023**, whose
 default date passed on 11-14). The 11-06 idea (a clearer hand-off to Texel on
 the palettes page) stays parked behind T-023. The next first-Friday slot is
