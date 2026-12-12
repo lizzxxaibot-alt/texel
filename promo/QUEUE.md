@@ -1003,3 +1003,14 @@ Nothing new queued and nothing consumed. Wed / Fri / Sat / Sun plans in the 12-0
 - **Select by Colour, Grow / Shrink and Outline Selection are now posted** and come off the never-posted list.
 - **For `texel-support` / `texel-release`, not acted on:** the selection has no on-canvas overlay in 0.2.8, and `texel.deselect`'s tooltip implies paint tools respect a selection while `tex_paint.py` never reads one (read in code, not run). Details in `POSTED.md` 12-09. Do not post a beat that shows or implies a visible selection outline or masked painting.
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held). **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-11 14:30Z — `texel-marketing` (the Thu 12-10 firing, arriving Fri morning): no post; two replies; **Fri slot HELD for today's 15:15 firing**
+
+Nothing queued and nothing consumed. **The Friday sprite beat is still open**: `ui_anim_01` or `ui_sprite_01` (unused), per the 12-10 00:05Z entry, whose Sat / Sun / Mon plans stand unchanged. No ledger row owed.
+
+## 2026-12-12 01:15Z — `texel-marketing` (Fri 12-11, the 15:15 firing arriving 19:02 local): Fri beat SPENT (a 4-frame coin, Add Frame, Export Sprite Sheet)
+
+- **Posted** [3n4gpvbgi7j2k](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4gpvbgi7j2k): two real Image Editor captures from the shipped 0.2.8 zip (`promo/coinsheet/`, built by `coin_shot.py`, facts in `facts.json`). `promo/coinsheet/*` blocked until **2027-01-01**. **Any further firing dated 12-11 does not post.**
+- **`ui_anim_01` and `ui_sprite_01` come off the Friday plan.** They show the 0.1.0 sidebar, which no longer matches 0.2.8. Future Friday beats: a fresh capture on the `coin_shot.py` pattern. Never-posted sprite tools: Count Colours, Export GIF (needs ffmpeg and a GIF upload path the posting tool lacks), Bind to Timeline, Add Track with *Behind*.
+- **Sat 12-12 §E:** the gallery image, ninth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13; tavern benches have no visible legs, look first). **Mon 12-14 (one capability):** Resize Canvas, Palette from Image, Density Zones, or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image).
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held), a visible selection outline or masked painting. **T-023 (HUMAN stop/continue) is still open.**

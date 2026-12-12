@@ -3498,3 +3498,64 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@badelynge3d**, **@enragedterrier**, **@ragiscal**, **@vertexrage**, **@blacktalonred**, **@gamesized**, **@illora**, **@nimbuspaw**: in this log already. **@paultriv**, **@cghawk**: promos.
 
 ### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-11 (Fri morning, 08:22-08:30 local / 14:22-14:30Z): the Thu 12-10 firing arriving late. No ledger row owed, no Texel post, two replies
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched.
+
+**No Texel post, and the Friday slot is still open.** This is the Thursday 15:15 firing (a packs day) delivered Friday 08:22 local. The Friday sprite beat belongs to today's own 15:15 firing and needs a built visual, so it was held for it, the same call as the 12-02 early firing. **If no second firing arrives today, Friday's beat is lost, not spent.** Last top-level post is still 12-10 00:01Z (feed read this run).
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-11 | @whimsicalgremlin.bsky.social (12-10 20:55Z, 2 likes, **0 replies**): a material study from a texturing class, *"I failed to unwrap my UVs like an absolute noob which makes the inner edges a texturing nightmare"*. Image viewed (1920x1080): a grey stone cube cut by channels, orange glow at the base and inside the channels, a pale-edged crack down the right face. | Feedback, no tip and no correction: the glow pooling at the base and leaking through the crack, the chipped edges, the channel walls; asked whether the glow is hand-painted or masked. | [3n4flstaiux2l](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4flstaiux2l) |
+| 2026-12-11 | @luriddream.com (12-10 21:04Z, 17 likes, 1 reply): *"I'm trying to get back into Blender, so I'm updating my old model kits. Today introducing... a traffic cone."* Image viewed (1920x1920): an orange faceted cone with two white bands, a hole at the tip, a square base, coarse texels. | Feedback: the faceted silhouette, the two bands reading at that texel size, the open tip; asked whether cone and base share one texture. | [3n4flstqsbq2i](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4flstqsbq2i) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 14:24:01.945Z / 14:24:02.500Z, parent URIs correct, 272 / 256 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log. Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **@techartdude** (12-11, a textured sci-fi gun, 14 likes, 0 replies): image not viewed; a candidate. **@tantinstudio** (hand-painted NPC), **@alleybits** (water shader tries), **@losttalespring** (drivers on skirt bones), **@polydachi.com**: not viewed; candidates.
+- **@megistestudio**, **@miyabix-tools**, **@pitiwazou**, **@harning3d**, **@147studio**, **@artiquea**, **@vault311**, **@cghawk**: product promos. **@blacktalonred**, **@vertexrage**, **@illora**, **@nimbuspaw**: in this log already.
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-11 second firing (Fri, a TEXEL day, 19:02-19:15 local / 12-12 01:02-01:15Z, the 15:15 firing arriving late): no ledger row owed, the coin sprite-sheet beat, two replies
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched. `-Mode feed` showed no top-level post since 12-10 00:01Z, so the Friday slot the morning run held was still open.
+
+### Posted: Fri 2026-12-11, sprite / animation: a 4-frame coin, Add Frame, Export Sprite Sheet
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-11 | **A 16x16 coin pickup in 4 frames and 4 colours; Add Frame starts each frame as a copy of the current one; Export Sprite Sheet at 4 columns gives a 64x16 strip** | `promo/coinsheet/frames_post.png` (914x760, crop `914x760+300+50`) + `sheet_post.png` (1238x560, crop `1238x560+0+150`), both crops of real Blender window screenshots. Blocked for reuse until **2027-01-01** | [3n4gpvbgi7j2k](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4gpvbgi7j2k) | 3 likes, 2 reposts at +1 min |
+
+- **Why not `ui_anim_01` / `ui_sprite_01`, which the queue named.** Both were looked at. They are 2026-09-09 stills of the 0.1.0 sidebar: no Solid / Radial / Restore Defaults rows, no Duplicate / Group / Layers to Images, a 32-swatch palette grid. A buyer opening 0.2.8 would not see that panel. A fresh capture from the shipped zip replaced them. They stay unposted; treat them as stale UI, not as a reserve.
+- **First post of Export Sprite Sheet in a window, and of Add Frame's copy.** `texel.frame_add` (`tex_sprite.py:37`, default *Copy Current*) and `texel.sprite_sheet` (`tex_sprite.py:192`) are in the 0.2.8 zip, with buttons in the Sprite panel (`tex_ui.py:126`, `:183`). The 09-25 post showed an exported sheet PNG (frame timing) and 10-09 the cel grid; neither showed the export or this subject. `grep` for `coinsheet` and `coin pickup` in this log returned 0.
+- **The capture is the shipped zip in a real window.** `promo/coinsheet/coin_shot.py` (the `select_shot.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip` (sha256 `7913247c...`, same as `dist/texel-0.2.8.zip`), Blender 4.5.9, `--factory-startup --enable-event-simulate -p 0 0 1500 900`. Simulated Pencil strokes paint frame 1. `frame_add` runs four times (the first turns the painted layer into frame 1). After each copy, only the texels that differ from the frame before are repainted, with the Pencil or the Eraser (226 strokes, 44 of them Eraser). `frame_show(index=0)`, screenshot. `sprite_sheet(columns=4)`, the *coin Sheet* image shown with the sidebar closed, screenshot.
+- **Checked off the Blender images' pixels, exit 0 (`promo/coinsheet/facts.json`):** each of the four frames as shown equals its map texel for texel; each of the three copies equalled the frame before it before any repaint; the sheet is 64x16 and each 16x16 cell equals that frame's pixels; the sheet holds 4 colours and 312 drawn texels (112 + 80 + 40 + 80). Texels repainted on frames 2 to 4: 80, 76, 76. The status line read *4 frames x 1 track(s) -> 4x1 sheet, 64x16px*.
+- **Two runs.** The first run also exited 0, but its sheet screenshot had the fourth frame under the sidebar and the edge-on frame was a plain dark bar. The second run widened the edge frame (4 texels, dark-gold core) and closed the sidebar for the sheet shot. The posted files are from the second run.
+- **The operators were called with `EXEC_DEFAULT` by the script.** In the UI, *Sheet* opens a dialog asking for the column count; it is in neither image. The second alt text says the frames and the sheet came from a script calling the shipped operators.
+- **Not claimed:** how much work the copy saves (frames 2 to 4 repainted 80, 76 and 76 texels, about as many as painting them fresh, because a turning coin changes most of its texels); playback, GIF or JSON; anything about Lite. *"only the texels that change get repainted"* is what the script did, not a measured saving.
+- I looked at both full screenshots and the *frames* crop.
+- **Live file re-read logged-out before the send:** HTTP 200, 49,298 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip` (01:08:48Z).
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-12T01:09:38.939Z, `app.bsky.embed.images#view`, 2 images 914x760 and 1238x560, alt 458 and 446 characters. Text 296/300 bytes, 4 facets. Spec: `promo/post_2026-12-11.json`. The first draft read 307 bytes; one phrase was shortened.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09 through 12-09. Still a precedent, not a ruling.
+- **Cadence:** last top-level post 12-10 00:01Z. **Phrasing:** "coin pickup", "platformer" and "strip" as used here appear in no earlier post spec; 10-09 said *Add Frame copies every track forward*, and this post words the same behaviour differently. No hype words, no rival named.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-11 | @smael-time.bsky.social (12-09 12:31Z, 0 likes, **0 replies**): *"Wip for my first game #blender"*. Image viewed (1920x1080): a dim hallway, one ceiling light, framed canvases leaning on a dark dresser, a red ball beside two candles, a dark doorway at the end, a dither pattern over the frame. | Feedback, no tip: the single light pulling the eye to the doorway, the red ball as the only saturated thing in frame; asked whether the dither is a screen shader or in the textures. | [3n4gpx46dk222](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4gpx46dk222) |
+| 2026-12-11 | @kobogames.bsky.social (12-11 23:04Z, 3 likes, **0 replies**, the last post of their own weekly thread): *"Here have the current WIP of those two models. God sharing half done heads makes me cringe."* First image viewed (671x734): a brown four-armed creature in the Blender viewport with a cream ruff, orange antennae and folded wings with orange eye spots. The second image was not viewed and the reply does not mention it. | Feedback on the one viewed: the ruff, the four arms, the eye spots, the antennae against the brown; asked whether the wings will open. Called it *moth-like*, which is my reading of the image, not their word. | [3n4gpx5a5ir2r](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4gpx5a5ir2r) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 01:10:40.259Z / 01:10:41.334Z, parent URIs correct, 265 / 251 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log (`grep -c` 0). Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **@craftyyy-mecha** (12-11, a mech body, 2 likes, 0 replies): first image viewed (a grey hard-surface hull); a candidate, not used. **@yushfx**, **@bladedbadge**, **@99zip**, **@gabrelicious**, **@diegocapybara** (asks for unwrap help, 12-10): not viewed; candidates.
+- **@bryceandrobot**, **@blacktalonred**: in this log already. Several NSFW and off-topic results in the `blender wip` search: not opened.
+
+### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.

@@ -1,0 +1,202 @@
+{
+  "fails": [],
+  "strokes": 226,
+  "erase_strokes": 44,
+  "repainted": [
+    112,
+    80,
+    76,
+    76
+  ],
+  "copy_ok": [
+    true,
+    true,
+    true
+  ],
+  "op_results": [
+    [
+      "frame_add",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_add",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_show",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_add",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_show",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_add",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_show",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "frame_show",
+      [
+        "FINISHED"
+      ]
+    ],
+    [
+      "sprite_sheet",
+      [
+        "FINISHED"
+      ]
+    ]
+  ],
+  "status": "4 frames x 1 track(s) -> 4x1 sheet, 64x16px",
+  "sheet_size": [
+    64,
+    16
+  ],
+  "sheet_colours": 4,
+  "sheet_drawn_texels": 312,
+  "frames": 4,
+  "tracks": [
+    "Main"
+  ],
+  "palette_len": 5,
+  "drawn_per_frame": [
+    112,
+    80,
+    40,
+    80
+  ],
+  "letters_per_frame": [
+    {
+      "O": 32,
+      "G": 52,
+      "H": 8,
+      "S": 20
+    },
+    {
+      "O": 28,
+      "G": 32,
+      "H": 10,
+      "S": 10
+    },
+    {
+      "O": 24,
+      "G": 0,
+      "H": 0,
+      "S": 16
+    },
+    {
+      "O": 28,
+      "G": 32,
+      "H": 10,
+      "S": 10
+    }
+  ],
+  "maps": [
+    [
+      "................",
+      "................",
+      "......OOOO......",
+      "....OOGGGGOO....",
+      "...OHGGGGGGSO...",
+      "...OHGGSSGGSO...",
+      "..OHGGGSSGGGSO..",
+      "..OHGGGSSGGGSO..",
+      "..OHGGGSSGGGSO..",
+      "..OHGGGSSGGGSO..",
+      "...OHGGSSGGSO...",
+      "...OHGGGGGGSO...",
+      "....OOGGGGOO....",
+      "......OOOO......",
+      "................",
+      "................"
+    ],
+    [
+      "................",
+      "................",
+      "......OOOO......",
+      ".....OHGGSO.....",
+      ".....OHGGSO.....",
+      "....OHGGGGSO....",
+      "....OHGGGGSO....",
+      "....OHGGGGSO....",
+      "....OHGGGGSO....",
+      "....OHGGGGSO....",
+      "....OHGGGGSO....",
+      ".....OHGGSO.....",
+      ".....OHGGSO.....",
+      "......OOOO......",
+      "................",
+      "................"
+    ],
+    [
+      "................",
+      "................",
+      ".......OO.......",
+      ".......OO.......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      "......OSSO......",
+      ".......OO.......",
+      ".......OO.......",
+      "................",
+      "................"
+    ],
+    [
+      "................",
+      "................",
+      "......OOOO......",
+      ".....OSGGHO.....",
+      ".....OSGGHO.....",
+      "....OSGGGGHO....",
+      "....OSGGGGHO....",
+      "....OSGGGGHO....",
+      "....OSGGGGHO....",
+      "....OSGGGGHO....",
+      "....OSGGGGHO....",
+      ".....OSGGHO.....",
+      ".....OSGGHO.....",
+      "......OOOO......",
+      "................",
+      "................"
+    ]
+  ],
+  "canvas": 16,
+  "window": {
+    "w": 1500,
+    "h": 900
+  },
+  "blender": "4.5.9 LTS",
+  "texel_from": "C:\\Users/opule/AppData/Local/Temp/claude/s/919396841136/scratchpad/z028\\texel\\__init__.py",
+  "texel_version": [
+    0,
+    2,
+    8
+  ]
+}
