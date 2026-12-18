@@ -1267,3 +1267,52 @@ still `wip/gradient_v0.2.8/core_gradient_2026-11-14.patch` (7,705 B).
 - 0.2.8 has still been run on Blender 5.3 only through the Store build. There
   is no portable 5.3 on this machine.
 - T-023 is the user's. This run made no stop/continue call.
+
+## 2026-12-18 - nothing shipped: the T-023 hold still stands (`texel-release`, the Wed 12-16 slot, fired 12-18 ~12:27Z)
+
+**The slot.** Scheduled for Wed 12-16 16:00Z, it fired on Fri 12-18 at about
+12:27Z, some 44 hours late. Why was not looked into. The newest record from any
+Texel routine before this one is `texel-watch` run 67 on 12-12, so **no support
+read is logged for 12-12 to 12-17**.
+
+**Ledger, per section 0.** No open row is owned by `texel-release`. The open
+rows are all `HUMAN` (T-010, T-011, T-015, T-016, T-023).
+
+**What was read before holding, each by this run:**
+- `itch_analytics.mjs` *Project totals*, read stamp 12:32:04Z. `profile.lock`
+  was held by `itch_daily_views.mjs` (pid 43428) at the start; the reader
+  waited for it, and the lock was absent straight after the read. Texel:
+  **243 views, 13 downloads, 0 payments**, 0 ratings, 4 collections. 100 days
+  since publication.
+- `grep -c T-023` over `STATE.md` and every `state/*.md`: 0 in each.
+  `ROADMAP.md` carries no user decision either. T-023 is unanswered.
+- `SUPPORT.md`: newest row is 12-11, *no inbound support items*. No crash or
+  data-loss report open, no ask at 3 or more. Because of the support gap above,
+  the public page was checked here for new comments (below); the devlog post
+  pages, the itch inbox and Bluesky were **not** read by this run and are
+  `texel-support`'s.
+- Logged-out page (cookie-less `curl -L`, 12:28:22Z): HTTP 200, 49,318 B, file
+  names `texel-0.2.8.zip` and `texel-lite-demo-0.2.8.zip` only, price 9.95,
+  `Updated` 04 December 2026 @ 02:42 UTC, the same six comment ids
+  (17784093 to 17822598), AI disclosure present. `devlog.rss` 200, first item
+  the 0.2.8 post.
+- **Blender builds the 4.2+ claim rests on:** the Store build is still
+  **5.3.0.0** (`Get-AppxPackage`), and `C:\Users\opule\tools` still holds
+  4.2.23, 4.5.9 and 5.2.1 only. Nothing has changed under the live zip since
+  the 12-02 gate, so the gate was not re-run.
+
+Neither lifting condition exists (no sale, no answer to T-023), and nothing
+meets the 12-02 bound (a crash, data loss, or an operator that writes wrong
+output while reporting success). The hold applies unchanged. **No build, no
+gate run, no version bump, no upload, no devlog, no queue line.** Manifest and
+`bl_info` are both 0.2.8. `dist/texel-0.2.8.zip` (230,123 B) is `cmp`-identical
+to `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip`. `grep -c gradient
+core/raster.py` is 0; the parked patch is still
+`wip/gradient_v0.2.8/core_gradient_2026-11-14.patch` (7,705 B).
+
+### Not done / open
+- 0.2.8 has still been run on Blender 5.3 only through the Store build. There
+  is no portable 5.3 on this machine.
+- T-023 is the user's. This run made no stop/continue call.
+- Nothing was committed by this run; this entry is on disk for
+  `pixelkiln-backup`.
