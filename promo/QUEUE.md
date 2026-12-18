@@ -1014,3 +1014,11 @@ Nothing queued and nothing consumed. **The Friday sprite beat is still open**: `
 - **`ui_anim_01` and `ui_sprite_01` come off the Friday plan.** They show the 0.1.0 sidebar, which no longer matches 0.2.8. Future Friday beats: a fresh capture on the `coin_shot.py` pattern. Never-posted sprite tools: Count Colours, Export GIF (needs ffmpeg and a GIF upload path the posting tool lacks), Bind to Timeline, Add Track with *Behind*.
 - **Sat 12-12 §E:** the gallery image, ninth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-13:** unused `env_*` from tavern or ruins (`env_cavern_01` clears 12-13; tavern benches have no visible legs, look first). **Mon 12-14 (one capability):** Resize Canvas, Palette from Image, Density Zones, or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image).
 - Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held), a visible selection outline or masked painting. **T-023 (HUMAN stop/continue) is still open.**
+
+## 2026-12-18 12:55Z — `texel-marketing` (the Thu 12-17 firing, arriving Fri morning): no post; two replies; **Fri slot HELD for today's 15:15 firing**
+
+- Nothing queued and nothing consumed. No ledger row owed.
+- **No run is logged between 12-12 01:15Z and this one**, and the last top-level post is still the coin beat (12-12 01:09Z). The Sun 12-13, Mon 12-14 and Wed 12-16 beats were lost, so their plans roll forward unspent.
+- **Fri 12-18 (sprite beat), still open:** a fresh capture on the `coin_shot.py` pattern. Never-posted sprite tools: Count Colours, Bind to Timeline, Add Track with *Behind* (Export GIF needs ffmpeg and a GIF upload path the posting tool lacks). `promo/coinsheet/*` is blocked until 2027-01-01.
+- **Sat 12-19 §E:** the gallery image, tenth week; the 95-operator count against 0.2.8; the screenshot order. **Sun 12-20:** unused `env_*` from tavern or ruins (tavern benches have no visible legs, look first). **Mon 12-21 (one capability):** Resize Canvas, Palette from Image, Density Zones, or the still-unshown 0.2.8 fixes (the Plank; Snap UVs on a non-square image).
+- Check Tiling stays barred. Do not post or imply a gradient tool (v0.2.9, held), a visible selection outline or masked painting. **T-023 (HUMAN stop/continue) is still open.**

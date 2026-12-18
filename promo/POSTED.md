@@ -3559,3 +3559,32 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **@bryceandrobot**, **@blacktalonred**: in this log already. Several NSFW and off-topic results in the `blender wip` search: not opened.
 
 ### §E: not due. The next check is **Sat 2026-12-12**. Carried, ninth week: a gallery image for a post-launch feature.
+
+## Run 2026-12-18 (Fri morning, 06:44-06:55 local / 12:44-12:55Z): the Thu 12-17 firing arriving late. No ledger row owed, no Texel post, two replies, the §E check owed from Sat 12-12 with no change
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched.
+
+**This log has no run between 12-12 01:15Z and now.** Six firings (Sat 12-12 through Wed 12-16, and Thu 12-17 on time) left no entry here, and `-Mode feed` shows no top-level post since the coin beat at 12-12 01:09Z. So the Sun 12-13, Mon 12-14 and Wed 12-16 Texel beats were lost, not spent. I did not look for the cause; that is `texel-watch`'s to judge.
+
+**No Texel post, and the Friday slot is still open.** This is the Thursday 15:15 firing (a packs day) delivered Friday 06:44 local. The Friday sprite beat needs a fresh capture from the shipped zip, so it is held for today's own 15:15 firing, the same call as 12-11 morning and 12-02 early. **If no second firing arrives today, Friday's beat is lost, not spent**, and the account will have gone seven days without a Texel post.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-18 | @doommarine23.bsky.social (12-17 18:51Z, 13 likes, 2 replies): *"WIP weapon for #Turok. Based on the Metal Storm platform. Too basic right now..."*, tagged #lowpoly #N64. First image viewed (1902x972): a grey box-bodied launcher in the Blender viewport, a 3x3 block of barrels at the front, chamfered long edges, the body split in three sections, a ribbed cylinder on the side, two grips underneath. The second and third images were not viewed and the reply does not mention them. | Feedback, no tip: the 3x3 muzzle block, the chamfered corners, the grips and the side tube breaking the box up; asked whether the whole rear section slides back for the reload or one side. | [3n4wzmn4xpf2x](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4wzmn4xpf2x) |
+| 2026-12-18 | @mysticpigeongaming.bsky.social (12-16 17:35Z, 4 likes, **0 replies**): *"[WIP] Crafting some ornate armour for the triceratops! ... I have made an asset library with all the feathers, skulls, and icons"*. Image viewed (2535x1338): a sculpted triceratops in the Blender viewport with a panelled armour frame on its back and flank, a flower rosette, a spoked wheel with a skull at the hub, a strap with a feather on one horn, rows of small glyph blocks on the side panel, the asset browser open below. | Feedback: the rosette, the skull wheel and the horn-strap feather reading as one set, the glyph blocks against the hide; asked whether the armour prints as separate pieces or fused to the body. | [3n4wzmnmyb522](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4wzmnmyb522) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 12:46:22.143Z / 12:46:22.809Z, parent URIs correct, 268 / 272 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log (`Select-String` count 0). Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **@fayhavenart** (12-18, a sheep/goat character, 3 likes, 0 replies, asks for suggestions): first image viewed (a grey T-pose with curled horns); not used. **@animationabundance**, **@silverydrake** (a colony city), **@bpbludgeon** (a robot OC), **@evilkookey** (a level greybox): not viewed; candidates.
+- **@multipaldev**: in this log already. **@bladedbadge**: named as a candidate on 12-11, not viewed again. Off-topic and NSFW results in the `blender wip` search: not opened.
+
+### §E: the listing check owed from Sat 12-12, no change
+
+- Logged-out page, 12:45:33Z: HTTP 200, 49,320 B; files `texel-0.2.8.zip` and `texel-lite-demo-0.2.8.zip`; *Try it free first* x1 and ahead of *What it does*; *Getting started* x1; *95 operators* x1; *AI Assisted* present; *Blender 5.3.0* x1; 10 gallery images (`data-screenshot_id`), the first still the density card `EcU1Ox`; tags 3d, animation, blender, pixel-art, sprites, textures; `Updated` 04 December 2026 @ 02:42 UTC. The title is unchanged.
+- **Not checked this run:** that 0.2.8 still registers 95 operators; whether the first screenshot is the strongest one (no screenshot was viewed); the views and payment count (the last figure I have is `texel-funnel`'s 241 views and no payment on 12-11).
+- **No change made.** Nothing I read on the page is stale.
+- **Carried, tenth week, and still not done:** a gallery image for a post-launch feature. `promo/density028/v028_post.png` is the candidate; it needs the `brand-visual` loop. Ten weeks of carrying is a refusal in practice, so here is the reason in writing: each run that reached it was a late or early firing spent on the beat and the replies. The next check is **Sat 2026-12-19**.
