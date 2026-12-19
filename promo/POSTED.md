@@ -3588,3 +3588,40 @@ Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): auth
 - **Not checked this run:** that 0.2.8 still registers 95 operators; whether the first screenshot is the strongest one (no screenshot was viewed); the views and payment count (the last figure I have is `texel-funnel`'s 241 views and no payment on 12-11).
 - **No change made.** Nothing I read on the page is stale.
 - **Carried, tenth week, and still not done:** a gallery image for a post-launch feature. `promo/density028/v028_post.png` is the candidate; it needs the `brand-visual` loop. Ten weeks of carrying is a refusal in practice, so here is the reason in writing: each run that reached it was a late or early firing spent on the beat and the replies. The next check is **Sat 2026-12-19**.
+
+## Run 2026-12-18 second firing (Fri, a TEXEL day, 21:00-21:15 local / 12-19 03:00-03:15Z, the 15:15 firing arriving late): no ledger row owed, the ship-and-flame track beat, two replies
+
+**Ledger first:** `ACTIONS.md` has no OPEN row owned by `texel-marketing`. The five open rows (T-010, T-011, T-015, T-016, T-023) are all `HUMAN`; not touched. `-Mode feed` showed no top-level post since the coin beat (12-12 01:09Z), so the Friday slot the morning run held was still open.
+
+### Posted: Fri 2026-12-18, sprite / animation: Add Track with *Behind*, a ship and its engine flame
+
+| Date | Beat | Asset | URL | First minutes |
+|---|---|---|---|---|
+| 2026-12-18 | **A 16x16 shmup ship on the Main track, an engine flame on a Flame track added with *Behind*; 4 frames; the ship painted once, a different flame on each frame; Export Sprite Sheet at 4 columns** | `promo/flametrack/frames_post.png` (914x754, crop `914x754+300+50`) + `sheet_post.png` (1238x560, crop `1238x560+0+150`), both crops of real Blender window screenshots. Blocked for reuse until **2027-01-08** | [3n4yjznuati2s](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4yjznuati2s) | 2 likes, 2 reposts at +1 min |
+
+- **First post of Add Track and of *Behind*.** `texel.track_add` (`tex_sprite.py:90`, property `bottom`, UI name *Behind*) and `texel.cel_select` (`:175`) are in the 0.2.8 zip. The 10-30 and 11-06 posts showed tracks that already existed (Torch, Glow); neither showed a track being added or its place in the stack. `grep` for `flametrack` and `shmup` in this log returned 0 before this entry.
+- **The capture is the shipped zip in a real window.** `promo/flametrack/track_shot.py` (the `coin_shot.py` pattern) loads the add-on from a fresh extraction of `dist/shipped/texel-0.2.8-SHIPPED-2026-12-02.zip` (sha256 `7913247c...`), Blender 4.5.9, `--factory-startup --enable-event-simulate -p 0 0 1500 900`. Simulated Pencil strokes paint the ship. `frame_add` runs four times. `track_add(name="Flame", bottom=True)`. On each frame: `frame_show`, `cel_select(track="Flame")`, then that frame's flame is painted (98 strokes in all). `frame_show(index=1)`, screenshot. `sprite_sheet(columns=4)`, the *ship Sheet* image shown with the sidebar closed, screenshot.
+- **Checked off the canvas cels and the Blender images' pixels, exit 0 (`promo/flametrack/facts.json`):** track order bottom-first is `Flame, Main`; all four Main cels still equal the ship map after the flame painting (76 texels each); each Flame cel equals its map (18, 23, 19, 22 texels); each frame as shown equals ship-over-flame; 10 flame texels sit under hull texels on every frame, and 8, 13, 9, 12 show; the sheet is 64x16, each cell equals that frame, 6 colours, 346 drawn texels (4 x 76 + 42). Status lines: *Track 'Flame' - 4 cel(s)* and *4 frames x 2 track(s) -> 4x1 sheet, 64x16px*.
+- **Two runs, the first one mine to own.** The first run never started its steps: my script passed `name=` to a helper whose first parameter was also called `name`, Python raised at import, and Blender sat open with no timer for about nine minutes until I killed it. No file was written by that run. The helper's parameter was renamed and the second run produced the posted files.
+- **The operators were called with `EXEC_DEFAULT` by the script.** In the UI, Add Track opens a dialog with the name and the *Behind* tick box; it is in neither image, and the second alt text says so.
+- **Not claimed:** playback, GIF or JSON; Move Track; anything about Lite; any time saved.
+- I looked at both full screenshots and the *frames* crop.
+- **Live file re-read logged-out before the send:** HTTP 200, 49,316 B, `texel-0.2.8.zip` + `texel-lite-demo-0.2.8.zip` (03:12Z).
+- **Verified cookie-less with `getPosts` (by DID):** author `pixelkiln.bsky.social`, `createdAt` 2026-12-19T03:12:38.830Z, `app.bsky.embed.images#view`, 2 images 914x754 and 1238x560, alt 471 and 489 characters. Text 289/300 bytes, 4 facets. Spec: `promo/post_2026-12-18.json`. `-DryRun` first, in a separate call.
+- **Not run:** the §4 design-critic loop. Uncomposed product screenshots, the same call as 11-09 through 12-11. Still a precedent, not a ruling.
+- **Cadence:** last top-level post 12-12 01:09Z. **Phrasing:** "shmup", "engine flame" and "under the hull" appear in no earlier post spec. No hype words, no rival named.
+
+### §D: two replies, both verified on the public AppView
+
+| Date | Thread | What was said | Link |
+|---|---|---|---|
+| 2026-12-18 | @randomhoneyhunter.bsky.social (12-18 18:32Z, 12 likes, 1 reply): *"Have a quick #WIP of my next batch of Veldiir assets. I'm working on some Lionfish-like assets."* Image viewed (955x672): the Blender viewport, a long white tail with a row of tall spines and scalloped pale webbing between them, a tail fin, and two fan-shaped translucent fins with ragged trailing edges at the tail's base, on a grey base figure. | Feedback, no tip: the spine row and scalloped webbing reading as lionfish, the fan fins matching; asked whether the membrane stays see-through in the final material. | [3n4yk2avp4a2v](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4yk2avp4a2v) |
+| 2026-12-18 | @miru-mu.bsky.social (12-19 01:00Z, 2 likes, 1 reply): *"[wip] I might change them later but by god we're getting there (+temp colors just so I can see what's what a little better)"*. Image viewed (1368x1492): a pink low-poly T-pose character in the Blender viewport, half in edit mode, with pointed ears, a white spiked crown, a white jagged collar, a white petal skirt, faceted pink eyes and dark diamond shapes at elbows, knees and ankles. | Feedback: the skirt, collar and crown reading as one outfit, the dark pieces at elbows and knees; asked whether the eyes stay faceted or get a texture. *Jointed-doll* is my reading, not their word. | [3n4yk2bmibq2s](https://bsky.app/profile/pixelkiln.bsky.social/post/3n4yk2bmibq2s) |
+
+Both re-fetched cookie-less from `public.api.bsky.app` `getPosts` (by DID): author `pixelkiln.bsky.social`, `createdAt` 03:12:58.811Z / 03:12:59.290Z, parent URIs correct, 250 / 258 bytes. No link, no pitch, Texel not mentioned. Sent with `pixelkiln_social.ps1 -Mode reply` after a `-DryRun` of each in a separate call. Neither account appears earlier in this log (`Select-String` count 0). Nothing in either reply is a factual claim that needed a source.
+
+### Threads looked at and left alone
+
+- **@roguecreations** (a scorpion walk, 0 replies) and **@projectsomedays** (a rigged character, 0 replies): both are videos, which I cannot view; not used. **@twocleanforks**: in this log already. **@paultriv**, **@cutixcandy**, **@dragontamerprod**, **@pokasss**: not viewed; candidates. A finance bot and one NSFW result in the `blender wip` search: not opened.
+
+### §E: not due. The next check is **Sat 2026-12-19**. Carried, tenth week: a gallery image for a post-launch feature.
